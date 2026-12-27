@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "parameters": {
+    "verify_samples": 5,
+    "verify_interval_s": 0.5,
+    "min_lift_m": 0.035,
+    "max_slip_m": 0.012,
+    "max_release_error_m": 0.02,
+    "max_xy_error_m": 0.018,
+    "min_axis_cos": 0.85,
+    "height_m": [
+      0.77,
+      0.8
+    ],
+    "max_speed_m_s": 0.005,
+    "max_home_error_rad": 0.05,
+    "min_open_m": 0.039,
+    "max_tracking_m": 0.012,
+    "max_tracking_deg": 8,
+    "max_checks": 25,
+    "window_s": 2.1,
+    "min_span_s": 2.0,
+    "max_excursion_m": 0.0005,
+    "max_angle_deg": 0.5,
+    "max_drift_m": 0.012
+  }
+}

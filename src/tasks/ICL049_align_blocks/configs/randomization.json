@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "parameters": {
+    "layouts": "assets/x5_pushes.json",
+    "profile": "human_clean_v1"
+  }
+}

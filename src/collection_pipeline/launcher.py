@@ -90,6 +90,8 @@ def native_arguments(task, split, gpu, seed, episode, batch_seed, output, extra=
     if task == 'ICL013_insert_key_turn':
         common += ['--layout-source', 'generated', '--record-video',
                    '--execution-profile', 'fast30']
+    if task in {'ICL049_align_blocks', 'ICL061_solve_equation'} and split == 'clean':
+        common += ['--layout-index', str(episode)]
     if task == 'ICL035_fill_pen_holder':
         common += ['--motion-time-scale', '0.75']
     if task == 'ICL032_sort_blocks_size':

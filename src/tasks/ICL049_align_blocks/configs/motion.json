@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "parameters": {
+    "arm_index": 1,
+    "open_m": 0.044,
+    "clearance_m": 0.0015,
+    "tangent_offset_m": -0.02,
+    "normal_offset_m": -0.023,
+    "approach_m": 0.08,
+    "overtravel_m": 0.016,
+    "segment_m": 0.004,
+    "retreat_distances_m": [
+      0.09,
+      0.06,
+      0.04
+    ],
+    "settle_steps": 16,
+    "home_settle_steps": 48,
+    "seconds": {
+      "approach": 1.5,
+      "engage": 1.0,
+      "segment": 0.25,
+      "hold": 0.3,
+      "retreat": 1.2,
+      "home": 2.0
+    }
+  }
+}

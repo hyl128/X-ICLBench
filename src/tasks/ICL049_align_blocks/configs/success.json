@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "parameters": {
+    "verify_samples": 4,
+    "verify_interval_s": 0.5,
+    "min_push_m": 0.08,
+    "min_displacement_m": 0.025,
+    "min_initial_error_m": 0.01,
+    "max_line_error_m": 0.008,
+    "max_axis_error_deg": 8,
+    "max_cube_lift_m": 0.007,
+    "cube_height_m": [
+      0.775,
+      0.79
+    ],
+    "max_speed_m_s": 0.005,
+    "max_home_error_rad": 0.05,
+    "min_open_m": 0.039,
+    "max_tracking_m": 0.012,
+    "max_tracking_deg": 8,
+    "max_tool_z_change_m": 0.006,
+    "max_drift_m": 0.035,
+    "max_lag_m": 0.025,
+    "max_yaw_error_deg": 18,
+    "stable_window_s": 2.0,
+    "max_excursion_m": 0.001
+  }
+}

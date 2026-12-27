@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "parameters": {
+    "task": "arrange_largest_number",
+    "base_layout": "assets/x5_layout.json",
+    "models": "assets/models/050",
+    "digits": [
+      8,
+      7,
+      2,
+      0
+    ],
+    "pad_half_height_m": 0.0025
+  }
+}

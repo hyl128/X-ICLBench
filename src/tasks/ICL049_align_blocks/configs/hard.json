@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "parameters": {
+    "split": "hard",
+    "capture_offset_steps": 0.5,
+    "layouts": "assets/x5_hard_layouts.json",
+    "collection_target": 75,
+    "distractor_count": 12,
+    "clearance_m": 0.025,
+    "reference_min_clearance_m": 0.005,
+    "reference_coverage": 0.12,
+    "min_pixels": 40,
+    "min_cells": 6
+  }
+}

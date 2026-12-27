@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "parameters": {
+    "pinch_offsets_m": {
+      "2": [
+        0,
+        -0.016,
+        0
+      ]
+    },
+    "tcp_m": [
+      0.151,
+      0,
+      -0.000244
+    ],
+    "yaw_candidates_deg": [
+      90,
+      270,
+      0,
+      180
+    ],
+    "pinch_z_m": 0.002,
+    "approach_m": 0.09,
+    "lift_m": 0.06,
+    "transfer_z_m": 0.87,
+    "release_gap_m": 0.001,
+    "descent_segment_m": 0.012,
+    "retreat_m": 0.1,
+    "open_m": 0.044,
+    "close_m": 0.002,
+    "close_steps": 120,
+    "ramp_steps": 100,
+    "release_steps": 90,
+    "settle_steps": 24,
+    "home_settle_steps": 48,
+    "seconds": {
+      "approach": 1.5,
+      "grasp": 1,
+      "lift": 1.5,
+      "transfer": 2,
+      "lower": 0.65,
+      "retreat": 1.2,
+      "home": 2,
+      "post_release": 0.4
+    }
+  }
+}
