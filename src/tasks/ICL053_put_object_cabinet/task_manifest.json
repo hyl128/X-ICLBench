@@ -1,0 +1,54 @@
+{
+  "package_structure_version": 1,
+  "task": "ICL053_put_object_cabinet",
+  "task_id": "ICL053",
+  "task_name": "Put an object into the cabinet",
+  "purpose": "Open the drawer, place the target object inside, and close the drawer.",
+  "default_seed": 42,
+  "splits": [
+    "clean",
+    "hard"
+  ],
+  "runner": {
+    "clean": [
+      "native/tools/collect_icl053.py",
+      "--run-isaac",
+      "--render-gpu",
+      "{gpu}",
+      "--seed",
+      "{seed}",
+      "--layout-file",
+      "assets/layouts/clean/episode_{episode_03d}.yml",
+      "--output-dir",
+      "{output}"
+    ],
+    "hard": [
+      "native/tools/collect_icl053.py",
+      "--run-isaac",
+      "--render-gpu",
+      "{gpu}",
+      "--seed",
+      "{seed}",
+      "--layout-file",
+      "assets/layouts/hard/episode_{episode_03d}.yml",
+      "--output-dir",
+      "{output}",
+      "--hard",
+      "--hard-episode-index",
+      "{episode}",
+      "--hard-batch-seed",
+      "{batch_seed}"
+    ]
+  },
+  "required_files": [
+    "collection_tools/collect.py",
+    "configs/collection.json",
+    "native/tools/collect_icl053.py",
+    "native/tools/icl053_task_env.py",
+    "native/tools/icl053_expert.py",
+    "assets/layouts/clean/episode_000.yml",
+    "assets/layouts/hard/episode_000.yml",
+    "task_manifest.json"
+  ],
+  "source_origin": "Retained X5 Clean block-yaw and successful Hard033 adaptive-backoff collectors"
+}

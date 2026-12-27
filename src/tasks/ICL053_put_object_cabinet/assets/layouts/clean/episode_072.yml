@@ -1,0 +1,257 @@
+version: 1
+robots:
+  type: x5
+  arms:
+    left:
+      base_pos:
+      - -0.3
+      - -0.45
+      - 0.765
+      base_quat_wxyz:
+      - 0.70710678
+      - 0.0
+      - 0.0
+      - 0.70710678
+    right:
+      base_pos:
+      - 0.3
+      - -0.45
+      - 0.765
+      base_quat_wxyz:
+      - 0.70710678
+      - 0.0
+      - 0.0
+      - 0.70710678
+  init_joint_pos: null
+  gripper:
+    open: 0.044
+    close: -0.01
+  tcp_offset_m: 0.151
+  arm_assignment:
+    tie_tolerance_m: 0.01
+    tie_rule: left
+cameras:
+  fps: 25
+  head:
+    active: 0
+    presets:
+    - name: t14_official
+      pos:
+      - 0.0
+      - -0.34
+      - 1.515
+      quat_wxyz:
+      - 0.9762960071
+      - 0.2164396139
+      - 0.0
+      - 0.0
+      resolution:
+      - 640
+      - 480
+      focal_length_mm: 16.0
+      horizontal_aperture_mm: 20.955
+      vertical_aperture_mm: 15.71625
+      clipping_range_m:
+      - 0.03
+      - 10.0
+  wrist:
+    mount_link: camera
+    pos:
+    - 0.0
+    - 0.0
+    - 0.001
+    rotate_xyz_deg:
+    - 80.0
+    - 0.0
+    - -90.0
+    resolution:
+    - 640
+    - 480
+    focal_length_mm: 13.0
+    horizontal_aperture_mm: 20.955
+    vertical_aperture_mm: 15.71625
+    clipping_range_m:
+    - 0.0001
+    - 10.0
+table:
+  size:
+  - 1.4
+  - 1.1
+  - 0.05
+  center:
+  - 0.0
+  - 0.0
+  - 0.74
+environment:
+  room:
+    usd: Room/Simple_Room_nolight/simple_room_nolight.usd
+    default_pos:
+    - 0.0
+    - 0.0
+    - 0.0
+    default_ori:
+    - 1.0
+    - 0.0
+    - 0.0
+    - 0.0
+    scale:
+    - 0.5
+    - 0.5
+    - 0.5
+  ground:
+    env_spacing: 7.0
+    geometry: cube
+    thickness: 0.1
+    axis: Z
+    default_pos:
+    - 0.0
+    - 0.0
+    - 0.0
+    materials:
+      type: mdl
+      default: material_0564
+      random: false
+    physics_material:
+      static_friction: 1.0
+      dynamic_friction: 1.0
+      restitution: 0.0
+      friction_combine_mode: multiply
+      restitution_combine_mode: multiply
+      compliant_contact_stiffness: 0.0
+      compliant_contact_damping: 0.0
+lights:
+  active: 0
+  presets:
+  - name: t20_photostudio
+    type: dome
+    intensity: 1000.0
+    texture: Background/brown_photostudio_02_4k.hdr
+appearance:
+  defaults:
+    table_style: clean
+    table_seed: 0
+    cabinet_color: original
+  table_styles:
+  - name: clean
+    kind: clean
+    rgb:
+    - 0.352332
+    - 0.250585
+    - 0.149786
+  - name: ivory
+    kind: solid
+    rgb:
+    - 0.84
+    - 0.8
+    - 0.7
+  - name: walnut
+    kind: wood
+    rgb:
+    - 0.36
+    - 0.21
+    - 0.12
+  - name: slate_blue
+    kind: solid
+    rgb:
+    - 0.27
+    - 0.4
+    - 0.53
+  - name: maple
+    kind: wood
+    rgb:
+    - 0.83
+    - 0.67
+    - 0.43
+  - name: charcoal
+    kind: solid
+    rgb:
+    - 0.15
+    - 0.18
+    - 0.22
+  - name: mahogany
+    kind: wood
+    rgb:
+    - 0.52
+    - 0.23
+    - 0.14
+  - name: muted_teal
+    kind: solid
+    rgb:
+    - 0.22
+    - 0.47
+    - 0.46
+  - name: weathered_oak
+    kind: wood
+    rgb:
+    - 0.58
+    - 0.57
+    - 0.5
+  - name: clay
+    kind: solid
+    rgb:
+    - 0.65
+    - 0.43
+    - 0.32
+  - name: ebony
+    kind: wood
+    rgb:
+    - 0.22
+    - 0.15
+    - 0.1
+  - name: sand
+    kind: solid
+    rgb:
+    - 0.69
+    - 0.63
+    - 0.49
+  - name: golden_oak
+    kind: wood
+    rgb:
+    - 0.66
+    - 0.43
+    - 0.19
+t04_motion:
+  post_open_retreat_m: 0.12
+  waypoint_step_m: 0.02
+  corridor_tolerance_m: 0.01
+  gripper_front_clearance_m: 0.02
+objects:
+  block:
+    usd: Rigid/small_cube/00000/object.usdz
+    prim_path: /World/Rigid/small_cube/small_cube_0_0
+    raw_half_extent_m: 0.0096
+    scale: 1.5624
+    mass_kg: 0.03
+    color:
+    - 0.1
+    - 0.75
+    - 0.15
+    pos_xy:
+    - 0.228
+    - -0.131
+    rotate_z_deg: 17.0
+  cabinet:
+    usd: ${TASK_ASSETS}/assets/t04_solid_v1/object.usd
+    prim_path: /World/Fixture
+    scale_xy: 0.22
+    scale_z: 0.16
+    rotate_z_deg: 90.0
+    pos_xy:
+    - -0.079
+    - 0.05
+    body_mass_kg: 3.0
+    drawer_mass_kg: 0.15
+    drawer_level: 2
+    slide_damping: 2.0
+    slide_max_force: 20.0
+    place_local_y_m: auto
+t04_layout_sampling:
+  right_block_x_m:
+  - 0.22
+  - 0.35
+  block_y_m:
+  - -0.3
+  - -0.17
+  center_band_m: 0.03
+  min_center_dx_m: 0.25
+  swept_x_clearance_m: 0.05

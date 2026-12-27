@@ -18,3 +18,8 @@ The sample plans retain the 75 source bindings per split. Each accepted sample r
 The single-episode adapter uses CPU physics to support articulation resets with the installed runtime. Rendering and motion planning use the selected GPU.
 
 Registered-entry validation passed for Clean case 000 (1100 frames) and Hard case 000 (1061 frames). Both recordings passed independent task checks, seven Parquet streams and full decoding of all five videos.
+
+
+## X5
+
+The X5 collector uses the current native/tools, native/common and collection_tools task layout. Its environment inherits RoboDojo TaskEnv and uses the shared launch, scene, recording, Parquet and cuRobo interfaces. See [X5 structure and collection](../../../docs/icl053-x5.md).

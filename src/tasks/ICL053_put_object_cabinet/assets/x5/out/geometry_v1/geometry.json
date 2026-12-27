@@ -1,0 +1,360 @@
+{
+  "T04": {
+    "usd": "/data0/ouziyi/workspace/franka_validation_kn/native_tasks/out/assets_raw_v3/T04/object.usd",
+    "bounds": {
+      "min": [
+        -0.4654830544811076,
+        -0.42601605234885165,
+        -0.8032590483865325
+      ],
+      "max": [
+        0.43335004574378333,
+        0.42832105114650654,
+        0.8112360581426208
+      ],
+      "size": [
+        0.8988331002248909,
+        0.8543371034953582,
+        1.6144951065291533
+      ]
+    },
+    "links": [
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/base",
+        "bounds": {
+          "min": [
+            3.4028234663852886e+38,
+            3.4028234663852886e+38,
+            3.4028234663852886e+38
+          ],
+          "max": [
+            -3.4028234663852886e+38,
+            -3.4028234663852886e+38,
+            -3.4028234663852886e+38
+          ],
+          "size": [
+            -6.805646932770577e+38,
+            -6.805646932770577e+38,
+            -6.805646932770577e+38
+          ]
+        }
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_0",
+        "bounds": {
+          "min": [
+            -0.3853890493413611,
+            -0.42601605234885165,
+            -0.8032590473256495
+          ],
+          "max": [
+            0.43335004574378333,
+            0.42832105114650654,
+            0.8112360581426208
+          ],
+          "size": [
+            0.8187390950851444,
+            0.8543371034953582,
+            1.6144951054682704
+          ]
+        }
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_1",
+        "bounds": {
+          "min": [
+            -0.4654830117115965,
+            -0.4237909651932312,
+            -0.8032590483865325
+          ],
+          "max": [
+            0.3799720560499431,
+            0.4260960407086606,
+            -0.26954299058588316
+          ],
+          "size": [
+            0.8454550677615396,
+            0.8498870059018917,
+            0.5337160578006493
+          ]
+        }
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_2",
+        "bounds": {
+          "min": [
+            -0.4654830330963521,
+            -0.4237909865779462,
+            -0.2650940453252388
+          ],
+          "max": [
+            0.3799720346651858,
+            0.42609601932390523,
+            0.26862099919644933
+          ],
+          "size": [
+            0.8454550677615379,
+            0.8498870059018515,
+            0.533715044521688
+          ]
+        }
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_3",
+        "bounds": {
+          "min": [
+            -0.4654830544811076,
+            -0.4237910079627016,
+            0.27307095773605494
+          ],
+          "max": [
+            0.3799720132804296,
+            0.42609599793914993,
+            0.8067860022577431
+          ],
+          "size": [
+            0.8454550677615372,
+            0.8498870059018515,
+            0.5337150445216882
+          ]
+        }
+      }
+    ],
+    "joints": [
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/joints/joint_1",
+        "type": "PhysicsPrismaticJoint",
+        "body0": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_0",
+        "body1": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_1",
+        "world_axis": [
+          -0.9999999999999984,
+          3.9736430312853344e-08,
+          -3.973642881405226e-08
+        ],
+        "world_anchor": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "lower": 0.0,
+        "upper": 0.6600000262260437
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/joints/joint_2",
+        "type": "PhysicsPrismaticJoint",
+        "body0": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_0",
+        "body1": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_2",
+        "world_axis": [
+          -0.9999999999999984,
+          3.9736430312853344e-08,
+          -3.973642881405226e-08
+        ],
+        "world_anchor": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "lower": 0.0,
+        "upper": 0.6600000262260437
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/joints/joint_3",
+        "type": "PhysicsPrismaticJoint",
+        "body0": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_0",
+        "body1": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_3",
+        "world_axis": [
+          -0.9999999999999984,
+          3.9736430312853344e-08,
+          -3.973642881405226e-08
+        ],
+        "world_anchor": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "lower": 0.0,
+        "upper": 0.6600000262260437
+      }
+    ],
+    "drives": [
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/joints/joint_1",
+        "type": "linear",
+        "stiffness": 0.0,
+        "damping": 0.0
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/joints/joint_2",
+        "type": "linear",
+        "stiffness": 0.0,
+        "damping": 0.0
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/joints/joint_3",
+        "type": "linear",
+        "stiffness": 0.0,
+        "damping": 0.0
+      }
+    ],
+    "masses": [
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/base",
+        "mass": 0.0,
+        "density": 0.0
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_0",
+        "mass": 0.0,
+        "density": 0.0
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_1",
+        "mass": 0.0,
+        "density": 0.0
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_2",
+        "mass": 0.0,
+        "density": 0.0
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_3",
+        "mass": 0.0,
+        "density": 0.0
+      }
+    ],
+    "mesh_count": 94,
+    "physics_validated": false,
+    "up_axis": "Z"
+  },
+  "T20": {
+    "usd": "/data0/ouziyi/workspace/franka_validation_kn/native_tasks/out/assets_raw_v3/T20/object.usd",
+    "bounds": {
+      "min": [
+        -0.6650799053857851,
+        -0.6541410538106334,
+        -0.4259390426407246
+      ],
+      "max": [
+        0.6677030161865938,
+        0.6637290500581242,
+        0.4636700384391132
+      ],
+      "size": [
+        1.3327829215723788,
+        1.3178701038687577,
+        0.8896090810798378
+      ]
+    },
+    "links": [
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/base",
+        "bounds": {
+          "min": [
+            3.4028234663852886e+38,
+            3.4028234663852886e+38,
+            3.4028234663852886e+38
+          ],
+          "max": [
+            -3.4028234663852886e+38,
+            -3.4028234663852886e+38,
+            -3.4028234663852886e+38
+          ],
+          "size": [
+            -6.805646932770577e+38,
+            -6.805646932770577e+38,
+            -6.805646932770577e+38
+          ]
+        }
+      },
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/link_1",
+        "bounds": {
+          "min": [
+            -0.5842730248441286,
+            -0.6541410538106334,
+            -0.4259390426407246
+          ],
+          "max": [
+            0.6677030161865938,
+            0.6637290500581242,
+            0.4636700384391132
+          ],
+          "size": [
+            1.2519760410307224,
+            1.3178701038687577,
+            0.8896090810798378
+          ]
+        }
+      },
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/link_0",
+        "bounds": {
+          "min": [
+            -0.6650799053857851,
+            -0.35656407721767414,
+            -0.4259390050371441
+          ],
+          "max": [
+            -0.5315577975635272,
+            0.6637289538573629,
+            0.4636230185399494
+          ],
+          "size": [
+            0.13352210782225793,
+            1.0202930310750369,
+            0.8895620235770936
+          ]
+        }
+      }
+    ],
+    "joints": [
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/joints/joint_0",
+        "type": "PhysicsRevoluteJoint",
+        "body0": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/link_1",
+        "body1": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/link_0",
+        "world_axis": [
+          3.9736430190388665e-08,
+          3.973642881405227e-08,
+          -0.9999999999999984
+        ],
+        "world_anchor": [
+          -0.5477944187728817,
+          0.6430403977129231,
+          -0.4259389899076646
+        ],
+        "lower": 0.0,
+        "upper": 90.0
+      }
+    ],
+    "drives": [
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/joints/joint_0",
+        "type": "angular",
+        "stiffness": 0.0,
+        "damping": 0.0
+      }
+    ],
+    "masses": [
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/base",
+        "mass": 0.0,
+        "density": 0.0
+      },
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/link_1",
+        "mass": 0.0,
+        "density": 0.0
+      },
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/link_0",
+        "mass": 0.0,
+        "density": 0.0
+      }
+    ],
+    "mesh_count": 36,
+    "physics_validated": false,
+    "up_axis": "Z"
+  }
+}

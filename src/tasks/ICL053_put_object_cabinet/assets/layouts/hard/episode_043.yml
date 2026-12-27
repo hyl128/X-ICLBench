@@ -1,0 +1,767 @@
+version: 1
+robots:
+  type: x5
+  arms:
+    left:
+      base_pos:
+      - -0.3
+      - -0.45
+      - 0.765
+      base_quat_wxyz:
+      - 0.70710678
+      - 0.0
+      - 0.0
+      - 0.70710678
+    right:
+      base_pos:
+      - 0.3
+      - -0.45
+      - 0.765
+      base_quat_wxyz:
+      - 0.70710678
+      - 0.0
+      - 0.0
+      - 0.70710678
+  init_joint_pos: null
+  gripper:
+    open: 0.044
+    close: -0.01
+  tcp_offset_m: 0.151
+  arm_assignment:
+    tie_tolerance_m: 0.01
+    tie_rule: left
+cameras:
+  fps: 30
+  head:
+    active: 0
+    presets:
+    - name: t14_official
+      pos:
+      - 0.0
+      - -0.34
+      - 1.515
+      quat_wxyz:
+      - 0.9762960071
+      - 0.2164396139
+      - 0.0
+      - 0.0
+      resolution:
+      - 640
+      - 480
+      focal_length_mm: 16.0
+      horizontal_aperture_mm: 20.955
+      vertical_aperture_mm: 15.71625
+      clipping_range_m:
+      - 0.03
+      - 10.0
+  wrist:
+    mount_link: camera
+    pos:
+    - 0.0
+    - 0.0
+    - 0.001
+    rotate_xyz_deg:
+    - 80.0
+    - 0.0
+    - -90.0
+    resolution:
+    - 640
+    - 480
+    focal_length_mm: 13.0
+    horizontal_aperture_mm: 20.955
+    vertical_aperture_mm: 15.71625
+    clipping_range_m:
+    - 0.0001
+    - 10.0
+table:
+  size:
+  - 1.4
+  - 1.1
+  - 0.05
+  center:
+  - 0.0
+  - 0.0
+  - 0.74
+environment:
+  room:
+    usd: Room/Simple_Room_nolight/simple_room_nolight.usd
+    default_pos:
+    - 0.0
+    - 0.0
+    - 0.0
+    default_ori:
+    - 1.0
+    - 0.0
+    - 0.0
+    - 0.0
+    scale:
+    - 0.5
+    - 0.5
+    - 0.5
+  ground:
+    env_spacing: 7.0
+    geometry: cube
+    thickness: 0.1
+    axis: Z
+    default_pos:
+    - 0.0
+    - 0.0
+    - 0.0
+    materials:
+      type: mdl
+      default: material_0564
+      random: false
+    physics_material:
+      static_friction: 1.0
+      dynamic_friction: 1.0
+      restitution: 0.0
+      friction_combine_mode: multiply
+      restitution_combine_mode: multiply
+      compliant_contact_stiffness: 0.0
+      compliant_contact_damping: 0.0
+lights:
+  active: 0
+  presets:
+  - type: dome
+    texture: Background/brown_photostudio_02_4k.hdr
+    intensity: 1000.0
+    color_rgb:
+    - 0
+    - 0
+    - 1
+    color_name: blue
+appearance:
+  defaults:
+    table_style: beige
+    table_seed: 104004044
+    cabinet_color: coffee_white_contrast
+  table_styles:
+  - name: clean
+    kind: clean
+    rgb:
+    - 0.352332
+    - 0.250585
+    - 0.149786
+  - name: ivory
+    kind: solid
+    rgb:
+    - 0.84
+    - 0.8
+    - 0.7
+  - name: walnut
+    kind: wood
+    rgb:
+    - 0.36
+    - 0.21
+    - 0.12
+  - name: slate_blue
+    kind: solid
+    rgb:
+    - 0.27
+    - 0.4
+    - 0.53
+  - name: maple
+    kind: wood
+    rgb:
+    - 0.83
+    - 0.67
+    - 0.43
+  - name: charcoal
+    kind: solid
+    rgb:
+    - 0.15
+    - 0.18
+    - 0.22
+  - name: mahogany
+    kind: wood
+    rgb:
+    - 0.52
+    - 0.23
+    - 0.14
+  - name: muted_teal
+    kind: solid
+    rgb:
+    - 0.22
+    - 0.47
+    - 0.46
+  - name: weathered_oak
+    kind: wood
+    rgb:
+    - 0.58
+    - 0.57
+    - 0.5
+  - name: clay
+    kind: solid
+    rgb:
+    - 0.65
+    - 0.43
+    - 0.32
+  - name: ebony
+    kind: wood
+    rgb:
+    - 0.22
+    - 0.15
+    - 0.1
+  - name: sand
+    kind: solid
+    rgb:
+    - 0.69
+    - 0.63
+    - 0.49
+  - name: golden_oak
+    kind: wood
+    rgb:
+    - 0.66
+    - 0.43
+    - 0.19
+  - name: red_white_check
+    kind: pattern
+    rgb:
+    - 0.87
+    - 0.5
+    - 0.5
+  - name: yellow_white_diamond
+    kind: pattern
+    rgb:
+    - 0.95
+    - 0.83
+    - 0.5
+  - name: red_white_diamond
+    kind: pattern
+    rgb:
+    - 0.84
+    - 0.22
+    - 0.25
+  - name: sage_white_woven
+    kind: pattern
+    rgb:
+    - 0.58
+    - 0.64
+    - 0.46
+  - name: yellow_white_woven
+    kind: pattern
+    rgb:
+    - 0.87
+    - 0.69
+    - 0.2
+  - name: beige
+    kind: solid
+    rgb:
+    - 0.8
+    - 0.73
+    - 0.61
+  - name: purple
+    kind: solid
+    rgb:
+    - 0.58
+    - 0.42
+    - 0.67
+  - name: blue
+    kind: solid
+    rgb:
+    - 0.31
+    - 0.45
+    - 0.65
+t04_motion:
+  post_open_retreat_m: 0.12
+  waypoint_step_m: 0.02
+  corridor_tolerance_m: 0.01
+  gripper_front_clearance_m: 0.02
+objects:
+  block:
+    usd: ${TASK_ASSETS}/assets/icl053_real_runtime_v6/mango/object.usd
+    prim_path: /World/Rigid/icl053_real_mango/icl053_real_mango_0_0
+    scale: 1.2820512629472296
+    mass_kg: 0.03
+    pos_xy:
+    - -0.21999999999999953
+    - -0.20999999999999974
+    rotate_z_deg: 0.0
+    extents_m:
+    - 0.1
+    - 0.06499999664723878
+    - 0.05499999888241293
+    category: icl053_real_mango
+  cabinet:
+    usd: ${TASK_ASSETS}/assets/t04_solid_v1/object.usd
+    prim_path: /World/Fixture
+    scale_xy: 0.22
+    scale_z: 0.16
+    rotate_z_deg: 80.2
+    pos_xy:
+    - 0.08522670208460499
+    - 0.05
+    body_mass_kg: 3.0
+    drawer_mass_kg: 0.15
+    drawer_level: 2
+    slide_damping: 2.0
+    slide_max_force: 20.0
+    place_local_y_m: auto
+t04_layout_sampling:
+  right_block_x_m:
+  - 0.22
+  - 0.35
+  block_y_m:
+  - -0.3
+  - -0.17
+  center_band_m: 0.03
+  min_center_dx_m: 0.25
+  swept_x_clearance_m: 0.05
+recording_timing:
+  physics_dt_s: 0.004166666666666667
+  planner_dt_s: 0.004
+  trajectory_time_policy: source point execution dt 0.008s, sampled in seconds at
+    30Hz
+motion_execution:
+  free_space_time_scale: 0.4
+  contact_time_scale: 1.0
+  gripper_time_scale: 0.6
+  continuous_lift: true
+  policy: explicit_all_motion_scales_v3
+  compact_carry_spheres: false
+head_camera_stand:
+  enabled: true
+return_opening_arm_before_pick: false
+pre_home_retreat_m: 0.12
+handle_roll_flip: true
+retain_hdf5: false
+measured_backoff_acceptance: true
+pre_home_retreat_by_target_m:
+  peach: 0.04
+  green_block: 0.04
+  red_button: 0.04
+  small_pumpkin: 0.1
+  brown_block: 0.1
+  potato: 0.08
+home_side_first: true
+strict_home_corridor: true
+backoff_tracking:
+  joint_tolerance_rad: 0.15
+  link_tolerance_m: 0.005
+adaptive_backoff_orientation: true
+flexible_backoff: true
+motion_recovery_revision: measured_cross_arm_transfer_and_adaptive_close_v2
+hard_randomization:
+  hard_seed: 104004044
+  source_layout_id: 44
+  source_layout_seed: 44
+  cabinet:
+    pos_xy_m:
+    - 0.08522670208460499
+    - 0.05
+    yaw_deg: 80.2
+    drawer: 2
+  objects:
+  - name: green_chili
+    role: distractor
+    category: icl053_real_green_chili
+    usd: ${TASK_ASSETS}/assets/icl053_real_runtime_v4/green_chili/object.usd
+    asset_sha256: 9e68de3789d647f0afddb1165b3cd17061b782a385a1620dff5960d98bd70adc
+    pos_xy_m:
+    - -0.09999999999999942
+    - 0.1650000000000006
+    yaw_deg: 0.0
+    extents_m:
+    - 0.144
+    - 0.04299999999999999
+    - 0.030000000000000002
+    scale:
+    - 1.0
+    - 1.0
+    - 1.0
+    radius_xy_m: 0.07271461801955502
+    mass_kg: 0.03
+    mass_basis: engineering initial 30g; not a real prop mass measurement
+    initial_z_m: 0.782
+    visual_color_rgb: null
+    geometry_source: original_procedural_closed_mesh
+    geometry_repair:
+      policy: replace partial RGBD sheet and background photo with original closed
+        geometry and vertex colors
+      replaced_usd: /autodl-fs/data/kangning/icl053/deployments/ICL053_20261107_145932_25504/assets/icl053_real_runtime_v1/green_chili/object.usd
+    model_size_adjustment: null
+    real_size_verified: false
+    model_basis: approximate toy-produce shape; engineering size; not real scan or
+      exact real match
+    orientation_basis: authored_asset_rest_pose; not reconstructed real object yaw
+    material_policy: opaque baked RGB UV atlas with fallback; GPU validation pending
+  - name: mango
+    role: target
+    category: icl053_real_mango
+    usd: ${TASK_ASSETS}/assets/icl053_real_runtime_v6/mango/object.usd
+    asset_sha256: bf3746df2b220dd562e9b2b7951de9744597b35719031ea36e975f4d2e80813a
+    pos_xy_m:
+    - -0.21999999999999953
+    - -0.20999999999999974
+    yaw_deg: 0.0
+    extents_m:
+    - 0.1
+    - 0.06499999664723878
+    - 0.05499999888241293
+    scale:
+    - 1.2820512629472296
+    - 1.177797357260446
+    - 1.1274194095047605
+    radius_xy_m: 0.05963430129577493
+    mass_kg: 0.03
+    mass_basis: engineering initial 30g; not a real prop mass measurement
+    initial_z_m: 0.7944999994412065
+    visual_color_rgb: null
+    geometry_source: shared_library
+    geometry_repair: {}
+    model_size_adjustment:
+      policy: shared_catalog_dimensions_on_existing_model
+      shared_id: mango
+      catalog: /autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/train_catalog.json
+      catalog_sha256: 299bb9789d2d49198acd3a9aebf9728e57dad745d6f4262dc3bab2f0e05e08c1
+      previous_extents_m:
+      - 0.07800000116229057
+      - 0.05518775895237923
+      - 0.0487839737534523
+      axis_scale_factor:
+      - 1.2820512629472296
+      - 1.177797357260446
+      - 1.1274194095047605
+      physical_validation: pending
+    real_size_verified: false
+    model_basis: null
+    orientation_basis: authored_asset_rest_pose; not reconstructed real object yaw
+  - name: peach
+    role: distractor
+    category: icl053_real_peach
+    usd: ${TASK_ASSETS}/assets/icl053_real_runtime_v6/peach/object.usd
+    asset_sha256: 1a2d73a7ba41c56ed3f30dbb4a2d4867a6f4bab92aead01d788e1b91da51cbcc
+    pos_xy_m:
+    - 0.24500000000000077
+    - 0.1850000000000006
+    yaw_deg: 0.0
+    extents_m:
+    - 0.065
+    - 0.065
+    - 0.060000000859682406
+    scale:
+    - 1.0833332902855362
+    - 1.2708530940449831
+    - 1.1153022235103651
+    radius_xy_m: 0.04596194077712559
+    mass_kg: 0.03
+    mass_basis: engineering initial 30g; not a real prop mass measurement
+    initial_z_m: 0.7970000004298412
+    visual_color_rgb: null
+    geometry_source: shared_library
+    geometry_repair: {}
+    model_size_adjustment:
+      policy: shared_catalog_dimensions_on_existing_model
+      shared_id: peach
+      catalog: /autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/train_catalog.json
+      catalog_sha256: 299bb9789d2d49198acd3a9aebf9728e57dad745d6f4262dc3bab2f0e05e08c1
+      previous_extents_m:
+      - 0.065
+      - 0.065
+      - 0.060000000859682406
+      axis_scale_factor:
+      - 1.0
+      - 1.0
+      - 1.0
+      physical_validation: pending
+    real_size_verified: false
+    model_basis: null
+    orientation_basis: authored_asset_rest_pose; not reconstructed real object yaw
+  - name: yellow_button
+    role: distractor
+    category: icl053_real_yellow_button
+    usd: ${TASK_ASSETS}/assets/icl053_real_runtime_v1/yellow_button/object.usd
+    asset_sha256: e62779a9d49bb895ca479f088f5dc803a824ac656b403219d266a1ed33ec6dea
+    pos_xy_m:
+    - 0.46500000000000086
+    - 0.05000000000000049
+    yaw_deg: 0.0
+    extents_m:
+    - 0.08
+    - 0.08
+    - 0.025
+    scale:
+    - 1.3211471766700673
+    - 1.3211471766700673
+    - 0.6962364677280005
+    radius_xy_m: 0.0565685424949238
+    mass_kg: 0.03
+    mass_basis: engineering initial 30g; not a real prop mass measurement
+    initial_z_m: 0.7795
+    visual_color_rgb: null
+    geometry_source: shared_library
+    geometry_repair: {}
+    model_size_adjustment:
+      policy: shared_catalog_dimensions_on_existing_model
+      shared_id: button_yellow
+      catalog: /autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/train_catalog.json
+      catalog_sha256: 299bb9789d2d49198acd3a9aebf9728e57dad745d6f4262dc3bab2f0e05e08c1
+      previous_extents_m:
+      - 0.08
+      - 0.08
+      - 0.025
+      axis_scale_factor:
+      - 1.0
+      - 1.0
+      - 1.0
+      physical_validation: pending
+    real_size_verified: false
+    model_basis: null
+    orientation_basis: authored_asset_rest_pose; not reconstructed real object yaw
+  - name: small_pumpkin
+    role: distractor
+    category: icl053_real_small_pumpkin
+    usd: ${TASK_ASSETS}/assets/icl053_real_runtime_v6/small_pumpkin/object.usd
+    asset_sha256: a4ee40d65d7bec9b445f53e48221538561f8c6345fa0cb03b2361f4c6f6b7175
+    pos_xy_m:
+    - -0.13499999999999956
+    - -0.044999999999999596
+    yaw_deg: 0.0
+    extents_m:
+    - 0.09
+    - 0.09
+    - 0.0692307728017577
+    scale:
+    - 1.25
+    - 1.355421686746988
+    - 1.3313610154184172
+    radius_xy_m: 0.06363961030678927
+    mass_kg: 0.03
+    mass_basis: engineering initial 30g; not a real prop mass measurement
+    initial_z_m: 0.8016153864008788
+    visual_color_rgb: null
+    geometry_source: original_procedural_closed_mesh
+    geometry_repair:
+      policy: replace partial RGBD sheet and background photo with original closed
+        geometry and vertex colors
+      replaced_usd: /autodl-fs/data/kangning/icl053/deployments/ICL053_20261107_145932_25504/assets/icl053_real_runtime_v1/small_pumpkin/object.usd
+    model_size_adjustment:
+      policy: shared_catalog_dimensions_on_existing_model
+      shared_id: pumpkin
+      catalog: /autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/train_catalog.json
+      catalog_sha256: 299bb9789d2d49198acd3a9aebf9728e57dad745d6f4262dc3bab2f0e05e08c1
+      previous_extents_m:
+      - 0.09
+      - 0.09
+      - 0.0692307728017577
+      axis_scale_factor:
+      - 1.0
+      - 1.0
+      - 1.0
+      physical_validation: pending
+    real_size_verified: false
+    model_basis: approximate toy-produce shape; engineering size; not real scan or
+      exact real match
+    orientation_basis: authored_asset_rest_pose; not reconstructed real object yaw
+    material_policy: opaque baked RGB UV atlas with fallback; GPU validation pending
+  - name: red_button
+    role: distractor
+    category: icl053_real_red_button
+    usd: ${TASK_ASSETS}/assets/icl053_real_runtime_v1/red_button/object.usd
+    asset_sha256: 519f6590b70cce0d375e135dc388d89e465c19572346efcc151fab1809e58640
+    pos_xy_m:
+    - 0.31500000000000083
+    - 0.0650000000000005
+    yaw_deg: 0.0
+    extents_m:
+    - 0.08
+    - 0.08
+    - 0.025
+    scale:
+    - 1.3211471766700673
+    - 1.3211471766700673
+    - 0.6962364677280005
+    radius_xy_m: 0.0565685424949238
+    mass_kg: 0.03
+    mass_basis: engineering initial 30g; not a real prop mass measurement
+    initial_z_m: 0.7795
+    visual_color_rgb: null
+    geometry_source: shared_library
+    geometry_repair: {}
+    model_size_adjustment:
+      policy: shared_catalog_dimensions_on_existing_model
+      shared_id: button_red
+      catalog: /autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/train_catalog.json
+      catalog_sha256: 299bb9789d2d49198acd3a9aebf9728e57dad745d6f4262dc3bab2f0e05e08c1
+      previous_extents_m:
+      - 0.08
+      - 0.08
+      - 0.025
+      axis_scale_factor:
+      - 1.0
+      - 1.0
+      - 1.0
+      physical_validation: pending
+    real_size_verified: false
+    model_basis: null
+    orientation_basis: authored_asset_rest_pose; not reconstructed real object yaw
+  - name: xylophone
+    role: distractor
+    category: icl053_real_xylophone
+    usd: ${TASK_ASSETS}/assets/icl053_real_runtime_v1/xylophone/object.usd
+    asset_sha256: 6e5483292bf0fce841b0221745f61ae8eff08e2fb7fd26efccabde59dcd485ca
+    pos_xy_m:
+    - -0.3749999999999998
+    - 0.09500000000000053
+    yaw_deg: 0.0
+    extents_m:
+    - 0.28
+    - 0.14133333106268023
+    - 0.01533333308765926
+    scale:
+    - 0.6666666638283503
+    - 0.6666666638283504
+    - 0.6666666638283503
+    radius_xy_m: 0.15682403392757852
+    mass_kg: 0.03
+    mass_basis: engineering initial 30g; not a real prop mass measurement
+    initial_z_m: 0.7746666665438297
+    visual_color_rgb: null
+    geometry_source: shared_library
+    geometry_repair: {}
+    model_size_adjustment:
+      policy: shared_catalog_dimensions_on_existing_model
+      shared_id: xylophone
+      catalog: /autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/train_catalog.json
+      catalog_sha256: 299bb9789d2d49198acd3a9aebf9728e57dad745d6f4262dc3bab2f0e05e08c1
+      previous_extents_m:
+      - 0.28
+      - 0.14133333106268023
+      - 0.01533333308765926
+      axis_scale_factor:
+      - 1.0
+      - 1.0
+      - 1.0
+      physical_validation: pending
+    real_size_verified: false
+    model_basis: null
+    orientation_basis: authored_asset_rest_pose; not reconstructed real object yaw
+  table:
+    policy: distinct_table_styles_v1
+    seed: 104004044
+    style: beige
+    kind: solid
+    base_color_rgb:
+    - 0.9607843137254902
+    - 0.8117647058823529
+    - 0.4392156862745098
+    texture_seed: 204244909
+    grain_direction: 0
+    roughness: 0.78
+    texture_file: null
+    physics_modified: false
+  lighting:
+    type: dome
+    texture: Background/brown_photostudio_02_4k.hdr
+    intensity: 1000.0
+    color_rgb:
+    - 0
+    - 0
+    - 1
+    color_name: blue
+  background:
+    hdr_texture: Background/brown_photostudio_02_4k.hdr
+    variation: fixed_hdr; RGB-tinted dome light and intensity vary
+  validation:
+    geometry_prefilter: true
+    ik_checked: false
+    motion_planning_checked: false
+    physx_checked: false
+    rendering_checked: false
+    replay_checked: false
+  note: Geometry-filtered plan; each full episode still requires motion planning,
+    PhysX and data checks.
+  episode: ICL053_episode_043
+  split: hard
+  cabinet_color_rgb:
+  - 0.5490196078431373
+  - 0.3607843137254902
+  - 0.23921568627450981
+  plan_index: 44
+  source_layout_file: /data0/ouziyi/workspace/franka_validation_kn/native_tasks/out/ICL053_layout75_bilateral_ymax013.csv
+  instruction: Open the second drawer, place the mango inside, and close the drawer.
+  clutter_policy: visible real-frame objects; center Y >= cabinet Y - 0.1m; prepared
+    mesh circle checks; nearest conditional 5mm grid placement
+  object_policy: icl053_real_layout_v1
+  collection_mode: validation_trial
+  real_session_id: session_043
+  source_video: /autodl-fs/data/kangning/icl053/deployments/ICL053_20261107_145932_25504/real_video/session_043.mp4
+  source_first_frame: /autodl-fs/data/kangning/icl053/deployments/ICL053_20261107_145932_25504/out/ICL053_real_layout_review/first_frames/session_043.jpg
+  geometry_validation:
+    status: passed_asset_footprint_checks
+    proxy_type: circle enclosing every prepared visual vertex
+    cabinet_reference_sha256: ae869f7c36786718575cf9e7493a07b61d196a6b4d29c9729671a8284c4979ee
+    drawer_sweep_margin_m: 0.03
+    target_sweep_x_margin_m: 0.05
+    pairwise_margin_m: 0.035
+    target_pairwise_margin_m: 0.08
+    physics: not_tested
+    ik: not_tested
+    real_size_verified: false
+    resize_note: Uniform potato shrink at unchanged XY/yaw; previous enclosing footprint
+      checks remain conservative.
+  top_grasp_precheck:
+    minimum_width_m: 0.0642008051975876
+    clearance_m: 0.004
+    max_opening_m: 0.08880716599999999
+    width_feasible: true
+    note: static width check only; IK, contact and drawer placement not yet tested
+  drawer_open_target_m: 0.12
+  drawer_open_policy:
+    target_m: 0.12
+    segments_m:
+    - 0.09
+    - 0.12
+    source_plan: /autodl-fs/data/kangning/icl053/deployments/ICL053_20261107_145932_25504/out/ICL053_real_layout_trial75_plan_v2
+    experiment: opening-only comparison; preserve v2 object sizes and layout
+    gpu_validated: false
+  motion_recovery_policy:
+    version: bounded_lift_then_tilt_v3
+    clearance_candidates_m:
+    - 0.12
+    - 0.08
+    - 0.05
+    minimum_path_clearance_m: 0.04
+    max_lift_strategies: 6
+    max_grasp_candidates: 16
+    physical_failure_recovery: stop on collision, slip or failed physical checks;
+      no automatic acceptance relaxation
+    allow_wrist_tilt: true
+    allow_planned_diagonal_transfer: true
+  recording_fps: 30
+  physics_dt_s: 0.004166666666666667
+  cabinet_color_style: coffee_white_contrast
+  episode_index: 43
+  source_proposal_sha256: fcdf3f82e8ca12910f245e7427842e94e63b6574d725ab9d4ef85e23b1d661b9
+  proposal_sha256: 6b87dce3a2956e3aa888fe4ad639392140cf7f72f0e3e59fa7170c454d397e04
+fruit_physics:
+  static_friction: 0.6
+  dynamic_friction: 0.5
+  restitution: 0.05
+  calibration: pending_physx_validation
+fruit_containment:
+  geometry: usd_collision_mesh_vertices
+  front_tolerance_m: 0.01
+  side_tolerance_m: 0.01
+  floor_tolerance_m: 0.01
+fruit_grasp:
+  banana: measured_local_x_midsection_top_grasp_v1
+  other_fruit: fixed_top_grasp
+fruit_carry_geometry:
+  model: sphere_per_usd_collision_hull
+  padding_m: 0.002
+  placement_extent: collision_mesh_support
+banana_transfer:
+  policy: keep_grasp_then_tilt_v1
+  preplan_lower_before_carry: true
+fruit_settle:
+  speed_threshold_m_s: 0.02
+  max_additional_wait_s: 2.0
+  required_consecutive_checks: 2
+post_release_retreat:
+  target_contact_proxy_exempt: true
+  candidate_offsets_m:
+  - back_0.06
+  - back_0.04
+  - up_0.06
+  - out_0.04_up_0.04

@@ -1,0 +1,2022 @@
+{
+  "T04": {
+    "usd": "/data0/ouziyi/workspace/franka_validation_kn/native_tasks/out/assets_raw_v3/T04/object.usd",
+    "bounds": {
+      "min": [
+        -0.4654830544811076,
+        -0.42601605234885165,
+        -0.8032590483865325
+      ],
+      "max": [
+        0.43335004574378333,
+        0.42832105114650654,
+        0.8112360581426208
+      ],
+      "size": [
+        0.8988331002248909,
+        0.8543371034953582,
+        1.6144951065291533
+      ]
+    },
+    "links": [
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/base",
+        "bounds": null
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_0",
+        "bounds": {
+          "min": [
+            -0.3853890493413611,
+            -0.42601605234885165,
+            -0.8032590473256495
+          ],
+          "max": [
+            0.43335004574378333,
+            0.42832105114650654,
+            0.8112360581426208
+          ],
+          "size": [
+            0.8187390950851444,
+            0.8543371034953582,
+            1.6144951054682704
+          ]
+        }
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_1",
+        "bounds": {
+          "min": [
+            -0.4654830117115965,
+            -0.4237909651932312,
+            -0.8032590483865325
+          ],
+          "max": [
+            0.3799720560499431,
+            0.4260960407086606,
+            -0.26954299058588316
+          ],
+          "size": [
+            0.8454550677615396,
+            0.8498870059018917,
+            0.5337160578006493
+          ]
+        }
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_2",
+        "bounds": {
+          "min": [
+            -0.4654830330963521,
+            -0.4237909865779462,
+            -0.2650940453252388
+          ],
+          "max": [
+            0.3799720346651858,
+            0.42609601932390523,
+            0.26862099919644933
+          ],
+          "size": [
+            0.8454550677615379,
+            0.8498870059018515,
+            0.533715044521688
+          ]
+        }
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_3",
+        "bounds": {
+          "min": [
+            -0.4654830544811076,
+            -0.4237910079627016,
+            0.27307095773605494
+          ],
+          "max": [
+            0.3799720132804296,
+            0.42609599793914993,
+            0.8067860022577431
+          ],
+          "size": [
+            0.8454550677615372,
+            0.8498870059018515,
+            0.5337150445216882
+          ]
+        }
+      }
+    ],
+    "joints": [
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/joints/joint_1",
+        "type": "PhysicsPrismaticJoint",
+        "body0": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_0",
+        "body1": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_1",
+        "world_axis": [
+          -0.9999999999999984,
+          3.9736430312853344e-08,
+          -3.973642881405226e-08
+        ],
+        "world_anchor": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "lower": 0.0,
+        "upper": 0.6600000262260437
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/joints/joint_2",
+        "type": "PhysicsPrismaticJoint",
+        "body0": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_0",
+        "body1": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_2",
+        "world_axis": [
+          -0.9999999999999984,
+          3.9736430312853344e-08,
+          -3.973642881405226e-08
+        ],
+        "world_anchor": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "lower": 0.0,
+        "upper": 0.6600000262260437
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/joints/joint_3",
+        "type": "PhysicsPrismaticJoint",
+        "body0": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_0",
+        "body1": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_3",
+        "world_axis": [
+          -0.9999999999999984,
+          3.9736430312853344e-08,
+          -3.973642881405226e-08
+        ],
+        "world_anchor": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "lower": 0.0,
+        "upper": 0.6600000262260437
+      }
+    ],
+    "drives": [
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/joints/joint_1",
+        "type": "linear",
+        "stiffness": 0.0,
+        "damping": 0.0
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/joints/joint_2",
+        "type": "linear",
+        "stiffness": 0.0,
+        "damping": 0.0
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/joints/joint_3",
+        "type": "linear",
+        "stiffness": 0.0,
+        "damping": 0.0
+      }
+    ],
+    "masses": [
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/base",
+        "mass": 0.0,
+        "density": 0.0
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_0",
+        "mass": 0.0,
+        "density": 0.0
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_1",
+        "mass": 0.0,
+        "density": 0.0
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_2",
+        "mass": 0.0,
+        "density": 0.0
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_3",
+        "mass": 0.0,
+        "density": 0.0
+      }
+    ],
+    "mesh_count": 94,
+    "mesh_bounds": [
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_0/visuals/visual_0/World/mesh",
+        "bounds": {
+          "min": [
+            -0.3853890493413611,
+            -0.42601605234885165,
+            -0.8032590473256495
+          ],
+          "max": [
+            0.4333500128563646,
+            -0.39931796238231604,
+            0.8112360252552009
+          ],
+          "size": [
+            0.8187390621977257,
+            0.02669808996653561,
+            1.6144950725808505
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_0/visuals/visual_1/World/mesh",
+        "bounds": {
+          "min": [
+            -0.38538904934132084,
+            -0.42601601981504633,
+            -0.8032590473256495
+          ],
+          "max": [
+            -0.3853889841262086,
+            -0.39931796238231604,
+            0.8112349794424759
+          ],
+          "size": [
+            6.521511225487941e-08,
+            0.026698057432730293,
+            1.6144940267681254
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_0/visuals/visual_2/World/mesh",
+        "bounds": {
+          "min": [
+            -0.38538901645394236,
+            0.4016229611799709,
+            -0.8032590144382296
+          ],
+          "max": [
+            0.43335004574378333,
+            0.42832105114650654,
+            0.8112360581426208
+          ],
+          "size": [
+            0.8187390621977257,
+            0.02669808996653561,
+            1.6144950725808505
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_0/visuals/visual_3/World/mesh",
+        "bounds": {
+          "min": [
+            -0.3853890164539021,
+            0.40162299371377624,
+            -0.8032590144382296
+          ],
+          "max": [
+            -0.38538895123878986,
+            0.42832105114650654,
+            0.8112350123298958
+          ],
+          "size": [
+            6.521511225487941e-08,
+            0.026698057432730293,
+            1.6144940267681254
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_0/visuals/visual_4/World/mesh",
+        "bounds": {
+          "min": [
+            0.39775295357080215,
+            -0.39931805659496666,
+            -0.767660975518425
+          ],
+          "max": [
+            0.40665204998985804,
+            0.4016230253341967,
+            0.775639029672741
+          ],
+          "size": [
+            0.008899096419055896,
+            0.8009410819291634,
+            1.543300005191166
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_0/visuals/visual_5/World/mesh",
+        "bounds": {
+          "min": [
+            -0.38538898554074763,
+            -0.3993179963306201,
+            -0.8032590462647665
+          ],
+          "max": [
+            0.43335004468290045,
+            0.4016230578680032,
+            -0.7676609422773906
+          ],
+          "size": [
+            0.8187390302236481,
+            0.8009410541986233,
+            0.03559810398737595
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_0/visuals/visual_6/World/mesh",
+        "bounds": {
+          "min": [
+            -0.38538898554074763,
+            -0.399317963796855,
+            -0.8032590462647665
+          ],
+          "max": [
+            -0.38538895229967274,
+            0.4016230578680032,
+            -0.7676609748111544
+          ],
+          "size": [
+            3.324107489266481e-08,
+            0.8009410216648583,
+            0.03559807145361216
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_0/visuals/visual_7/World/mesh",
+        "bounds": {
+          "min": [
+            -0.3853890482804782,
+            -0.3993180590703483,
+            0.7756389663733231
+          ],
+          "max": [
+            0.43334998194312957,
+            0.4016229951282347,
+            0.8112360570817378
+          ],
+          "size": [
+            0.8187390302236077,
+            0.800941054198583,
+            0.03559709070841477
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_0/visuals/visual_8/World/mesh",
+        "bounds": {
+          "min": [
+            -0.3853890482804782,
+            -0.3993180265365832,
+            0.7756389663733231
+          ],
+          "max": [
+            -0.3853890150394436,
+            0.4016229951282347,
+            0.811236024547974
+          ],
+          "size": [
+            3.324103459156902e-08,
+            0.8009410216648178,
+            0.035597058174650975
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_0/visuals/visual_9/World/mesh",
+        "bounds": {
+          "min": [
+            0.40665195683809036,
+            -0.3993180576558496,
+            0.5976520183616463
+          ],
+          "max": [
+            0.43334998901569677,
+            0.40162297072791947,
+            0.7756390307336238
+          ],
+          "size": [
+            0.026698032177606412,
+            0.800941028383769,
+            0.17798701237197756
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_0/visuals/visual_10/World/mesh",
+        "bounds": {
+          "min": [
+            0.40665201109079524,
+            -0.39931800340314677,
+            -0.7676609751648104
+          ],
+          "max": [
+            0.4333500432683614,
+            0.40162302498058206,
+            -0.589674976071794
+          ],
+          "size": [
+            0.026698032177566167,
+            0.8009410283837288,
+            0.17798599909301638
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_0/collisions/collision_0/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_0/collisions/collision_1/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_0/collisions/collision_2/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_0/collisions/collision_3/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_0/collisions/collision_4/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_0/collisions/collision_5/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_0/collisions/collision_6/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_0/collisions/collision_7/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_0/collisions/collision_8/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_0/collisions/collision_9/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_0/collisions/collision_10/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_1/visuals/visual_0/World/mesh",
+        "bounds": {
+          "min": [
+            -0.4143120111722934,
+            -0.4237909651932312,
+            -0.8032590483865325
+          ],
+          "max": [
+            -0.3876139629143468,
+            0.4260960407086606,
+            -0.26954299058588316
+          ],
+          "size": [
+            0.026698048257946583,
+            0.8498870059018917,
+            0.5337160578006493
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_1/visuals/visual_1/World/mesh",
+        "bounds": {
+          "min": [
+            -0.38537201362625595,
+            -0.38151997408672106,
+            -0.7536470598734212
+          ],
+          "max": [
+            -0.36757294784104694,
+            0.3838240360823874,
+            -0.36207601363456143
+          ],
+          "size": [
+            0.01779906578520901,
+            0.7653440101691085,
+            0.39157104623885974
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_1/visuals/visual_2/World/mesh",
+        "bounds": {
+          "min": [
+            -0.3675729641079496,
+            0.3660250008067686,
+            -0.7536470294613817
+          ],
+          "max": [
+            0.36217303623640557,
+            0.3838240353751179,
+            -0.3620759846370621
+          ],
+          "size": [
+            0.7297460003443552,
+            0.017799034568349303,
+            0.39157104482431965
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_1/visuals/visual_3/World/mesh",
+        "bounds": {
+          "min": [
+            -0.36757299381267816,
+            -0.3815189898052603,
+            -0.7536470591661114
+          ],
+          "max": [
+            0.36217300653163675,
+            -0.36372096851587216,
+            -0.36207601434183206
+          ],
+          "size": [
+            0.7297460003443149,
+            0.017798021289388122,
+            0.39157104482427935
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_1/visuals/visual_4/World/mesh",
+        "bounds": {
+          "min": [
+            0.3621729902647341,
+            -0.381520003791491,
+            -0.7536470301686524
+          ],
+          "max": [
+            0.3799720560499431,
+            0.3838240063776175,
+            -0.3620759839297926
+          ],
+          "size": [
+            0.01779906578520901,
+            0.7653440101691085,
+            0.3915710462388598
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_1/visuals/visual_5/World/mesh",
+        "bounds": {
+          "min": [
+            -0.36757297825308527,
+            -0.363720998220642,
+            -0.7358480386453459
+          ],
+          "max": [
+            0.36217303482186775,
+            0.36602504465663327,
+            -0.735847980650345
+          ],
+          "size": [
+            0.729746013074953,
+            0.7297460428772753,
+            5.799500091274723e-08
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_1/visuals/visual_6/World/mesh",
+        "bounds": {
+          "min": [
+            -0.36757297789947185,
+            -0.3637209978670286,
+            -0.7447470121103117
+          ],
+          "max": [
+            0.3621730351754812,
+            0.3660250450102467,
+            -0.7447469541153108
+          ],
+          "size": [
+            0.7297460130749531,
+            0.7297460428772753,
+            5.799500091274723e-08
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_1/visuals/visual_7/World/mesh",
+        "bounds": {
+          "min": [
+            -0.4654830088825612,
+            -0.3026489605305989,
+            -0.34304803681898033
+          ],
+          "max": [
+            -0.44938397824939064,
+            0.301908018530647,
+            -0.32611999501689237
+          ],
+          "size": [
+            0.016099030633170586,
+            0.604556979061246,
+            0.016928041802087956
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_1/visuals/visual_8/World/mesh",
+        "bounds": {
+          "min": [
+            -0.4654830117115965,
+            -0.3738439682947793,
+            -0.3430480396480157
+          ],
+          "max": [
+            -0.414312003437716,
+            -0.30264895921822293,
+            -0.3261200176461926
+          ],
+          "size": [
+            0.05117100827388049,
+            0.07119500907655635,
+            0.01692802200182314
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_1/visuals/visual_9/World/mesh",
+        "bounds": {
+          "min": [
+            -0.4654829848596259,
+            0.301908015824635,
+            -0.34304801279604413
+          ],
+          "max": [
+            -0.4143119765857454,
+            0.37310302490119135,
+            -0.326119990794221
+          ],
+          "size": [
+            0.05117100827388049,
+            0.07119500907655635,
+            0.01692802200182314
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_1/visuals/visual_10/World/mesh",
+        "bounds": {
+          "min": [
+            -0.38537200107482983,
+            -0.39486797406995466,
+            -0.7349450302219377
+          ],
+          "max": [
+            0.3799720248947943,
+            -0.3815189452840085,
+            -0.6912909746784753
+          ],
+          "size": [
+            0.7653440259696241,
+            0.013349028785946182,
+            0.043654055543462356
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_1/visuals/visual_11/World/mesh",
+        "bounds": {
+          "min": [
+            -0.3853719701323915,
+            0.38382400319254106,
+            -0.7349449992794982
+          ],
+          "max": [
+            0.37997205583723265,
+            0.39717303197848725,
+            -0.6912909437360358
+          ],
+          "size": [
+            0.7653440259696241,
+            0.013349028785946182,
+            0.043654055543462356
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_1/collisions/collision_0/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_1/collisions/collision_1/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_1/collisions/collision_2/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_1/collisions/collision_3/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_1/collisions/collision_4/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_1/collisions/collision_5/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_1/collisions/collision_6/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_1/collisions/collision_7/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_1/collisions/collision_8/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_1/collisions/collision_9/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_1/collisions/collision_10/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_1/collisions/collision_11/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_2/visuals/visual_0/World/mesh",
+        "bounds": {
+          "min": [
+            -0.4143120325570092,
+            -0.4237909865779462,
+            -0.2650940453252388
+          ],
+          "max": [
+            -0.38761398429910293,
+            0.42609601932390523,
+            0.26862099919644933
+          ],
+          "size": [
+            0.02669804825790628,
+            0.8498870059018515,
+            0.533715044521688
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_2/visuals/visual_1/World/mesh",
+        "bounds": {
+          "min": [
+            -0.3853720350110127,
+            -0.38151999547147697,
+            -0.21548202700980512
+          ],
+          "max": [
+            -0.36757296922580424,
+            0.3838240146976309,
+            0.17608900432789346
+          ],
+          "size": [
+            0.017799065785208457,
+            0.7653440101691078,
+            0.39157103133769855
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_2/visuals/visual_2/World/mesh",
+        "bounds": {
+          "min": [
+            -0.3675730151974349,
+            -0.3815190111900162,
+            -0.21548202630249538
+          ],
+          "max": [
+            0.3621729851468794,
+            -0.3637209899006287,
+            0.17608900362062285
+          ],
+          "size": [
+            0.7297460003443144,
+            0.01779802128938751,
+            0.3915710299231182
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_2/visuals/visual_3/World/mesh",
+        "bounds": {
+          "min": [
+            -0.36757298549270634,
+            0.3660249794220127,
+            -0.21548199659776568
+          ],
+          "max": [
+            0.36217301485164827,
+            0.38382401399036137,
+            0.1760890333253928
+          ],
+          "size": [
+            0.7297460003443546,
+            0.017799034568348693,
+            0.3915710299231585
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_2/visuals/visual_4/World/mesh",
+        "bounds": {
+          "min": [
+            0.36217296887997735,
+            -0.3815200251762469,
+            -0.21548199730503628
+          ],
+          "max": [
+            0.3799720346651858,
+            0.38382398499286097,
+            0.1760890340326623
+          ],
+          "size": [
+            0.017799065785208457,
+            0.7653440101691078,
+            0.39157103133769855
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_2/visuals/visual_5/World/mesh",
+        "bounds": {
+          "min": [
+            -0.3675729996378414,
+            -0.3637210196053974,
+            -0.19768303558405212
+          ],
+          "max": [
+            0.3621730134371116,
+            0.3660250232718779,
+            -0.19768297758905115
+          ],
+          "size": [
+            0.729746013074953,
+            0.7297460428772753,
+            5.799500096825838e-08
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_2/visuals/visual_6/World/mesh",
+        "bounds": {
+          "min": [
+            -0.3675729992842274,
+            -0.36372101925178335,
+            -0.2065820239501791
+          ],
+          "max": [
+            0.36217301379072564,
+            0.36602502362549194,
+            -0.20658196595517814
+          ],
+          "size": [
+            0.729746013074953,
+            0.7297460428772753,
+            5.799500096825838e-08
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_2/visuals/visual_7/World/mesh",
+        "bounds": {
+          "min": [
+            -0.46548300624438144,
+            0.30190799443988026,
+            0.1951169902652496
+          ],
+          "max": [
+            -0.41431199797050156,
+            0.373103003516436,
+            0.2120449973659116
+          ],
+          "size": [
+            0.05117100827387988,
+            0.07119500907655574,
+            0.016928007100662
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_2/visuals/visual_8/World/mesh",
+        "bounds": {
+          "min": [
+            -0.46548303026731674,
+            -0.30264898191535367,
+            0.1951169662423134
+          ],
+          "max": [
+            -0.44938399963414677,
+            0.30190799714589167,
+            0.21204499314324018
+          ],
+          "size": [
+            0.016099030633169975,
+            0.6045569790612453,
+            0.01692802690092679
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_2/visuals/visual_9/World/mesh",
+        "bounds": {
+          "min": [
+            -0.4654830330963521,
+            -0.37384398967953403,
+            0.19511696341327797
+          ],
+          "max": [
+            -0.41431202482247215,
+            -0.3026489806029783,
+            0.21204497051393997
+          ],
+          "size": [
+            0.05117100827387994,
+            0.07119500907655574,
+            0.016928007100662
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_2/visuals/visual_10/World/mesh",
+        "bounds": {
+          "min": [
+            -0.3853720224595848,
+            -0.39486799545470885,
+            -0.196780027160644
+          ],
+          "max": [
+            0.3799720035100382,
+            -0.38151896666876384,
+            -0.15312600141950397
+          ],
+          "size": [
+            0.7653440259696229,
+            0.013349028785945016,
+            0.04365402574114002
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_2/visuals/visual_11/World/mesh",
+        "bounds": {
+          "min": [
+            -0.38537199151714646,
+            0.3838239818077869,
+            -0.1967799962182045
+          ],
+          "max": [
+            0.3799720344524765,
+            0.3971730105937319,
+            -0.15312597047706447
+          ],
+          "size": [
+            0.7653440259696229,
+            0.013349028785945016,
+            0.04365402574114002
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_2/collisions/collision_0/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_2/collisions/collision_1/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_2/collisions/collision_2/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_2/collisions/collision_3/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_2/collisions/collision_4/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_2/collisions/collision_5/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_2/collisions/collision_6/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_2/collisions/collision_7/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_2/collisions/collision_8/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_2/collisions/collision_9/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_2/collisions/collision_10/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_2/collisions/collision_11/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_3/visuals/visual_0/World/mesh",
+        "bounds": {
+          "min": [
+            -0.38537205639576944,
+            -0.38152001685623294,
+            0.3226829760514886
+          ],
+          "max": [
+            -0.3675729906105604,
+            0.3838239933128756,
+            0.7142540222903484
+          ],
+          "size": [
+            0.01779906578520901,
+            0.7653440101691085,
+            0.3915710462388598
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_3/visuals/visual_1/World/mesh",
+        "bounds": {
+          "min": [
+            -0.41431205394176535,
+            -0.4237910079627016,
+            0.27307095773605494
+          ],
+          "max": [
+            -0.3876140056838591,
+            0.42609599793914993,
+            0.8067860022577431
+          ],
+          "size": [
+            0.026698048257906226,
+            0.8498870059018515,
+            0.5337150445216882
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_3/visuals/visual_2/World/mesh",
+        "bounds": {
+          "min": [
+            -0.367573006877463,
+            0.3660249580372567,
+            0.32268300646352804
+          ],
+          "max": [
+            0.3621729934668921,
+            0.38382399260560607,
+            0.7142540512878477
+          ],
+          "size": [
+            0.7297460003443551,
+            0.01779903456834936,
+            0.39157104482431965
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_3/visuals/visual_3/World/mesh",
+        "bounds": {
+          "min": [
+            -0.3853720129019026,
+            0.3838239604230316,
+            0.3413850068430892
+          ],
+          "max": [
+            0.3799720130677204,
+            0.3971729892089766,
+            0.3850390325842292
+          ],
+          "size": [
+            0.7653440259696229,
+            0.013349028785945016,
+            0.04365402574114002
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_3/visuals/visual_4/World/mesh",
+        "bounds": {
+          "min": [
+            -0.3675730365821916,
+            -0.38151903257477215,
+            0.32268297675879837
+          ],
+          "max": [
+            0.36217296376212327,
+            -0.363721011285384,
+            0.7142540215830777
+          ],
+          "size": [
+            0.7297460003443148,
+            0.017798021289388177,
+            0.39157104482427935
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_3/visuals/visual_5/World/mesh",
+        "bounds": {
+          "min": [
+            0.3621729474952206,
+            -0.38152004656100286,
+            0.32268300575625747
+          ],
+          "max": [
+            0.3799720132804296,
+            0.38382396360810567,
+            0.7142540519951172
+          ],
+          "size": [
+            0.01779906578520901,
+            0.7653440101691085,
+            0.3915710462388597
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_3/visuals/visual_6/World/mesh",
+        "bounds": {
+          "min": [
+            -0.36757302102259753,
+            -0.3637210409901527,
+            0.3404819674772416
+          ],
+          "max": [
+            0.3621729920523555,
+            0.3660250018871226,
+            0.34048202547224254
+          ],
+          "size": [
+            0.729746013074953,
+            0.7297460428772753,
+            5.799500096825838e-08
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_3/visuals/visual_7/World/mesh",
+        "bounds": {
+          "min": [
+            -0.36757302066898295,
+            -0.3637210406365381,
+            0.3315829642099534
+          ],
+          "max": [
+            0.3621729924059701,
+            0.3660250022407372,
+            0.3315830222049544
+          ],
+          "size": [
+            0.7297460130749531,
+            0.7297460428772753,
+            5.799500096825838e-08
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_3/visuals/visual_8/World/mesh",
+        "bounds": {
+          "min": [
+            -0.4654830516520723,
+            -0.3026490033001084,
+            0.7332819991059295
+          ],
+          "max": [
+            -0.4493840210189041,
+            0.30190797576113515,
+            0.7502099813033727
+          ],
+          "size": [
+            0.0160990306331682,
+            0.6045569790612435,
+            0.01692798219744318
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_3/visuals/visual_9/World/mesh",
+        "bounds": {
+          "min": [
+            -0.4654830544811076,
+            -0.3738440110642888,
+            0.7332819962768942
+          ],
+          "max": [
+            -0.4143120462072295,
+            -0.3026490019877348,
+            0.7502099586740724
+          ],
+          "size": [
+            0.051171008273878105,
+            0.07119500907655396,
+            0.016927962397178198
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_3/visuals/visual_10/World/mesh",
+        "bounds": {
+          "min": [
+            -0.465483027629137,
+            0.3019079730551255,
+            0.7332820231288658
+          ],
+          "max": [
+            -0.41431201935525885,
+            0.3731029821316795,
+            0.750209985526044
+          ],
+          "size": [
+            0.05117100827387816,
+            0.07119500907655396,
+            0.016927962397178198
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_3/visuals/visual_11/World/mesh",
+        "bounds": {
+          "min": [
+            -0.38537204384434093,
+            -0.39486801683946415,
+            0.3413849759006497
+          ],
+          "max": [
+            0.37997198212528205,
+            -0.38151898805351914,
+            0.3850390016417897
+          ],
+          "size": [
+            0.7653440259696229,
+            0.013349028785945016,
+            0.04365402574114002
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_3/collisions/collision_0/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_3/collisions/collision_1/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_3/collisions/collision_2/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_3/collisions/collision_3/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_3/collisions/collision_4/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_3/collisions/collision_5/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_3/collisions/collision_6/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_3/collisions/collision_7/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_3/collisions/collision_8/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_3/collisions/collision_9/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_3/collisions/collision_10/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_68446c00eeed26264c3aee8e9d3a6ffa/link_3/collisions/collision_11/World/mesh",
+        "bounds": null,
+        "collision": false
+      }
+    ],
+    "physics_validated": false,
+    "up_axis": "Z"
+  },
+  "T20": {
+    "usd": "/data0/ouziyi/workspace/franka_validation_kn/native_tasks/out/assets_raw_v3/T20/object.usd",
+    "bounds": {
+      "min": [
+        -0.6650799053857851,
+        -0.6541410538106334,
+        -0.4259390426407246
+      ],
+      "max": [
+        0.6677030161865938,
+        0.6637290500581242,
+        0.4636700384391132
+      ],
+      "size": [
+        1.3327829215723788,
+        1.3178701038687577,
+        0.8896090810798378
+      ]
+    },
+    "links": [
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/base",
+        "bounds": null
+      },
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/link_1",
+        "bounds": {
+          "min": [
+            -0.5842730248441286,
+            -0.6541410538106334,
+            -0.4259390426407246
+          ],
+          "max": [
+            0.6677030161865938,
+            0.6637290500581242,
+            0.4636700384391132
+          ],
+          "size": [
+            1.2519760410307224,
+            1.3178701038687577,
+            0.8896090810798378
+          ]
+        }
+      },
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/link_0",
+        "bounds": {
+          "min": [
+            -0.6650799053857851,
+            -0.35656407721767414,
+            -0.4259390050371441
+          ],
+          "max": [
+            -0.5315577975635272,
+            0.6637289538573629,
+            0.4636230185399494
+          ],
+          "size": [
+            0.13352210782225793,
+            1.0202930310750369,
+            0.8895620235770936
+          ]
+        }
+      }
+    ],
+    "joints": [
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/joints/joint_0",
+        "type": "PhysicsRevoluteJoint",
+        "body0": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/link_1",
+        "body1": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/link_0",
+        "world_axis": [
+          3.9736430190388665e-08,
+          3.973642881405227e-08,
+          -0.9999999999999984
+        ],
+        "world_anchor": [
+          -0.5477944187728817,
+          0.6430403977129231,
+          -0.4259389899076646
+        ],
+        "lower": 0.0,
+        "upper": 90.0
+      }
+    ],
+    "drives": [
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/joints/joint_0",
+        "type": "angular",
+        "stiffness": 0.0,
+        "damping": 0.0
+      }
+    ],
+    "masses": [
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/base",
+        "mass": 0.0,
+        "density": 0.0
+      },
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/link_1",
+        "mass": 0.0,
+        "density": 0.0
+      },
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/link_0",
+        "mass": 0.0,
+        "density": 0.0
+      }
+    ],
+    "mesh_count": 36,
+    "mesh_bounds": [
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/link_1/visuals/visual_0/World/mesh",
+        "bounds": {
+          "min": [
+            -0.5315580216173713,
+            -0.6541410538106334,
+            -0.42589204254543633
+          ],
+          "max": [
+            0.6677030161865938,
+            0.6637290500581242,
+            0.4636700384391132
+          ],
+          "size": [
+            1.1992610378039652,
+            1.3178701038687577,
+            0.8895620809845495
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/link_1/visuals/visual_1/World/mesh",
+        "bounds": {
+          "min": [
+            -0.5842730248441286,
+            -0.6475520106977211,
+            -0.4259390426407246
+          ],
+          "max": [
+            -0.5315579746352825,
+            -0.36140697160514257,
+            0.46362295178711427
+          ],
+          "size": [
+            0.05271505020884604,
+            0.2861450390925785,
+            0.8895619944278388
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/link_1/visuals/visual_2/World/mesh",
+        "bounds": {
+          "min": [
+            -0.574389019399523,
+            -0.6170779979806341,
+            -0.32035805549092955
+          ],
+          "max": [
+            -0.5612099783042657,
+            -0.36140697619330875,
+            0.35266297369730504
+          ],
+          "size": [
+            0.01317904109525736,
+            0.25567102178732537,
+            0.6730210291882346
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/link_1/collisions/collision_0/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/link_1/collisions/collision_1/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/link_1/collisions/collision_2/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/link_0/visuals/visual_0/World/mesh",
+        "bounds": {
+          "min": [
+            -0.5842728769216265,
+            -0.3559810879150392,
+            -0.4259390050371441
+          ],
+          "max": [
+            -0.5315577975635271,
+            0.6637289538573631,
+            0.46362301853994936
+          ],
+          "size": [
+            0.05271507935809949,
+            1.0197100417724023,
+            0.8895620235770935
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/link_0/visuals/visual_1/World/mesh",
+        "bounds": {
+          "min": [
+            -0.5753398056761972,
+            0.504576916504525,
+            -0.30219898287490593
+          ],
+          "max": [
+            -0.5743878576018144,
+            0.534635957233331,
+            -0.274560963511384
+          ],
+          "size": [
+            0.0009519480743828135,
+            0.030059040728806052,
+            0.02763801936352195
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/link_0/visuals/visual_2/World/mesh",
+        "bounds": {
+          "min": [
+            -0.5753418325099287,
+            0.49737593036836636,
+            -0.30836997124401366
+          ],
+          "max": [
+            -0.5743988257962998,
+            0.5048129522791921,
+            -0.27482098995971216
+          ],
+          "size": [
+            0.0009430067136289022,
+            0.007437021910825736,
+            0.033548981284301505
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/link_0/visuals/visual_3/World/mesh",
+        "bounds": {
+          "min": [
+            -0.5753478532680417,
+            0.4800429294698844,
+            -0.3022339717766019
+          ],
+          "max": [
+            -0.5744018066723092,
+            0.49474793290490177,
+            -0.2748149702906562
+          ],
+          "size": [
+            0.000946046595732497,
+            0.01470500343501735,
+            0.02741900148594567
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/link_0/visuals/visual_4/World/mesh",
+        "bounds": {
+          "min": [
+            -0.5753558412546848,
+            0.45578494173215056,
+            -0.30222798247404514
+          ],
+          "max": [
+            -0.5744078274287123,
+            0.47745793675782544,
+            -0.27480698395553826
+          ],
+          "size": [
+            0.0009480138259724269,
+            0.02167299502567488,
+            0.02742099851850688
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/link_0/visuals/visual_5/World/mesh",
+        "bounds": {
+          "min": [
+            -0.5753638292406541,
+            0.43154394131825485,
+            -0.3022199666128911
+          ],
+          "max": [
+            -0.5744158154146413,
+            0.4532179496228908,
+            -0.2747989680943439
+          ],
+          "size": [
+            0.000948013826012839,
+            0.02167400830463595,
+            0.02742099851854718
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/link_0/visuals/visual_6/World/mesh",
+        "bounds": {
+          "min": [
+            -0.5753688359669586,
+            0.4182709411926896,
+            -0.2934249739783566
+          ],
+          "max": [
+            -0.5744238633677706,
+            0.4286409276747923,
+            -0.2896789706162191
+          ],
+          "size": [
+            0.0009449725991880209,
+            0.010369986482102689,
+            0.0037460033621374844
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/link_0/visuals/visual_7/World/mesh",
+        "bounds": {
+          "min": [
+            -0.5753768245711866,
+            0.39335193735299784,
+            -0.30220798759742146
+          ],
+          "max": [
+            -0.5744278569645223,
+            0.417704936021628,
+            -0.2747899692046216
+          ],
+          "size": [
+            0.0009489676066642971,
+            0.024352998668630166,
+            0.027418018392799837
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/link_0/visuals/visual_8/World/mesh",
+        "bounds": {
+          "min": [
+            -0.5753788513374459,
+            0.3881139407749009,
+            -0.302199970980919
+          ],
+          "max": [
+            -0.5744358450069169,
+            0.39204394435268886,
+            -0.27478499323677646
+          ],
+          "size": [
+            0.0009430063305290171,
+            0.003930003577787944,
+            0.027414977744142532
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/link_0/visuals/visual_9/World/mesh",
+        "bounds": {
+          "min": [
+            -0.5753858259219861,
+            0.3669499407405273,
+            -0.3021969915899392
+          ],
+          "max": [
+            -0.5744378122396995,
+            0.3850129506528201,
+            -0.27478198348168004
+          ],
+          "size": [
+            0.0009480136822865859,
+            0.018063009912292816,
+            0.027415008108259142
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/link_0/visuals/visual_10/World/mesh",
+        "bounds": {
+          "min": [
+            -0.5743888737352821,
+            -0.3559810833749542,
+            -0.34671599768065947
+          ],
+          "max": [
+            -0.5612098019197127,
+            0.6200769522735085,
+            0.3790200338213089
+          ],
+          "size": [
+            0.013179071815569432,
+            0.9760580356484627,
+            0.7257360315019683
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/link_0/visuals/visual_11/World/mesh",
+        "bounds": {
+          "min": [
+            -0.5645048677710829,
+            -0.263013093868948,
+            -0.2920360037789305
+          ],
+          "max": [
+            -0.5612098060609239,
+            0.5705399466676525,
+            0.3174780275060378
+          ],
+          "size": [
+            0.0032950617101590307,
+            0.8335530405366005,
+            0.6095140312849683
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/link_0/visuals/visual_12/World/mesh",
+        "bounds": {
+          "min": [
+            -0.665079905385785,
+            -0.3565640772176739,
+            -0.3788430240507883
+          ],
+          "max": [
+            -0.5810828597571176,
+            -0.2879280420069057,
+            0.4193319891191751
+          ],
+          "size": [
+            0.08399704562866739,
+            0.06863603521076822,
+            0.7981750131699634
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/link_0/visuals/visual_13/World/mesh",
+        "bounds": {
+          "min": [
+            -0.6154518828227649,
+            -0.3439590932984906,
+            0.2933729765948879
+          ],
+          "max": [
+            -0.5692318741816813,
+            -0.29849409666277554,
+            0.3506479774724668
+          ],
+          "size": [
+            0.046220008641083554,
+            0.04546499663571507,
+            0.05727500087757886
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/link_0/visuals/visual_14/World/mesh",
+        "bounds": {
+          "min": [
+            -0.6239058851668567,
+            -0.3439590708508658,
+            -0.27154101185444723
+          ],
+          "max": [
+            -0.569231851734016,
+            -0.29849407387917826,
+            -0.2142650122631357
+          ],
+          "size": [
+            0.05467403343284072,
+            0.045464996971687544,
+            0.05727599959131152
+          ]
+        },
+        "collision": false
+      },
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/link_0/collisions/collision_0/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/link_0/collisions/collision_1/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/link_0/collisions/collision_2/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/link_0/collisions/collision_3/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/link_0/collisions/collision_4/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/link_0/collisions/collision_5/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/link_0/collisions/collision_6/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/link_0/collisions/collision_7/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/link_0/collisions/collision_8/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/link_0/collisions/collision_9/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/link_0/collisions/collision_10/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/link_0/collisions/collision_11/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/link_0/collisions/collision_12/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/link_0/collisions/collision_13/World/mesh",
+        "bounds": null,
+        "collision": false
+      },
+      {
+        "path": "/partnet_c3bb5f3c842a6c2d178e7d331e641179/link_0/collisions/collision_14/World/mesh",
+        "bounds": null,
+        "collision": false
+      }
+    ],
+    "physics_validated": false,
+    "up_axis": "Z"
+  }
+}

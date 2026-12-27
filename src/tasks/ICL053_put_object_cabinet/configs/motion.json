@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "parameters": {
+    "minimum_free_vram_mib": 12288,
+    "planner": "cuRobo",
+    "controller_parameters": "Per-case source YAML: t04_motion and motion_execution",
+    "joint_control": "Retained held-target controller; original contact timing preserved"
+  }
+}
