@@ -2,7 +2,12 @@
   "schema_version": 1,
   "parameters": {
     "task_id": "ICL034",
-    "asset_manifests": [],
-    "scene_config_sources": []
+    "asset_manifests": [
+      "assets/manifest.json",
+      "assets/hard/manifest.json"
+    ],
+    "scene_config_sources": [
+      "configs/hard_sample.json"
+    ]
   }
 }
