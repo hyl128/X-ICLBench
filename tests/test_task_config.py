@@ -2,6 +2,7 @@
 import unittest
 import hashlib
 import json
+import subprocess
 from pathlib import Path
 
 from core.common.task_config import CONFIG_NAMES, TaskConfig
@@ -48,6 +49,19 @@ class TaskConfigTests(unittest.TestCase):
                 for path in public:
                     text = path.read_text(encoding='utf-8')
                     self.assertFalse(any(token in text for token in forbidden), path)
+
+    def test_owned_task_assets_are_local_and_do_not_embed_machine_paths(self):
+        forbidden = (b'/nas/', b'/data0/', b'/data1/', b'/autodl-fs/', b'/root/autodl-fs/')
+        for name in self.OWNED_TASKS:
+            task = ROOT / 'src' / 'tasks' / name
+            manifest = json.loads((task / 'task_manifest.json').read_text())
+            with self.subTest(task=name):
+                for relative in manifest.get('required_files', []):
+                    self.assertTrue((task / relative).is_file(), relative)
+                for path in task.rglob('*'):
+                    if not path.is_file() or path.suffix.lower() not in {'.usd', '.usda', '.usdc', '.usdz'}:
+                        continue
+                    self.assertFalse(any(token in path.read_bytes() for token in forbidden), path)
 
     def test_config_loader_rejects_missing_schema(self):
         self.assertEqual(len(CONFIG_NAMES), 7)

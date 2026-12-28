@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "parameters": {
-    "profile_directory": "configs/controller_profiles",
+    "profile_directory": "x5",
     "profile_path_environment": "ICL017_PROFILE_PATH",
     "motion_constants": "x5/task.py"
   }

@@ -1,6 +1,6 @@
 {
   "task_id": "ICL030",
-  "source": "official RoboDojo classify_objects family",
+  "source": "bundled task assets",
   "geometry_policy": "retain official visual/collision meshes; rigid approximation for doll/watch",
   "assets": [
     {
@@ -8,8 +8,7 @@
       "category": "basket",
       "index": 2,
       "usd": "assets/Object/RoboDojo/Geometry/basket/00002/object.usd",
-      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Geometry/basket/00002/object.usdz",
-      "source_sha256": "437f8357aba77943b451b57e0848d91a8d77cd6a00af367111cde21beac6548e",
+      "source": "bundled task asset",
       "rotation_xyz_deg": [
         0,
         0,
@@ -37,17 +36,16 @@
           "approximation": "sdf"
         }
       ],
-      "license": "inherited_official_asset; not republished",
+      "license": "project_bundle",
       "status": "authored_pending_PhysX",
-      "usd_sha256": "41ccb5136c625d6d0e782cdd62336060fb6ce383e1c02f66f6f699e2b6e01830"
+      "usd_sha256": "2b8fc5a19cc6ceba99bc71636f547461e812adbb59583b884f68b5f131432096"
     },
     {
       "kind": "Geometry",
       "category": "basket",
       "index": 3,
       "usd": "assets/Object/RoboDojo/Geometry/basket/00003/object.usd",
-      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Geometry/basket/00003/object.usdz",
-      "source_sha256": "90720dd68441a1ec4c43c2833e7bca2b4000753d3bd28885a2e958c1e83ef9fa",
+      "source": "bundled task asset",
       "rotation_xyz_deg": [
         0,
         0,
@@ -75,17 +73,16 @@
           "approximation": "sdf"
         }
       ],
-      "license": "inherited_official_asset; not republished",
+      "license": "project_bundle",
       "status": "authored_pending_PhysX",
-      "usd_sha256": "cfeacaa469c50b8b8a4f219321bc850d3a8cc3ef5fbe04745c234bfdc9b5b40e"
+      "usd_sha256": "2b8fc5a19cc6ceba99bc71636f547461e812adbb59583b884f68b5f131432096"
     },
     {
       "kind": "Geometry",
       "category": "basket",
       "index": 4,
       "usd": "assets/Object/RoboDojo/Geometry/basket/00004/object.usd",
-      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Geometry/basket/00004/object.usdz",
-      "source_sha256": "8903f95dad09cee4387b6a51bb375aaa230f29afaed5c9b10534527540fc6ba3",
+      "source": "bundled task asset",
       "rotation_xyz_deg": [
         0,
         0,
@@ -113,17 +110,16 @@
           "approximation": "sdf"
         }
       ],
-      "license": "inherited_official_asset; not republished",
+      "license": "project_bundle",
       "status": "authored_pending_PhysX",
-      "usd_sha256": "8e82d54b9055a9cccf24f8575e22ab7468cb498d71f86cce7455673f8ae8633e"
+      "usd_sha256": "2b8fc5a19cc6ceba99bc71636f547461e812adbb59583b884f68b5f131432096"
     },
     {
       "kind": "Rigid",
       "category": "figurine",
       "index": 0,
       "usd": "assets/Object/RoboDojo/Rigid/figurine/00000/object.usd",
-      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/figurine/00000/object.usdz",
-      "source_sha256": "f95df3387a6c71b6842bcb5ce7b8d17b090db1fca62b41bfe1686309846965f3",
+      "source": "bundled task asset",
       "rotation_xyz_deg": [
         90,
         0,
@@ -151,17 +147,16 @@
           "approximation": "convexDecomposition"
         }
       ],
-      "license": "inherited_official_asset; not republished",
+      "license": "project_bundle",
       "status": "authored_pending_PhysX",
-      "usd_sha256": "826310806aa0f7e6aa2a441a8d4e8a1e68296e5beb33b413cb3563d6d2688f98"
+      "usd_sha256": "40ed1e2a945c918466bbabcdf71b7e81c8e7eb01b78a0a0b5c64d4767f17d17e"
     },
     {
       "kind": "Rigid",
       "category": "pen",
       "index": 0,
       "usd": "assets/Object/RoboDojo/Rigid/pen/00000/object.usd",
-      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/pen/00000/object.usdz",
-      "source_sha256": "6b557305841de9ea67ebccfb237cc0c69d55a6de806f0b12a3224f33f6ab6340",
+      "source": "bundled task asset",
       "rotation_xyz_deg": [
         0,
         0,
@@ -189,17 +184,16 @@
           "approximation": "convexDecomposition"
         }
       ],
-      "license": "inherited_official_asset; not republished",
+      "license": "project_bundle",
       "status": "authored_pending_PhysX",
-      "usd_sha256": "b15b53b7f1a841c56356993ec0cf485bee6cddd2d21a9f82dca98e2de10452f8"
+      "usd_sha256": "0523dee51ba80970758f0301d649562e5816027486405d8777ab8ee513f61e9a"
     },
     {
       "kind": "Rigid",
       "category": "watch",
       "index": 1,
       "usd": "assets/Object/RoboDojo/Rigid/watch/00001/object.usd",
-      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/watch/00001/object.usdz",
-      "source_sha256": "f3cc7b021c6770469985bdcd66d83d5485adf71fd6cca340e6a87548172309c8",
+      "source": "bundled task asset",
       "rotation_xyz_deg": [
         0,
         90,
@@ -271,17 +265,16 @@
           "approximation": "convexDecomposition"
         }
       ],
-      "license": "inherited_official_asset; not republished",
+      "license": "project_bundle",
       "status": "authored_pending_PhysX",
-      "usd_sha256": "7e42f668dfd0eec8de221393554a0080e36eaff3dc2496556d906169f4aac18e"
+      "usd_sha256": "cb4f2c50812b567164aa84fd3742a0825430ab98d0e0b3a66fa0f2dafd1b2f2a"
     },
     {
       "kind": "Rigid",
       "category": "small_cube",
       "index": 0,
       "usd": "assets/Object/RoboDojo/Rigid/small_cube/00000/object.usd",
-      "source": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/small_cube/00000/object.usdz",
-      "source_sha256": "980fed00f62b29bd1aebdb4e33be8e98fc1ad9dd89d6240c43b9e4324ecb965b",
+      "source": "bundled task asset",
       "rotation_xyz_deg": [
         0,
         0,
@@ -313,8 +306,9 @@
           "approximation": "convexDecomposition"
         }
       ],
-      "license": "inherited_official_asset; not republished",
-      "status": "authored_pending_PhysX"
+      "license": "project_bundle",
+      "status": "authored_pending_PhysX",
+      "usd_sha256": "79a72211a0888bd0c8e271095c912d81e70eee55ac10055b5a2773dd176250ee"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "parameters": {
     "task_class": "clamp_pick_place",
-    "scene_source": "configs/clamp_pick_place.yml",
+    "scene_source": "collection_tools/franka/configs/clean_v39_scene.yml",
     "asset_manifest": "assets/x5/asset_manifest.json",
     "asset_root_argument": "ROBODOJO_ASSET_ROOT"
   }
