@@ -10,10 +10,10 @@
       "task": "ICL028_pack_objects_into_box",
       "split": "clean",
       "source_name": "episode000",
-      "source_episode": "/nas/ouziyi/datasets/sim/ICL028_pack_objects_into_box/clean/episode000",
+      "source_episode": "datasets/sim/ICL028_pack_objects_into_box/clean/episode000",
       "source_relative": "clean/episode000",
       "delivery_episode": "episode000",
-      "delivery_nas": "/nas/ouziyi/datasets/sim_franka/ICL028_pack_objects_into_box/clean/episode000",
+      "delivery_nas": "datasets/sim_franka/ICL028_pack_objects_into_box/clean/episode000",
       "seed": 28108,
       "source_version": "2813ebd9de1db86ddb83d3eaf6d3947f4218f50521bafc26a625c79036f225a8",
       "source_files_sha256": {
@@ -25,7 +25,7 @@
         "seed.json": "8bf4815052d8984b1bc059cd571804926aa6bd9afc904210929631d383df8db0",
         "source_layout.json": "1944f13ca44a50c34134d3b299ed4db3dedae0fc5336eb4e4b95b6babc104dcb"
       },
-      "source_head_video": "/nas/ouziyi/datasets/sim/ICL028_pack_objects_into_box/clean/episode000/video.mp4",
+      "source_head_video": "datasets/sim/ICL028_pack_objects_into_box/clean/episode000/video.mp4",
       "source_duration_s": 94.633333,
       "duration_limit_s": 98.633333,
       "source_profile": "clean_source_profile.json",
@@ -511,7 +511,7 @@
             ],
             "source": {
               "method": "dimensioned thin-wall reconstruction from human shallow cardboard tray; inspected RoboTwin wooden_box used as geometric reference, not copied mesh",
-              "reference": "/data0/ouziyi/assets_external/robotwin_od/2.0-2025-10-13/raw/objects/042_wooden_box/visual/base0.glb",
+              "reference": ".",
               "reference_sha256": "8467f1844fd9443ef97f4e1d49667dab65ec1aa38bfcf64a21f4cf12c4081777"
             },
             "sha256": "298f706d2a4493bd9651077a9762a48bbb3b2caba46c54966bb739c58c3bc8ae",
@@ -9733,7 +9733,7 @@
             ],
             "source": {
               "method": "RoboTwin wooden cube GLB converted to Z-up USD, resized and painted to human reference",
-              "source": "/data0/ouziyi/assets_external/robotwin_od/2.0-2025-10-13/raw/objects/086_woodenblock/visual/base0.glb",
+              "source": ".",
               "source_sha256": "32df275334333911566565bb0d24074c640b71260f7df7ef23a5a77261009c09",
               "license": "inherited RoboTwin-OD source distribution; see assets/source_notes.json; not published externally"
             },
@@ -17448,7 +17448,7 @@
             ],
             "source": {
               "method": "RoboTwin wooden cube GLB converted to Z-up USD, resized and painted to human reference",
-              "source": "/data0/ouziyi/assets_external/robotwin_od/2.0-2025-10-13/raw/objects/086_woodenblock/visual/base0.glb",
+              "source": ".",
               "source_sha256": "32df275334333911566565bb0d24074c640b71260f7df7ef23a5a77261009c09",
               "license": "inherited RoboTwin-OD source distribution; see assets/source_notes.json; not published externally"
             },
@@ -25163,7 +25163,7 @@
             ],
             "source": {
               "method": "RoboTwin wooden cube GLB converted to Z-up USD, resized and painted to human reference",
-              "source": "/data0/ouziyi/assets_external/robotwin_od/2.0-2025-10-13/raw/objects/086_woodenblock/visual/base0.glb",
+              "source": ".",
               "source_sha256": "32df275334333911566565bb0d24074c640b71260f7df7ef23a5a77261009c09",
               "license": "inherited RoboTwin-OD source distribution; see assets/source_notes.json; not published externally"
             },
@@ -32878,7 +32878,7 @@
             ],
             "source": {
               "method": "RoboTwin wooden cube GLB converted to Z-up USD, resized and painted to human reference",
-              "source": "/data0/ouziyi/assets_external/robotwin_od/2.0-2025-10-13/raw/objects/086_woodenblock/visual/base0.glb",
+              "source": ".",
               "source_sha256": "32df275334333911566565bb0d24074c640b71260f7df7ef23a5a77261009c09",
               "license": "inherited RoboTwin-OD source distribution; see assets/source_notes.json; not published externally"
             },

@@ -13,7 +13,7 @@ from uuid import uuid4
 from install_replay import ROOT, read, sha, write
 
 
-TARGET = Path('/nas/ouziyi/datasets/sim/ICL016_unscrew_bottle_cap')
+TARGET = Path('datasets/sim/ICL016_unscrew_bottle_cap')
 STAGING = TARGET / '.incoming_icl016_20261126'
 REPORT = ROOT / 'reports/nas_upload'
 SESSIONS = tuple(f'session_{index:03d}' for index in range(75))
@@ -28,7 +28,7 @@ TRAJECTORIES = {'joint.parquet': 8, 'ee_pose.parquet': 7, 'ee_delta.parquet': 6}
 REQUIRED = set(VIDEO_NAMES.values()) | set(TRAJECTORIES) | {
     'depth.parquet', 'trajectory.jsonl', 'video_frames.jsonl', 'episode.json', 'replay_audit.json'}
 HARD_REQUIRED = {'hard_scene.json', 'hard_scene_overrides.usda', 'distractor_catalog.json'}
-SHARED_ASSETS = Path('/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors')
+SHARED_ASSETS = Path('assets/distractors')
 
 
 def json_bytes(value):
@@ -88,7 +88,7 @@ def objects_for_assets(assets):
         path_map[str(path)] = record(path, asset['sha256']).as_posix()
         for name, checksum in asset.get('dependencies', {}).items():
             record(Path(asset['catalog_directory']) / name, checksum)
-    hdr = Path('/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Background/brown_photostudio_02_4k.hdr')
+    hdr = Path('assets/Background/brown_photostudio_02_4k.hdr')
     hdr_dest = Path('assets/Background') / hdr.name
     path_map[str(hdr)] = hdr_dest.as_posix()
     files[hdr_dest] = (hdr, None)

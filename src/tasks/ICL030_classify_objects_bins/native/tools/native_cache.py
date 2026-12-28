@@ -6,7 +6,7 @@ def cache_binds(root):
     report=json.loads((root/'configs/native_asset_cache.json').read_text())
     if not report.get('verified'):raise RuntimeError('Native asset cache not verified')
     source=Path(report['source_root']);cache=Path(report['cache_root'])
-    if str(source)!='/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets':raise ValueError('Unexpected native asset source')
+    if str(source)!='.':raise ValueError('Unexpected native asset source')
     cache.resolve().relative_to(root.resolve())
     for row in report['files']:
         p=cache/row['path'];stat=p.stat()

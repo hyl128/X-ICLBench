@@ -9,7 +9,7 @@ import matplotlib.pyplot as plt
 from mpl_toolkits.mplot3d.art3d import Poly3DCollection
 
 ROOT=Path(__file__).resolve().parents[1]
-SOURCE=Path('/data0/ouziyi/assets_external/robotwin_od/2.0-2025-10-13/raw/objects')
+SOURCE=Path('.')
 
 def main():
     candidates=[]

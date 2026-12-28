@@ -59,7 +59,7 @@
   "provenance": {
     "dataset": "RoboDojo",
     "model_id": "Rigid/bowl/00001",
-    "uri": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Rigid/bowl/00001/object.usdz",
+    "uri": "assets/Object/RoboDojo/Rigid/bowl/00001/object.usdz",
     "sha256": "86bfd510726f18e6db20d421ee6cdbeabd8c7aaa84c1c579d55d7c3dc671a727",
     "description": "Pale green bowl using referenced official geometry and native collision; cavity physics pending",
     "license": "inherited_from_official_asset"

@@ -12,7 +12,7 @@ from pathlib import Path
 from types import SimpleNamespace
 
 ROOT = Path(__file__).resolve().parents[1]
-REPO = Path(os.environ.get("ICL018_ROBODOJO_REPO", "/data0/ouziyi/workspace/RoboDojo"))
+REPO = Path(os.environ.get("ICL018_ROBODOJO_REPO", "."))
 ASSET_VARIANTS = (
     "standard", "dark_rubber_feet", "matte_lid_grip", "closed_lid", "closed_lid_grip",
     "closed_lid_weighted", "closed_lid_supported", "closed_lid_antislip",

@@ -13,7 +13,7 @@ B = Path(__file__).resolve().parents[1]
 REMOTE = r'''
 import hashlib,json,os,pathlib,sys,time
 x=json.load(sys.stdin);root=pathlib.Path(x['root']);counts={'clean':0,'hard':0};durations=[];total_bytes=0;total_files=0
-assert root==pathlib.Path('/nas/ouziyi/datasets/sim_franka/ICL030_classify_objects_bins') and not root.is_symlink()
+assert root==pathlib.Path('datasets/sim_franka/ICL030_classify_objects_bins') and not root.is_symlink()
 for row in x['rows']:
  p=root/row['output'];assert p.is_dir() and not p.is_symlink(),str(p)
  actual={}

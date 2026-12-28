@@ -2,7 +2,7 @@
 import argparse, json, math, os, sys
 from pathlib import Path
 HERE=Path(__file__).resolve().parent
-REPO=Path('/autodl-fs/data/ouziyi/workspace/RoboDojo')
+REPO=Path('.')
 sys.path[:0]=[str(HERE.parent/'icl010'),str(HERE.parent),str(REPO)]
 
 def main():

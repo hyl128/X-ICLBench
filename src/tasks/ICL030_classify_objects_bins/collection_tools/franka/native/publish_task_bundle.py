@@ -20,7 +20,7 @@ ssh=SSH
 env=os.environ.copy(); env.pop('LD_LIBRARY_PATH',None)
 REMOTE=r'''
 import ctypes,fcntl,hashlib,json,os,pathlib,re,sys,time
-x=json.load(sys.stdin);root=pathlib.Path('/nas/ouziyi/datasets/sim_franka/ICL030_classify_objects_bins')
+x=json.load(sys.stdin);root=pathlib.Path('datasets/sim_franka/ICL030_classify_objects_bins')
 allowed={'shared_assets.tar.gz','task_reproduction.tar.gz','DELIVERY.json','source_output_mapping.json','final_delivery_audit.json','README.txt','ICL030_delivery_retrospective.txt','SHA256SUMS.json'}
 assert set(x['files'])==allowed and re.fullmatch('[a-f0-9]{64}',x['manifest'])
 assert root.is_dir() and not root.is_symlink()

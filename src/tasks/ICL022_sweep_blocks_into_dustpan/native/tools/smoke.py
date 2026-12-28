@@ -15,7 +15,7 @@ def main():
     parser.add_argument('--layout', type=Path)
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=False)
-    repo = Path('/data0/ouziyi/workspace/RoboDojo')
+    repo = Path('.')
     layout = args.layout or asset_root(repo) / 'Eval_Layout/RoboDojo/arx_x5/0/sweep_blocks_0.json'
     layout_spec = json.loads(layout.read_text())
     selection = resolve_gpu_selection(args.gpu, graphics_order='kit_pci')

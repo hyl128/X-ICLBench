@@ -1,7 +1,7 @@
 """Single owned resident Isaac app; at most one active scene."""
 import os,sys,time,json,traceback,fcntl,hashlib,uuid
 from pathlib import Path
-T=Path(__file__).resolve().parents[1];R=T/'runtime';sys.path[:0]=[str(T/'code'),'/autodl-fs/data/kangning']
+T=Path(__file__).resolve().parents[1];R=T/'runtime';sys.path[:0]=[str(T/'code'),'.']
 lock=(R/'resident.lock').open('a');fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
 owner=json.loads((T/'reports/owner.json').read_text());C=Path('/root/autodl-tmp/ljx-f/tasks/ICL057_play_Xylophone_38084/coordination_38084');assert json.loads((C/'claims/ICL028/owner.json').read_text())['claim_id']==owner['claim_id']
 reservation=json.loads((T/'reports/resource_reservation.json').read_text());assert reservation['status']=='active'

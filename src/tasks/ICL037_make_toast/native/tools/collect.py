@@ -198,9 +198,9 @@ def finish_capture(planned, captured):
     result = read(captured/'result.json')
     code = 0
     if result.get('capture_pending_encoding'):
-        shared = '/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo'
+        shared = '.'
         encoding_env = dict(os.environ, PYTHONPATH=shared, OPENBLAS_NUM_THREADS='1', OMP_NUM_THREADS='2')
-        args = ['/data0/ouziyi/miniconda3/envs/RoboDojo/bin/python', '-B', str(ROOT / 'tools/recover_recording.py'),
+        args = ['.', '-B', str(ROOT / 'tools/recover_recording.py'),
                 '--finalize', str(captured), str(planned)]
         with captured.with_suffix('.encode.log').open('ab') as log:
             for retry in range(2):

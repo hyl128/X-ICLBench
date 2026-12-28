@@ -92,7 +92,7 @@
       "real_measurement_calibrated": false,
       "reason": "Explicit engineering SI spring model; prior USD2.4/.045 meant137.51/2.578 in SI, not2.4/.045. Not evidence of a physically successful trial.",
       "unit_source": "https://openusd.org/dev/api/class_usd_physics_drive_a_p_i.html",
-      "local_conversion_reference": "/data0/ouziyi/workspace/RoboDojo/third_party/IsaacLab/source/isaaclab/isaaclab/sim/schemas/schemas.py:668"
+      "local_conversion_reference": "."
     },
     "contact_patch_calibration": {
       "revision": 3,

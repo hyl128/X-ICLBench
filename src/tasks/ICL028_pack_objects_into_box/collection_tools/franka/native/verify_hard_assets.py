@@ -5,7 +5,7 @@ T=Path(__file__).resolve().parents[1]
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 start=time.monotonic()
 rows=[r for r in json.loads((T/'source/x5/HARD_SHA256_MANIFEST.json').read_text())['files'] if r['path'].startswith('hard_assets/')]
-roots=[Path('/root/autodl-fs/ouziyi/workspace/robodojo/shared_runtime/assets/distractors'),Path('/root/autodl-fs/kangning/shared_runtime/distractors_material_v2')]
+roots=[Path('assets/distractors'),Path('.')]
 records=[];missing=[]
 for row in rows:
  rel=row['path'].removeprefix('hard_assets/distractors/');found=None
@@ -16,7 +16,7 @@ for row in rows:
  else:missing.append(row)
 if missing:
  candidates={}
- p=subprocess.Popen(['rg','--files','--hidden','/root/autodl-fs/ouziyi','/root/autodl-fs/kangning','/root/autodl-tmp/ljx-f'],stdout=subprocess.PIPE,stderr=subprocess.DEVNULL,text=True)
+ p=subprocess.Popen(['rg','--files','--hidden','.','.','/root/autodl-tmp/ljx-f'],stdout=subprocess.PIPE,stderr=subprocess.DEVNULL,text=True)
  sizes={r['bytes'] for r in missing};seen=set()
  for line in p.stdout:
   f=Path(line.rstrip())
@@ -36,7 +36,7 @@ if missing:
 if missing:
  # The dataset's hard_assets export is absent. Original source retained the
  # identical task-local cache; every recovered file is bound to current SHA.
- original='/data0/huangyulin/workspace/ICL028_pack_objects_into_box/revisions/hard_v3_between/cache/hard_distractors'
+ original='.'
  names=[r['path'].removeprefix('hard_assets/distractors/') for r in missing]
  cmd='tar -C '+shlex.quote(original)+' -czf - '+' '.join(map(shlex.quote,names))
  r=subprocess.run(['ssh','-F',str(T/'configs/nas.config'),'icl028-nas',cmd],capture_output=True,timeout=120)

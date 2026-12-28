@@ -10,7 +10,7 @@ from shared_runtime.asset_paths import asset_root
 from shared_runtime.camera_profile import OFFICIAL_TABLETOP_HEIGHT_M
 
 ROOT = Path(__file__).resolve().parents[1]
-REPO = Path('/data0/ouziyi/workspace/RoboDojo')
+REPO = Path('.')
 TABLE_Z = OFFICIAL_TABLETOP_HEIGHT_M
 BRUSH_HEAD_X = .066
 BRUSH_GRIP = (-.048, 0., .013)

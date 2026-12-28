@@ -11,7 +11,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
-REPO = Path("/autodl-fs/data/ouziyi/workspace/RoboDojo")
+REPO = Path(".")
 sys.path[:0] = [str(ROOT / "icl010"), str(ROOT), str(REPO)]
 
 

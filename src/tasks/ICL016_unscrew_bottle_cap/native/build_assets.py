@@ -8,7 +8,7 @@ import numpy as np
 from pxr import Gf, Sdf, Usd, UsdGeom, UsdPhysics, UsdShade, Vt
 
 ROOT = Path(__file__).resolve().parent
-SOURCE = Path("/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/"
+SOURCE = Path("."
               "task_packages/ICL060_put_bottles_into_dustbin/assets/usd/bottle_left.usda")
 CAP_CENTER_Z = .104
 ASSETS = ROOT / "assets/Object/RoboDojo/Rigid"

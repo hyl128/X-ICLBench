@@ -3,10 +3,10 @@ from pathlib import Path
 import argparse,datetime,hashlib,json
 
 ROOT=Path(__file__).resolve().parents[1]
-BASE=Path('/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo')
-ICL030=Path('/data0/huangyulin/workspace/ICL030_classify_objects_bins')
-REFERENCES=[Path('/nas/ouziyi/RoboDojo/task/RoboDojo/tasks/pack_objects_into_box.py'),
-    Path('/nas/ouziyi/RoboDojo/task/RoboDojo/config/pack_objects_into_box.yml'),
+BASE=Path('.')
+ICL030=Path('.')
+REFERENCES=[Path('.'),
+    Path('.'),
     BASE/'task_packages/T32_sort_blocks_size/tools/t32_motion.py',
     BASE/'task_packages/T32_sort_blocks_size/tools/t32_success.py',
     BASE/'task_packages/T01_pick_place_block/tools/run_p00_oracle.py',

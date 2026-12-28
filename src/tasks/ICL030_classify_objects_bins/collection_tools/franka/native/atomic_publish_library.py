@@ -15,17 +15,17 @@ import time
 from pathlib import Path
 
 TASK = Path('@TASK_ROOT@')
-NAS_TASK = '/nas/ouziyi/datasets/sim_franka/ICL030_classify_objects_bins'
-POLICY = Path('/autodl-fs/data/ouziyi/collection_runs/nas_direct_20261116/policy.json')
+NAS_TASK = 'datasets/sim_franka/ICL030_classify_objects_bins'
+POLICY = Path('.')
 RECEIPTS = Path('@TASK_ROOT@/reports/nas_uploads')
 
 REMOTE = r'''
 import ctypes,fcntl,hashlib,json,os,pathlib,re,stat,sys
 x=json.load(sys.stdin);root=pathlib.Path(x['root'])
-expected=pathlib.Path('/nas/ouziyi/datasets/sim_franka/ICL030_classify_objects_bins')
+expected=pathlib.Path('datasets/sim_franka/ICL030_classify_objects_bins')
 assert root==expected
 assert x.get('split') in ('clean','hard') and re.fullmatch(r'episode[0-9]{3}',x.get('name',''))
-for p in (pathlib.Path('/nas/ouziyi/datasets/sim_franka'),root):
+for p in (pathlib.Path('datasets/sim_franka'),root):
  assert not p.is_symlink(),str(p)
 if x['mode']=='preflight':
  assert root.is_dir() and os.access(root,os.W_OK)

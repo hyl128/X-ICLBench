@@ -5,7 +5,7 @@ from scipy.optimize import least_squares
 from scipy.spatial.transform import Rotation
 from contact_kinematics import ContactKinematics
 from planner_boundary import LOWER,UPPER
-B=Path(__file__).resolve().parents[1];fk=ContactKinematics('/autodl-fs/data/kangning/icl061_test/robodojo_repo/Assets/Robots/franka/panda.urdf');common=yaml.safe_load((B/'configs/franka.yml').read_text());layout=json.loads((B/'source/pilot_reference/source_layout.json').read_text());out=[];rng=np.random.default_rng(30)
+B=Path(__file__).resolve().parents[1];fk=ContactKinematics('assets/Robots/franka/panda.urdf');common=yaml.safe_load((B/'configs/franka.yml').read_text());layout=json.loads((B/'source/pilot_reference/source_layout.json').read_text());out=[];rng=np.random.default_rng(30)
 for group in layout['Rigid'].values():
  for inst in group:
   label=inst['label'];p=np.array(inst['default_pos']);side='left' if p[0]<0 else 'right';base=common['robot']['arms'][side]['base_pos']+common['robot']['arms'][side]['base_quat_wxyz'];home=common['robot']['arms'][side]['initial_joint_pos'];yaw=Rotation.from_quat(np.array(inst['default_ori'])[[1,2,3,0]]).as_euler('xyz')[2];found=[]

@@ -5,7 +5,7 @@ B=Path(__file__).resolve().parents[1];start=time.monotonic()
 CMD=['ssh','-F','/dev/null','-T','-p','2222','-i','/root/.ssh/id_ed25519_196_transfer','-o','BatchMode=yes','-o','IdentitiesOnly=yes','-o','StrictHostKeyChecking=yes','-o','ConnectTimeout=8','-o','ServerAliveInterval=15','-o','ServerAliveCountMax=3','-o','HostKeyAlias=zyserver-nas','ouziyi@127.0.0.1']
 code=r'''
 import pathlib,json,tarfile,sys,io,hashlib
-r=pathlib.Path('/nas/ouziyi/datasets/sim/ICL030_classify_objects_bins');missing=set(json.loads(sys.stdin.read()));rows=[]
+r=pathlib.Path('datasets/sim/ICL030_classify_objects_bins');missing=set(json.loads(sys.stdin.read()));rows=[]
 with tarfile.open(fileobj=sys.stdout.buffer,mode='w|gz') as t:
  for split in ['clean','hard']:
   eps=sorted(p for p in (r/split).iterdir() if p.is_dir());assert len(eps)==75
@@ -42,6 +42,6 @@ with tarfile.open(bundle) as t:
 verified=[]
 for rel,x in expected.items():
  p=B/'source/x5'/rel;assert p.stat().st_size==x['bytes'] and hashlib.sha256(p.read_bytes()).hexdigest()==x['sha256'],rel
- verified.append({'remote':'/nas/ouziyi/datasets/sim/ICL030_classify_objects_bins/'+rel,'local':str(p),'bytes':x['bytes'],'sha256':x['sha256']})
+ verified.append({'remote':'datasets/sim/ICL030_classify_objects_bins/'+rel,'local':str(p),'bytes':x['bytes'],'sha256':x['sha256']})
 report={'complete':True,'episodes':len(json.loads((B/'reports/source_mapping.json').read_text())),'files':len(verified),'bytes':sum(x['bytes'] for x in verified),'elapsed_s':time.monotonic()-start,'transport':'single read-only remote tar stream through existing NAS tunnel; exact source hash verification','verified_files':verified,'bundle_bytes':bundle.stat().st_size}
 (B/'reports/source_inventory_summary.json').write_text(json.dumps(report,indent=2));bundle.unlink();print({k:v for k,v in report.items() if k!='verified_files'},flush=True)

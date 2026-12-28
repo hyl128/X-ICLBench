@@ -2,9 +2,9 @@
 set -euo pipefail
 cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.."
 root="$PWD"
-repo=/data0/ouziyi/workspace/RoboDojo
-shared=/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo
-python=/data0/ouziyi/miniconda3/envs/RoboDojo/bin/python
+repo=.
+shared=.
+python=.
 slot="${ICL018_RUNTIME_SLOT:-runtime}"
 [[ "$slot" =~ ^runtime(_gpu[0-7](_extra|_capture|_hard)?)?$ ]]
 run="$root/$slot"

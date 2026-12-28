@@ -28,7 +28,7 @@ def stage_scene():
     for name in ('Background', 'Material', 'Robots', 'Room'):
         shutil.copytree(REFERENCE / 'robodojo_assets' / name, ASSETS / name, dirs_exist_ok=True,
                         ignore=lambda base, names: [name for name in names if (Path(base) / name).is_symlink()])
-    for name, target in (('Assets', ASSETS), ('third_party', Path('/data0/ouziyi/workspace/RoboDojo/third_party'))):
+    for name, target in (('Assets', ASSETS), ('third_party', Path('.'))):
         link = repo / name
         if not link.is_symlink():
             link.symlink_to(target, target_is_directory=True)

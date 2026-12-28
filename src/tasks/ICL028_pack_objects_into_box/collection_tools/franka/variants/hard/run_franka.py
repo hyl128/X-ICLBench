@@ -4,7 +4,7 @@ import argparse, copy, hashlib, json, os, sys, time, traceback
 from pathlib import Path
 HERE=Path(__file__).resolve().parent
 ROOT=HERE.parent
-sys.path[:0]=[str(HERE),'/autodl-fs/data/kangning']
+sys.path[:0]=[str(HERE),'.']
 from franka_config import load_task_bundle,save_task_bundle,apply_native_home,install_native_robot_factory,native_camera_profile,physics_dt
 from icl061_scene import tabletop_layout,planner_table
 def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()

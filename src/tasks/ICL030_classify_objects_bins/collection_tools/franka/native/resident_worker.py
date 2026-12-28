@@ -3,7 +3,7 @@ import os,sys,time,json,traceback
 from pathlib import Path
 RUNTIME=Path('@TASK_ROOT@/runtime')
 TASK=Path('@TASK_ROOT@')
-sys.path[:0]=[str(TASK/'code'),str(TASK/'source/x5'),'/autodl-fs/data/kangning','/autodl-fs/data/kangning/icl050_franka_x5_20261117/code','/autodl-fs/data/kangning/icl059_franka_nas_exact150_20261116/code_v5']
+sys.path[:0]=[str(TASK/'code'),str(TASK/'source/x5'),'.','.','.']
 import icl059_launch as launch_module
 _original_app_config=launch_module.app_config
 def local_app_config(*args,**kwargs):

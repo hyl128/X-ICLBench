@@ -6,7 +6,7 @@ import cv2
 import numpy as np
 
 ROOT = Path(__file__).resolve().parent
-DATA = Path("/nas/ouziyi/datasets")
+DATA = Path(".")
 REVIEWED_CAPS = {"session_017": (496, 380), "session_038": (816, 612)}
 
 

@@ -8,7 +8,7 @@ import numpy as np
 import pyarrow.parquet as pq
 
 ROOT = Path(__file__).resolve().parents[1]
-HUMAN = Path("/nas/ouziyi/datasets/ICL007_dump_bin_bigbin/clean")
+HUMAN = Path("datasets/ICL007_dump_bin_bigbin/clean")
 SEED_OFFSET = 70000
 
 

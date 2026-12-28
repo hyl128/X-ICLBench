@@ -7,7 +7,7 @@
       "case_id": 0,
       "split": "clean",
       "source_name": "session_000",
-      "source_episode": "/nas/ouziyi/datasets/sim/ICL016_unscrew_bottle_cap/clean/session_000",
+      "source_episode": "datasets/sim/ICL016_unscrew_bottle_cap/clean/session_000",
       "scene_metadata": {
         "seed": 16000
       },

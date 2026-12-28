@@ -2,8 +2,8 @@
 from pathlib import Path
 import hashlib,json,datetime
 ROOT=Path(__file__).resolve().parents[1]
-BASE=Path('/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo')
-REFERENCES=[Path('/data0/ouziyi/workspace/RoboDojo/task/RoboDojo/tasks')/n for n in ('classify_objects.py','classify_objects_by_language.py')]+[
+BASE=Path('.')
+REFERENCES=[Path('.')/n for n in ('classify_objects.py','classify_objects_by_language.py')]+[
     BASE/'shared_runtime'/n for n in ('official_scene.py','native_curobo.py','camera_profile.py','synchronized_parquet.py','background_randomization.py')]+[
     BASE/'task_packages/T32_sort_blocks_size/tools'/n for n in ('t32_motion.py','t32_isaac_episode.py','t32_success.py')]
 REFERENCES += [BASE/'shared_runtime'/n for n in ('gpu_identity.py','hard_scene.py','hard_lighting.py','clutter_selection.py','hard_scene_usd.py')]
