@@ -20,6 +20,8 @@ table=src/tasks/ICL036_organize_table/collection_tools
 
 ## ICL009 · Focus the camera on the target
 
+For the two validated reference layouts, the resource bundle, and the preparation command, see the [ICL009 reference replay](../src/tasks/ICL009_focus_camera_object/README.md).
+
 Provide the calibrated camera USD and target catalog via the asset overlay
 and ICL009_TARGET_CATALOG. Set ICL009_RESOURCE_ROOT to the prepared
 geometry directory containing profile.json, camera_stand_alignment.json,
