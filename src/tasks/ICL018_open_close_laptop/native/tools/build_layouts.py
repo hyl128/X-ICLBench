@@ -5,7 +5,7 @@ import math
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-NATIVE_FIXTURE = Path("/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/ICL019_open_microwave_store_close/layouts/clean/session_001.json")
+NATIVE_FIXTURE = Path(".")
 
 
 def main():

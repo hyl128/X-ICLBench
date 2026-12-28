@@ -10,7 +10,7 @@ import pyarrow.parquet as pq
 from extract_human_layouts import table_geometry, table_point
 
 ROOT = Path(__file__).resolve().parents[1]
-NAS = Path("/nas/ouziyi/datasets")
+NAS = Path(".")
 cv2.setNumThreads(1)
 
 

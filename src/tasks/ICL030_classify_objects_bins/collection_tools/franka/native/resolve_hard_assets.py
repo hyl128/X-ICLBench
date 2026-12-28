@@ -15,7 +15,7 @@ for task in ['ICL011_plug_in_charger','ICL012_insert_tubes','ICL013_insert_key_t
   if p.exists():
    for r in json.loads(p.read_text()).get('files',[]):
     if r.get('sha256') in wanted and r.get('local'):candidates.add(Path(r['local']))
-base=Path('/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors')
+base=Path('assets/distractors')
 for p in base.rglob('*'):
  if p.is_file() and p.name in {Path(rel).name for rel,_ in required}:candidates.add(p)
 for p in sorted(candidates):

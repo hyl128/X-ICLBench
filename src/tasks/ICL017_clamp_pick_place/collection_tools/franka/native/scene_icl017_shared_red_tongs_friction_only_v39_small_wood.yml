@@ -206,7 +206,7 @@ grasp:
 motion:
   backend: curobo
   time_scale: 3
-  source: /data0/ouziyi/workspace/franka_validation_kn/custom_env/skills_lib.py
+  source: .
   planner_collision_scope: self/table; installed tongs not in cuRobo collision mesh,
     physical collision remains enabled
   self_collision_buffer_overrides_m:
@@ -264,7 +264,7 @@ receivers:
     - 0.0
     - 0.01
     radius_m: 0.105
-    visual_usd: /autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/models/plate_blue/object.usdc
+    visual_usd: assets/distractors/models/plate_blue/object.usdc
     visual_scale: 1.4
     color_rgb:
     - 0.16

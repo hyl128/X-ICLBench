@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.."
-source=/nas/ouziyi/RoboDojo
-official=/data0/ouziyi/workspace/RoboDojo
+source=.
+official=.
 local_repo="$PWD/runtime/robodojo_snapshot"
 mkdir -p "$local_repo"
 for directory in env env_cfg task utils src; do

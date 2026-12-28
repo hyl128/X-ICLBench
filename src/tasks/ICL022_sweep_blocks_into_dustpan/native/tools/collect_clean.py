@@ -480,7 +480,7 @@ def warm_worker_cache(gpu, slot):
     seeded = ROOT/'cache'/f'gpu{gpu}_slot{slot}'/'kit/cache'
     if seeded.exists():
         return
-    candidate = Path(f'/data0/huangyulin/workspace/ICL030_classify_objects_bins/runtime/kit_gpu{gpu}/cache')
+    candidate = Path(f'.')
     if candidate.is_dir():
         seeded.mkdir(parents=True)
         subprocess.run(['cp', '-a', '--reflink=auto', str(candidate)+'/.' , str(seeded)], check=True)

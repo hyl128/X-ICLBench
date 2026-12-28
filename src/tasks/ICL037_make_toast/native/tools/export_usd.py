@@ -7,7 +7,7 @@ from zipfile import ZipFile
 
 from layout import ROOT
 
-GLTF_PBR = Path('/data0/ouziyi/miniconda3/envs/RoboDojo/lib/python3.11/site-packages/isaacsim/kit/mdl/core/mdl/gltf/pbr.mdl')
+GLTF_PBR = Path('.')
 MODELS = ('Articulation/toaster/00001', 'Geometry/bread_shelf/00000',
           'Rigid/bread/00000', 'Rigid/plate/00002')
 

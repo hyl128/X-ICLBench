@@ -86,7 +86,7 @@
           "clutter_pool_sha256": "",
           "clearance_m": 0.04,
           "max_placement_attempts": 300,
-          "catalog_path": "/data0/kangning/shared_runtime/distractors_material_v2/curated_catalog.json"
+          "catalog_path": "."
         },
         "table": {
           "policy": "distinct_table_styles_v1",
@@ -156,7 +156,7 @@
                 "green_pepper"
               ],
               "provenance": {
-                "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/green_bell_pepper/object.usda",
+                "source": "assets/distractors/complete_t02/green_bell_pepper/object.usda",
                 "source_sha256": "1973b00c271b49895a03b6df38c8e0ea77a3c5219874664890f9ad8a8f60bf4f",
                 "import_method": "visual_mesh_default_pose",
                 "color_override": null,
@@ -204,7 +204,7 @@
                 "pear"
               ],
               "provenance": {
-                "source": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Rigid/ego2sim_fruit_pear/00000/object.usd",
+                "source": "assets/Object/RoboDojo/Rigid/ego2sim_fruit_pear/00000/object.usd",
                 "source_sha256": "2fedd73e195c6e0e2aaf2018403138b3b3481f4f9d7de3514b252f3b057fa156",
                 "import_method": "visual_mesh_default_pose",
                 "color_override": null,
@@ -250,7 +250,7 @@
                 "onion"
               ],
               "provenance": {
-                "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/purple_onion_like/object.usda",
+                "source": "assets/distractors/complete_t02/purple_onion_like/object.usda",
                 "source_sha256": "071916f0738a1122fc180bf9055ffbf61d40bd2931846acf6eb61d05c14528d0",
                 "import_method": "visual_mesh_default_pose",
                 "color_override": null,
@@ -296,7 +296,7 @@
                 "mandarin"
               ],
               "provenance": {
-                "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/mandarin/object.usda",
+                "source": "assets/distractors/complete_t02/mandarin/object.usda",
                 "source_sha256": "57fb98cfb67f1735d73e55d23d37077e40cd1d0cfa5c6e6c62471323a509e1c4",
                 "import_method": "visual_mesh_default_pose",
                 "color_override": null,
@@ -342,7 +342,7 @@
                 "starfruit"
               ],
               "provenance": {
-                "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/yellow_ridged_fruit/object.usda",
+                "source": "assets/distractors/complete_t02/yellow_ridged_fruit/object.usda",
                 "source_sha256": "ece5baf8898f299416158eb39aa6c93bf66da0e744d6cdd03bc992114688614b",
                 "import_method": "visual_mesh_default_pose",
                 "color_override": null,
@@ -368,7 +368,7 @@
           }
         ],
         "catalog": {
-          "path": "/data0/kangning/shared_runtime/distractors_material_v2/curated_catalog.json",
+          "path": ".",
           "sha256": "fc3e1f49e7a621fadd5f22c274c441a989155583fea89e08d860b3dbb9d8e795",
           "schema_version": 1
         },

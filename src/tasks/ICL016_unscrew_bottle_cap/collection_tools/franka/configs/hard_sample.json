@@ -7,7 +7,7 @@
       "case_id": 0,
       "split": "hard",
       "source_name": "session_000",
-      "source_episode": "/nas/ouziyi/datasets/sim_franka/ICL016_unscrew_bottle_cap/hard/session_000",
+      "source_episode": "datasets/sim_franka/ICL016_unscrew_bottle_cap/hard/session_000",
       "scene_metadata": {
         "seed": 16000
       },
@@ -219,7 +219,7 @@
           "clutter_pool_sha256": "d5493ccb799be01244e54430e09975636ff705f108d8b3e0b238a6d4c49630a1",
           "clearance_m": 0.016,
           "max_placement_attempts": 300,
-          "catalog_path": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/curated_catalog.json"
+          "catalog_path": "assets/distractors/curated_catalog.json"
         },
         "table": {
           "policy": "distinct_table_styles_v1",
@@ -256,7 +256,7 @@
               0.0
             ],
             "actual_enable_color_temperature": false,
-            "texture": "/autodl-fs/data/ouziyi/Assets/Background/brown_photostudio_02_4k.hdr",
+            "texture": "assets/Background/brown_photostudio_02_4k.hdr",
             "texture_sha256": "368251c254a47dc7aaf532a515c0bd9ad3708ce5a3c5bb520b1628bcb9a37bc0",
             "disabled_native_lights": [
               {
@@ -534,7 +534,7 @@
               "provenance": {
                 "import_method": "released_verified_source_material_and_rest_pose_v1",
                 "release_id": "hard_clutter_20261116_material_color_rest_v1",
-                "source_origin": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Clutter/earbuds/00000/object.usdz",
+                "source_origin": "assets/Object/RoboDojo/Clutter/earbuds/00000/object.usdz",
                 "source_ids": [
                   "earbud_case"
                 ]
@@ -777,9 +777,9 @@
                   },
                   "source_id": "earbud_case",
                   "source_group": "shared84",
-                  "source_candidate": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/earbud_case/physical_rest.usdc",
+                  "source_candidate": ".",
                   "source_candidate_sha256": "dfe6d7c55c24c7ce60a4313b2703e20a20044032c02d77f700ae65f24bcb2be4",
-                  "source_material": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/earbud_case/object.usda",
+                  "source_material": ".",
                   "source_material_sha256": "c8979b3a5991b3c777ae6adc94e5bdb905ae04a5222d46e96494f3bd3194a5b5",
                   "material_signature_sha256": "5358d1509459efb71251a9bf4a3fc0de353973d9aa19426a7a9084db1006229b",
                   "geometry_transfer_error_m": 0.0,
@@ -805,7 +805,7 @@
                   "physical_certificate": {
                     "id": "earbud_case",
                     "group": "shared84",
-                    "path": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/earbud_case/physical_rest.usdc",
+                    "path": ".",
                     "sha256": "dfe6d7c55c24c7ce60a4313b2703e20a20044032c02d77f700ae65f24bcb2be4",
                     "passed": true,
                     "issues": [],
@@ -826,7 +826,7 @@
               "family": "earbud_case",
               "resolved_path": "${XICLBENCH_SHARED_ASSETS}/distractors/unified/models/earbud_case/object.usda",
               "catalog_directory": "${XICLBENCH_SHARED_ASSETS}/distractors/unified",
-              "original_resolved_path": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/earbud_case/object.usda"
+              "original_resolved_path": "assets/distractors/unified/models/earbud_case/object.usda"
             },
             "scale": 0.7154616026204895,
             "size_m": [
@@ -909,9 +909,9 @@
                   "dependencies": {},
                   "source_id": "t02_red_cylindrical_stick",
                   "source_group": "060_reference25",
-                  "source_candidate": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/reference060/t02_red_cylindrical_stick/physical_rest.usdc",
+                  "source_candidate": ".",
                   "source_candidate_sha256": "cb50be4335dbc83c1dfddd15146c9ee2a11a4fd7f89dca805612c89aab586ca8",
-                  "source_material": "/autodl-fs/data/ouziyi/ICL060_put_bottles_into_dustbin/hard_collection_bundle/robodojo/shared_runtime/assets/distractors/complete_t02/pink_clip/object.usda",
+                  "source_material": "assets/distractors/complete_t02/pink_clip/object.usda",
                   "source_material_sha256": "cb768a827a6cd2e45257a0164ae6b9f94373ee83c182377ebcd06e87c6fac538",
                   "material_signature_sha256": "1f0307ce296ee0ac418894ac3ef27944ef6ef029f87fb5dadd7d994da6796ab2",
                   "geometry_transfer_error_m": 0.0,
@@ -937,7 +937,7 @@
                   "physical_certificate": {
                     "id": "t02_red_cylindrical_stick",
                     "group": "060_reference25",
-                    "path": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/reference060/t02_red_cylindrical_stick/physical_rest.usdc",
+                    "path": ".",
                     "sha256": "cb50be4335dbc83c1dfddd15146c9ee2a11a4fd7f89dca805612c89aab586ca8",
                     "passed": true,
                     "issues": [],
@@ -958,7 +958,7 @@
               "family": "pink_clip",
               "resolved_path": "${XICLBENCH_SHARED_ASSETS}/distractors/unified/models/pink_clip/object.usda",
               "catalog_directory": "${XICLBENCH_SHARED_ASSETS}/distractors/unified",
-              "original_resolved_path": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/pink_clip/object.usda"
+              "original_resolved_path": "assets/distractors/unified/models/pink_clip/object.usda"
             },
             "scale": 0.6254869741291174,
             "size_m": [
@@ -1014,7 +1014,7 @@
               "provenance": {
                 "import_method": "released_verified_source_material_and_rest_pose_v1",
                 "release_id": "hard_clutter_20261116_material_color_rest_v1",
-                "source_origin": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/T11_plug_in_charger/assets/objects/charger/00000/object.usdz",
+                "source_origin": "assets/objects/charger/00000/object.usdz",
                 "source_ids": [
                   "plug"
                 ]
@@ -1045,9 +1045,9 @@
                   },
                   "source_id": "plug",
                   "source_group": "shared84",
-                  "source_candidate": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/plug/physical_rest.usdc",
+                  "source_candidate": ".",
                   "source_candidate_sha256": "0ef32258bb8972097666a04f0a80404e25c4ae8ac4a603659573297542efe4e9",
-                  "source_material": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/plug/object.usda",
+                  "source_material": ".",
                   "source_material_sha256": "cf80d6f553b9a7d5cc9bae254cb1c1e73b675b4e35843ce1b7e4230c6573c76d",
                   "material_signature_sha256": "b4b848a7979550b2cd5e803caee45440271dd4dd88a9a1ff996b74d21a44c250",
                   "geometry_transfer_error_m": 0.0,
@@ -1073,7 +1073,7 @@
                   "physical_certificate": {
                     "id": "plug",
                     "group": "shared84",
-                    "path": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/plug/physical_rest.usdc",
+                    "path": ".",
                     "sha256": "0ef32258bb8972097666a04f0a80404e25c4ae8ac4a603659573297542efe4e9",
                     "passed": true,
                     "issues": [],
@@ -1094,7 +1094,7 @@
               "family": "plug",
               "resolved_path": "${XICLBENCH_SHARED_ASSETS}/distractors/unified/models/plug/object.usda",
               "catalog_directory": "${XICLBENCH_SHARED_ASSETS}/distractors/unified",
-              "original_resolved_path": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/plug/object.usda"
+              "original_resolved_path": "assets/distractors/unified/models/plug/object.usda"
             },
             "scale": 0.6935363121137074,
             "size_m": [
@@ -1185,9 +1185,9 @@
                   },
                   "source_id": "mango",
                   "source_group": "shared84",
-                  "source_candidate": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/mango/physical_rest.usdc",
+                  "source_candidate": ".",
                   "source_candidate_sha256": "7758883a36193b711d84f497dc900ad8ca731da978db948aab6c00d5e803a335",
-                  "source_material": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/mango/object.usda",
+                  "source_material": ".",
                   "source_material_sha256": "99b6d214ba0ea4dedff9d9035d341b550f7afc05a83e18af49fa62abb5001603",
                   "material_signature_sha256": "13f1f8e92d8edd7177442f078b244c1ba11365271d4a098a6227666f0a38c32a",
                   "geometry_transfer_error_m": 0.0,
@@ -1213,7 +1213,7 @@
                   "physical_certificate": {
                     "id": "mango",
                     "group": "shared84",
-                    "path": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/mango/physical_rest.usdc",
+                    "path": ".",
                     "sha256": "7758883a36193b711d84f497dc900ad8ca731da978db948aab6c00d5e803a335",
                     "passed": true,
                     "issues": [],
@@ -1245,9 +1245,9 @@
                   },
                   "source_id": "t02_mango_red_yellow",
                   "source_group": "060_reference25",
-                  "source_candidate": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/reference060/t02_mango_red_yellow/physical_rest.usdc",
+                  "source_candidate": ".",
                   "source_candidate_sha256": "4b29aaf5fb452cf7fe77834b1b62244970107faa95a522aa94401c45d2186eca",
-                  "source_material": "/autodl-fs/data/ouziyi/ICL060_put_bottles_into_dustbin/hard_collection_bundle/robodojo/shared_runtime/assets/distractors/complete_t02/mango_red_yellow/object.usda",
+                  "source_material": "assets/distractors/complete_t02/mango_red_yellow/object.usda",
                   "source_material_sha256": "4eedc2210e12ce05377ed2cdda651fb200f4fbd074f487bb742856689e89679b",
                   "material_signature_sha256": "13f1f8e92d8edd7177442f078b244c1ba11365271d4a098a6227666f0a38c32a",
                   "geometry_transfer_error_m": 0.0,
@@ -1273,7 +1273,7 @@
                   "physical_certificate": {
                     "id": "t02_mango_red_yellow",
                     "group": "060_reference25",
-                    "path": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/reference060/t02_mango_red_yellow/physical_rest.usdc",
+                    "path": ".",
                     "sha256": "4b29aaf5fb452cf7fe77834b1b62244970107faa95a522aa94401c45d2186eca",
                     "passed": true,
                     "issues": [],
@@ -1294,7 +1294,7 @@
               "family": "mango",
               "resolved_path": "${XICLBENCH_SHARED_ASSETS}/distractors/unified/models/mango/object.usda",
               "catalog_directory": "${XICLBENCH_SHARED_ASSETS}/distractors/unified",
-              "original_resolved_path": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/mango/object.usda"
+              "original_resolved_path": "assets/distractors/unified/models/mango/object.usda"
             },
             "scale": 0.5718161479917827,
             "size_m": [
@@ -1381,9 +1381,9 @@
                   "dependencies": {},
                   "source_id": "mandarin",
                   "source_group": "shared84",
-                  "source_candidate": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/mandarin/physical_rest.usdc",
+                  "source_candidate": ".",
                   "source_candidate_sha256": "75f384c07025db1875d688704130be2933801925d6864cb85f250c392bee1f1f",
-                  "source_material": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/mandarin/object.usda",
+                  "source_material": ".",
                   "source_material_sha256": "99b6d214ba0ea4dedff9d9035d341b550f7afc05a83e18af49fa62abb5001603",
                   "material_signature_sha256": "60d5263bd70d16bb82a717727bbc9ddda1f9e1910f8ccb11f142c42c008f4df7",
                   "geometry_transfer_error_m": 0.0,
@@ -1409,7 +1409,7 @@
                   "physical_certificate": {
                     "id": "mandarin",
                     "group": "shared84",
-                    "path": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/mandarin/physical_rest.usdc",
+                    "path": ".",
                     "sha256": "75f384c07025db1875d688704130be2933801925d6864cb85f250c392bee1f1f",
                     "passed": true,
                     "issues": [],
@@ -1439,9 +1439,9 @@
                   "dependencies": {},
                   "source_id": "t02_mandarin",
                   "source_group": "060_reference25",
-                  "source_candidate": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/reference060/t02_mandarin/physical_rest.usdc",
+                  "source_candidate": ".",
                   "source_candidate_sha256": "8079bfed7db33ff37fc9e6967c31d263640b39a5c2cdc7674fe308f9e392d755",
-                  "source_material": "/autodl-fs/data/ouziyi/ICL060_put_bottles_into_dustbin/hard_collection_bundle/robodojo/shared_runtime/assets/distractors/complete_t02/mandarin/object.usda",
+                  "source_material": "assets/distractors/complete_t02/mandarin/object.usda",
                   "source_material_sha256": "57fb98cfb67f1735d73e55d23d37077e40cd1d0cfa5c6e6c62471323a509e1c4",
                   "material_signature_sha256": "60d5263bd70d16bb82a717727bbc9ddda1f9e1910f8ccb11f142c42c008f4df7",
                   "geometry_transfer_error_m": 0.0,
@@ -1467,7 +1467,7 @@
                   "physical_certificate": {
                     "id": "t02_mandarin",
                     "group": "060_reference25",
-                    "path": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/reference060/t02_mandarin/physical_rest.usdc",
+                    "path": ".",
                     "sha256": "8079bfed7db33ff37fc9e6967c31d263640b39a5c2cdc7674fe308f9e392d755",
                     "passed": true,
                     "issues": [],
@@ -1488,7 +1488,7 @@
               "family": "mandarin",
               "resolved_path": "${XICLBENCH_SHARED_ASSETS}/distractors/unified/models/mandarin/object.usda",
               "catalog_directory": "${XICLBENCH_SHARED_ASSETS}/distractors/unified",
-              "original_resolved_path": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/mandarin/object.usda"
+              "original_resolved_path": "assets/distractors/unified/models/mandarin/object.usda"
             },
             "scale": 0.6131661155450279,
             "size_m": [
@@ -1545,7 +1545,7 @@
               "provenance": {
                 "import_method": "released_verified_source_material_and_rest_pose_v1",
                 "release_id": "hard_clutter_20261116_material_color_rest_v1",
-                "source_origin": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Rigid/key/00000/object.usdz",
+                "source_origin": "assets/Object/RoboDojo/Rigid/key/00000/object.usdz",
                 "source_ids": [
                   "key"
                 ]
@@ -1577,9 +1577,9 @@
                   },
                   "source_id": "key",
                   "source_group": "shared84",
-                  "source_candidate": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/key/physical_rest.usdc",
+                  "source_candidate": ".",
                   "source_candidate_sha256": "eaeaf359a53d262fc62f3ebb58e158cd1d73951d28bd7f469e721e99207f4432",
-                  "source_material": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/key/object.usda",
+                  "source_material": ".",
                   "source_material_sha256": "59cf0bb70880558274e9757d6d31214d2a080ded856b830c436b7a7634b62996",
                   "material_signature_sha256": "70b545c293404d83373a32b0e586592659907792e15e23d721a6976ef64a78d1",
                   "geometry_transfer_error_m": 0.0,
@@ -1605,7 +1605,7 @@
                   "physical_certificate": {
                     "id": "key",
                     "group": "shared84",
-                    "path": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/key/physical_rest.usdc",
+                    "path": ".",
                     "sha256": "eaeaf359a53d262fc62f3ebb58e158cd1d73951d28bd7f469e721e99207f4432",
                     "passed": true,
                     "issues": [],
@@ -1626,7 +1626,7 @@
               "family": "key",
               "resolved_path": "${XICLBENCH_SHARED_ASSETS}/distractors/unified/models/key/object.usda",
               "catalog_directory": "${XICLBENCH_SHARED_ASSETS}/distractors/unified",
-              "original_resolved_path": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/key/object.usda"
+              "original_resolved_path": "assets/distractors/unified/models/key/object.usda"
             },
             "scale": 0.6839543439356223,
             "size_m": [
@@ -1686,7 +1686,7 @@
               "provenance": {
                 "import_method": "released_verified_source_material_and_rest_pose_v1",
                 "release_id": "hard_clutter_20261116_material_color_rest_v1",
-                "source_origin": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Rigid/tape_roll/00000/object.usdz",
+                "source_origin": "assets/Object/RoboDojo/Rigid/tape_roll/00000/object.usdz",
                 "source_ids": [
                   "tape_roll"
                 ]
@@ -1721,9 +1721,9 @@
                   },
                   "source_id": "tape_roll",
                   "source_group": "shared84",
-                  "source_candidate": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/tape_roll/physical_rest.usdc",
+                  "source_candidate": ".",
                   "source_candidate_sha256": "b3bbf8dad58c6dc3e834190cc27df034a92f2985e8f1c360eda6d0d328485518",
-                  "source_material": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/tape_roll/object.usda",
+                  "source_material": ".",
                   "source_material_sha256": "b9dc4d17f063153f12d3c9e789f0278260b57bdba9d4a3f03e9feb2ac366272b",
                   "material_signature_sha256": "36f31b16912e3584ecbb455572374a7ba80327c05686ecacfcfcdc7df4e81472",
                   "geometry_transfer_error_m": 0.0,
@@ -1749,7 +1749,7 @@
                   "physical_certificate": {
                     "id": "tape_roll",
                     "group": "shared84",
-                    "path": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/tape_roll/physical_rest.usdc",
+                    "path": ".",
                     "sha256": "b3bbf8dad58c6dc3e834190cc27df034a92f2985e8f1c360eda6d0d328485518",
                     "passed": true,
                     "issues": [],
@@ -1770,7 +1770,7 @@
               "family": "tape_roll",
               "resolved_path": "${XICLBENCH_SHARED_ASSETS}/distractors/unified/models/tape_roll/object.usda",
               "catalog_directory": "${XICLBENCH_SHARED_ASSETS}/distractors/unified",
-              "original_resolved_path": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/tape_roll/object.usda"
+              "original_resolved_path": "assets/distractors/unified/models/tape_roll/object.usda"
             },
             "scale": 0.576275789349081,
             "size_m": [
@@ -1853,9 +1853,9 @@
                   "dependencies": {},
                   "source_id": "t02_strawberry",
                   "source_group": "060_reference25",
-                  "source_candidate": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/reference060/t02_strawberry/physical_rest.usdc",
+                  "source_candidate": ".",
                   "source_candidate_sha256": "10c4bd1913233f5eaecf0ceaefb5831e7fcf1a985919c0c776d8f69b4ca84562",
-                  "source_material": "/autodl-fs/data/ouziyi/ICL060_put_bottles_into_dustbin/hard_collection_bundle/robodojo/shared_runtime/assets/distractors/complete_t02/strawberry/object.usda",
+                  "source_material": "assets/distractors/complete_t02/strawberry/object.usda",
                   "source_material_sha256": "f9a55553d25058f5be3d4cd6ea4317ef45c49483237ee277bbb1ba8cd8d9eb4c",
                   "material_signature_sha256": "dd7ed606b412e5c5cfa15abed77dcb789ef6065ccd52ab516176a269c73c9348",
                   "geometry_transfer_error_m": 0.0,
@@ -1881,7 +1881,7 @@
                   "physical_certificate": {
                     "id": "t02_strawberry",
                     "group": "060_reference25",
-                    "path": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/reference060/t02_strawberry/physical_rest.usdc",
+                    "path": ".",
                     "sha256": "10c4bd1913233f5eaecf0ceaefb5831e7fcf1a985919c0c776d8f69b4ca84562",
                     "passed": true,
                     "issues": [],
@@ -1902,7 +1902,7 @@
               "family": "strawberry",
               "resolved_path": "${XICLBENCH_SHARED_ASSETS}/distractors/unified/models/strawberry/object.usda",
               "catalog_directory": "${XICLBENCH_SHARED_ASSETS}/distractors/unified",
-              "original_resolved_path": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/strawberry/object.usda"
+              "original_resolved_path": "assets/distractors/unified/models/strawberry/object.usda"
             },
             "scale": 0.7094119240475151,
             "size_m": [
@@ -2001,9 +2001,9 @@
                   "dependencies": {},
                   "source_id": "square_block_1",
                   "source_group": "shared84",
-                  "source_candidate": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/square_block_1/physical_rest.usdc",
+                  "source_candidate": ".",
                   "source_candidate_sha256": "7f7881c64c4a912531a816bea2ec606b88fbfeb2734d2ae89f441024761ebbc9",
-                  "source_material": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/square_block_1/object.usda",
+                  "source_material": ".",
                   "source_material_sha256": "8249ed1a3b993efc254614b3548ea2fb666b0f330f62317fbf6becd72e0a7c6c",
                   "material_signature_sha256": "b63998ece35f73a29eb94f353538c947e7df68adb2078d12f9582fdcb7a0d0eb",
                   "geometry_transfer_error_m": 0.0,
@@ -2029,7 +2029,7 @@
                   "physical_certificate": {
                     "id": "square_block_1",
                     "group": "shared84",
-                    "path": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/square_block_1/physical_rest.usdc",
+                    "path": ".",
                     "sha256": "7f7881c64c4a912531a816bea2ec606b88fbfeb2734d2ae89f441024761ebbc9",
                     "passed": true,
                     "issues": [],
@@ -2059,9 +2059,9 @@
                   "dependencies": {},
                   "source_id": "square_block_2",
                   "source_group": "shared84",
-                  "source_candidate": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/square_block_2/physical_rest.usdc",
+                  "source_candidate": ".",
                   "source_candidate_sha256": "b93454fb400da01a79ea110be994d6139e3b60b84e17aa755871453d75ef43a8",
-                  "source_material": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/square_block_2/object.usda",
+                  "source_material": ".",
                   "source_material_sha256": "99b6d214ba0ea4dedff9d9035d341b550f7afc05a83e18af49fa62abb5001603",
                   "material_signature_sha256": "b63998ece35f73a29eb94f353538c947e7df68adb2078d12f9582fdcb7a0d0eb",
                   "geometry_transfer_error_m": 0.0,
@@ -2087,7 +2087,7 @@
                   "physical_certificate": {
                     "id": "square_block_2",
                     "group": "shared84",
-                    "path": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/square_block_2/physical_rest.usdc",
+                    "path": ".",
                     "sha256": "b93454fb400da01a79ea110be994d6139e3b60b84e17aa755871453d75ef43a8",
                     "passed": true,
                     "issues": [],
@@ -2117,9 +2117,9 @@
                   "dependencies": {},
                   "source_id": "square_block_3",
                   "source_group": "shared84",
-                  "source_candidate": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/square_block_3/physical_rest.usdc",
+                  "source_candidate": ".",
                   "source_candidate_sha256": "0dceab39b52f6f5e5e38476be4fcd6f6689b9b96dedf14824f45256e581deed2",
-                  "source_material": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/square_block_3/object.usda",
+                  "source_material": ".",
                   "source_material_sha256": "cdf81194d17dacd6f65eb4449febb93572dc0b9fcbfca251b305418a7892e51d",
                   "material_signature_sha256": "b63998ece35f73a29eb94f353538c947e7df68adb2078d12f9582fdcb7a0d0eb",
                   "geometry_transfer_error_m": 0.0,
@@ -2145,7 +2145,7 @@
                   "physical_certificate": {
                     "id": "square_block_3",
                     "group": "shared84",
-                    "path": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/square_block_3/physical_rest.usdc",
+                    "path": ".",
                     "sha256": "0dceab39b52f6f5e5e38476be4fcd6f6689b9b96dedf14824f45256e581deed2",
                     "passed": true,
                     "issues": [],
@@ -2175,9 +2175,9 @@
                   "dependencies": {},
                   "source_id": "square_block_4",
                   "source_group": "shared84",
-                  "source_candidate": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/square_block_4/physical_rest.usdc",
+                  "source_candidate": ".",
                   "source_candidate_sha256": "d07e5ad99e682c81fcbf68ee8497824eaa2ca935043cd10cbc700a9ed599a8ac",
-                  "source_material": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/square_block_4/object.usda",
+                  "source_material": ".",
                   "source_material_sha256": "4fa4cc0b2252f2572a5fe44beaf876b90dd09af78392f87f5bc6660b2a95efc8",
                   "material_signature_sha256": "b63998ece35f73a29eb94f353538c947e7df68adb2078d12f9582fdcb7a0d0eb",
                   "geometry_transfer_error_m": 0.0,
@@ -2203,7 +2203,7 @@
                   "physical_certificate": {
                     "id": "square_block_4",
                     "group": "shared84",
-                    "path": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/square_block_4/physical_rest.usdc",
+                    "path": ".",
                     "sha256": "d07e5ad99e682c81fcbf68ee8497824eaa2ca935043cd10cbc700a9ed599a8ac",
                     "passed": true,
                     "issues": [],
@@ -2233,9 +2233,9 @@
                   "dependencies": {},
                   "source_id": "square_block_5",
                   "source_group": "shared84",
-                  "source_candidate": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/square_block_5/physical_rest.usdc",
+                  "source_candidate": ".",
                   "source_candidate_sha256": "5710023708d81bf51763eb098bf4cacdaef0a179b9b8593f603582b5ebf86fe1",
-                  "source_material": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/square_block_5/object.usda",
+                  "source_material": ".",
                   "source_material_sha256": "d444cfbf0f2b9762914bc8802b5ff874aefae0e16d33e6efa5f7b2ca834052be",
                   "material_signature_sha256": "b63998ece35f73a29eb94f353538c947e7df68adb2078d12f9582fdcb7a0d0eb",
                   "geometry_transfer_error_m": 0.0,
@@ -2261,7 +2261,7 @@
                   "physical_certificate": {
                     "id": "square_block_5",
                     "group": "shared84",
-                    "path": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/square_block_5/physical_rest.usdc",
+                    "path": ".",
                     "sha256": "5710023708d81bf51763eb098bf4cacdaef0a179b9b8593f603582b5ebf86fe1",
                     "passed": true,
                     "issues": [],
@@ -2291,9 +2291,9 @@
                   "dependencies": {},
                   "source_id": "t02_cube_wood_small",
                   "source_group": "060_reference25",
-                  "source_candidate": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/reference060/t02_cube_wood_small/physical_rest.usdc",
+                  "source_candidate": ".",
                   "source_candidate_sha256": "5655391e99f89c7de8ecf453bdd35723d0a926d4d00a0e5795c39a6c5d401a4d",
-                  "source_material": "/autodl-fs/data/ouziyi/ICL060_put_bottles_into_dustbin/hard_collection_bundle/robodojo/shared_runtime/assets/distractors/complete_t02/cube_wood_small/object.usda",
+                  "source_material": "assets/distractors/complete_t02/cube_wood_small/object.usda",
                   "source_material_sha256": "d10b1db81841c2419f0910b6e2e0d2b5ea18a71dd95c152ec26185031ab9cdc5",
                   "material_signature_sha256": "b63998ece35f73a29eb94f353538c947e7df68adb2078d12f9582fdcb7a0d0eb",
                   "geometry_transfer_error_m": 0.0,
@@ -2319,7 +2319,7 @@
                   "physical_certificate": {
                     "id": "t02_cube_wood_small",
                     "group": "060_reference25",
-                    "path": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/reference060/t02_cube_wood_small/physical_rest.usdc",
+                    "path": ".",
                     "sha256": "5655391e99f89c7de8ecf453bdd35723d0a926d4d00a0e5795c39a6c5d401a4d",
                     "passed": true,
                     "issues": [],
@@ -2340,7 +2340,7 @@
               "family": "block",
               "resolved_path": "${XICLBENCH_SHARED_ASSETS}/distractors/unified/models/wood_block/object.usda",
               "catalog_directory": "${XICLBENCH_SHARED_ASSETS}/distractors/unified",
-              "original_resolved_path": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/models/wood_block/object.usda"
+              "original_resolved_path": "assets/distractors/unified/models/wood_block/object.usda"
             },
             "scale": 0.574729659604648,
             "size_m": [
@@ -2613,7 +2613,7 @@
               "provenance": {
                 "import_method": "zyserver_original_usdz_full_shader_graph_and_per_face_materials_restored",
                 "release_id": "hard_clutter_20261116_material_color_rest_v1",
-                "source_origin": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Clutter/eraser/00000/object.usdz",
+                "source_origin": "assets/Object/RoboDojo/Clutter/eraser/00000/object.usdz",
                 "source_ids": [
                   "eraser"
                 ],
@@ -2873,9 +2873,9 @@
                   },
                   "source_id": "eraser",
                   "source_group": "shared84",
-                  "source_candidate": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/repairs/zyserver_eraser_headphones_20261117/faithful_candidates/eraser/object.usdc",
+                  "source_candidate": "assets/distractors/unified/repairs/zyserver_eraser_headphones_20261117/faithful_candidates/eraser/object.usdc",
                   "source_candidate_sha256": "766e0f7a690c943442dc6a638828bdff0b460114ad0b3506987556b368d04f6b",
-                  "source_material": "/autodl-fs/data/ouziyi/collection_runs/unified_material_repair_from_zyserver_20261117/source/eraser/object.usdz",
+                  "source_material": ".",
                   "source_material_sha256": "09c76e00975966c76f1c3fb369bfef79ee78765db44f01885b033b528aa6b2de",
                   "material_signature_sha256": "fd857b82e6b0c05d2cf0f9f60f81e1a3cd22b0a2092ea1ba9bdb78bf77d99df7",
                   "geometry_transfer_error_m": 2.4423768285597447e-09,
@@ -2903,7 +2903,7 @@
                   "physical_certificate": {
                     "id": "eraser",
                     "group": "shared84",
-                    "path": "/autodl-fs/data/ouziyi/collection_runs/shared_hard_quality_20261116/review_library/models/eraser/physical_rest.usdc",
+                    "path": ".",
                     "sha256": "95d8b3fafd0dc38442c99f13649a3524cc2f86f75fc7f82ba5270fdce7d505fc",
                     "passed": true,
                     "issues": [],
@@ -2929,7 +2929,7 @@
               "family": "eraser",
               "resolved_path": "${XICLBENCH_SHARED_ASSETS}/distractors/unified/repairs/zyserver_eraser_headphones_20261117/models/eraser/object.usda",
               "catalog_directory": "${XICLBENCH_SHARED_ASSETS}/distractors/unified",
-              "original_resolved_path": "/autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/unified/repairs/zyserver_eraser_headphones_20261117/models/eraser/object.usda"
+              "original_resolved_path": "assets/distractors/unified/repairs/zyserver_eraser_headphones_20261117/models/eraser/object.usda"
             },
             "scale": 0.7294743065894241,
             "size_m": [
@@ -3114,7 +3114,7 @@
         "human_reference": {
           "session_id": "session_000",
           "preview_id": "e507473ffd8c0fb2889f",
-          "video": "/nas/ouziyi/datasets/ICL016_unscrew_bottle_cap/clean/session_000/raw/head/color.mp4",
+          "video": "datasets/ICL016_unscrew_bottle_cap/clean/session_000/raw/head/color.mp4",
           "seed": 16000,
           "frame_index": 0,
           "label_px": [
@@ -3159,5 +3159,5 @@
       "source_duration_s": 21.066666666666666
     }
   ],
-  "source": "/nas/ouziyi/datasets/sim_franka/ICL016_unscrew_bottle_cap/hard/session_000"
+  "source": "datasets/sim_franka/ICL016_unscrew_bottle_cap/hard/session_000"
 }

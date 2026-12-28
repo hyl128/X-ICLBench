@@ -5,7 +5,7 @@ import numpy as np
 from pxr import Gf, Sdf, Usd, UsdGeom, UsdPhysics, UsdShade
 
 ROOT = Path(__file__).resolve().parents[1]
-SOURCE = Path('/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo')
+SOURCE = Path('assets/Object/RoboDojo')
 
 def bounds(stage, prim):
     box = UsdGeom.BBoxCache(Usd.TimeCode.Default(), ['default','render']).ComputeWorldBound(prim).ComputeAlignedRange()

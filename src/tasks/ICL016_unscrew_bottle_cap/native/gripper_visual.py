@@ -3,7 +3,7 @@ import hashlib
 from pathlib import Path
 
 PROFILE = "icl028_native_x5_pathtracing_v1"
-REFERENCE = Path("/data0/huangyulin/workspace/ICL028_pack_objects_into_box/runtime/RoboDojo/Assets/Robots/x5/ARX.usd")
+REFERENCE = Path("assets/Robots/x5/ARX.usd")
 OFFICIAL_X5_SHA256 = "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63"
 WRIST_LINKS = ("link4", "link5", "link6", "link7", "link8", "camera_base", "camera")
 RENDER_SETTINGS = {

@@ -6,7 +6,7 @@ from urllib.request import urlopen
 ROOT = Path(__file__).resolve().parents[1]
 DATASET = "https://huggingface.co"
 REPO = "RoboDojo-Benchmark/RoboDojo"
-LFS = Path("/data0/ouziyi/workspace/RoboDojo/.cache/robodojo_assets_repo/.git/lfs/objects")
+LFS = Path(".")
 
 def main():
     revision = json.load(urlopen(f"{DATASET}/api/datasets/{REPO}", timeout=30))["sha"]

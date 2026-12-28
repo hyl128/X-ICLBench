@@ -8,7 +8,7 @@ source=(B/'code/atomic_publish_library.py').read_text()
 exec(compile(source,'reviewed_atomic_publisher','exec'),ns)
 SSH=['ssh','-F','/dev/null','-T','-p','2222','-i','/root/.ssh/id_ed25519_196_transfer','-o','BatchMode=yes','-o','IdentitiesOnly=yes','-o','StrictHostKeyChecking=yes','-o','ConnectTimeout=8','-o','ControlMaster=auto','-o','ControlPersist=600','-o','ControlPath=/root/autodl-tmp/ljx-f/icl030_ssh_%C','-o','ServerAliveInterval=15','-o','ServerAliveCountMax=3','-o','HostKeyAlias=zyserver-nas']
 HOST='ouziyi@127.0.0.1'
-ROOT='/nas/ouziyi/datasets/sim_franka/ICL030_classify_objects_bins'
+ROOT='datasets/sim_franka/ICL030_classify_objects_bins'
 REMOTE=ns['REMOTE'].replace("assert root.is_dir() and os.access(root,os.W_OK)","root.mkdir(exist_ok=True); assert root.is_dir() and os.access(root,os.W_OK)")
 def remote(payload):
  for retry in range(3):

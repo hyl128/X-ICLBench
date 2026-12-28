@@ -19,7 +19,7 @@ from validate_clean import check, planned_front_contact
 
 REPORT = ROOT/'reports/hard_batch'
 ATTEMPTS = REPORT/'attempts'
-ARCHIVE = Path('/nas/ouziyi/datasets/sim/ICL022_sweep_blocks_into_dustpan/hard')
+ARCHIVE = Path('datasets/sim/ICL022_sweep_blocks_into_dustpan/hard')
 MANIFEST = ROOT/'layouts/hard/source_index.json'
 POOL_PATH = ROOT/'inputs/hard/clutter_pool.json'
 GIB = 1024**3

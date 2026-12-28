@@ -9,7 +9,7 @@ with NASRead('/') as c:
   source=a['source'];h=a['source_sha256'];rel=source.split('/Assets/')[1];dest=D/'Assets'/rel;dest.parent.mkdir(parents=True,exist_ok=True)
   if dest.exists():assert sha(dest)==h;method='already_verified_local'
   else:
-   local=Path('/autodl-fs/data/ouziyi/Assets')/rel
+   local=Path('.')/rel
    if local.exists() and sha(local)==h:shutil.copy2(local,dest);method='verified_local_reuse'
    else:
     try:

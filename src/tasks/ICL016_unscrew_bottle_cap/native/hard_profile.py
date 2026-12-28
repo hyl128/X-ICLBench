@@ -26,7 +26,7 @@ from shared_runtime.x5_kinematics import X5Kinematics
 # task-local profile overrides from silently replacing the shared pure-RGB
 # values with a pastel palette.
 HARD_LIGHTING_IMPLEMENTATION = Path(
-    '/data0/huangyulin/workspace/X-ICLBench/src/core/common/hard_lighting.py')
+    '.')
 _xiclbench_src = str(HARD_LIGHTING_IMPLEMENTATION.parents[2])
 if _xiclbench_src not in sys.path:
     sys.path.insert(0, _xiclbench_src)

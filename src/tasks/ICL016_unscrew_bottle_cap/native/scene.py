@@ -15,8 +15,8 @@ from shared_runtime.camera_profile import (
 )
 
 ROOT = Path(__file__).resolve().parent
-REPO = Path("/data0/ouziyi/workspace/RoboDojo")
-OFFICIAL = Path("/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets")
+REPO = Path(".")
+OFFICIAL = Path(".")
 ASSETS = ROOT / "assets"
 CAP_OFFSET = .104
 

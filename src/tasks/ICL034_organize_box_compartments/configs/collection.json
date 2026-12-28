@@ -1,7 +1,7 @@
 {
   "task": "ICL034_organize_box_compartments",
-  "entry": "collection_tools/collect.py",
-  "hard_entry": "collection_tools/collect.py",
+  "entry": "task.py",
+  "hard_entry": "task.py",
   "splits": [
     "clean",
     "hard"

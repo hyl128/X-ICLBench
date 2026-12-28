@@ -10,7 +10,7 @@ import math
 from pxr import Gf, Sdf, Usd, UsdGeom, UsdPhysics, UsdShade, UsdUtils
 
 ROOT = Path(__file__).resolve().parents[1]
-OFFICIAL = Path("/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo")
+OFFICIAL = Path("assets/Object/RoboDojo")
 LOCAL = ROOT / "assets/Object/RoboDojo"
 
 

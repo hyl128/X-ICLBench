@@ -2,7 +2,7 @@
 import hashlib,json,os,shlex,subprocess,time
 from pathlib import Path
 T=Path(__file__).resolve().parents[1]
-REMOTE='/data0/huangyulin/workspace/ICL028_pack_objects_into_box'
+REMOTE='.'
 def sha(p):
  h=hashlib.sha256()
  with open(p,'rb') as f:
@@ -18,7 +18,7 @@ for line in (T/'logs/original_asset_files.txt').read_text().splitlines():
 by_size={}
 for p,n in sizes.items():by_size.setdefault(n,[]).append(p)
 matches={};tested=0;seen=set()
-roots=['/root/autodl-tmp/ljx-f','/root/autodl-fs/ouziyi','/root/autodl-fs/ljx-f','/root/autodl-fs/kangning','/root/ljx-f/sim_migration_20261123']
+roots=['/root/autodl-tmp/ljx-f','.','.','.','/root/ljx-f/sim_migration_20261123']
 pr=subprocess.Popen(['rg','--files','--hidden',*roots],stdout=subprocess.PIPE,stderr=subprocess.DEVNULL,text=True)
 for line in pr.stdout:
  p=Path(line.rstrip())

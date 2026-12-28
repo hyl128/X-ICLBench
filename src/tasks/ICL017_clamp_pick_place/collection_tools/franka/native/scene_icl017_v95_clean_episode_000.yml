@@ -213,7 +213,7 @@ motion:
   backend: curobo
   time_scale: 1.0
   return_home_seconds: 1.5
-  source: /data0/ouziyi/workspace/franka_validation_kn/custom_env/skills_lib.py
+  source: .
   planner_collision_scope: self/table; installed tongs not in cuRobo collision mesh,
     physical collision remains enabled
   self_collision_buffer_overrides_m:
@@ -346,7 +346,7 @@ receivers:
     - -0.0464755
     - -0.013914500000000024
     radius_m: 0.105
-    visual_usd: /autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/models/plate_purple/object.usdc
+    visual_usd: assets/distractors/models/plate_purple/object.usdc
     visual_scale: 1.4
     color_rgb:
     - 0.61
@@ -406,7 +406,7 @@ distractors:
   - 0.06166483640552999
 - name: reference_potato
   category: reference_potato
-  usd: /autodl-fs/data/ouziyi/workspace/robodojo/shared_runtime/assets/distractors/models/potato/object.usdc
+  usd: assets/distractors/models/potato/object.usdc
   pos_xy_m:
   - -0.54
   - 0.24000000000000002
@@ -439,14 +439,14 @@ collection_plan:
   episode_id: 0
   source:
     episode_id: 0
-    source: /nas/ouziyi/datasets/ICL017_clamp_pick_place/clean/session_000/head/chunk_000.mp4
+    source: datasets/ICL017_clamp_pick_place/clean/session_000/head/chunk_000.mp4
     source_meta_sha256: 23adaa9a409a3fe262105cccaf962a71e765a41b1f808a88a73d0e6d6a3f4b47
     source_frame_sha256: cdd86ace8737f8dfba332fac5e90d802247d4ed6cc40a776b9bc47df089b68a4
     outcome: success
   source_layout:
     episode_id: 0
     human_session: session_000
-    source_video: /nas/ouziyi/datasets/ICL017_clamp_pick_place/clean/session_000/head/chunk_000.mp4
+    source_video: datasets/ICL017_clamp_pick_place/clean/session_000/head/chunk_000.mp4
     source_frame_index: 0
     image_xy_px:
       tong_hub:
@@ -485,7 +485,7 @@ collection_plan:
   - 0.102304
   - 0.06187649999999997
   workspace_adjustments: []
-  hardware_source: /autodl-fs/data/kangning/franka_config/franka.yml
+  hardware_source: .
   hardware_sha256: 91635d724d699be298b3a5e6b6d03a1e95848881a82b84a898206c9ca3374cbc
   dynamic_reachability: must pass unchanged cuRobo and physical execution; geometry
     alone is not IK proof

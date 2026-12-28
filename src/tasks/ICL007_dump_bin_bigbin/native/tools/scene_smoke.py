@@ -9,7 +9,7 @@ from unittest.mock import patch
 from scene_layout import OFFICIAL_ASSETS, ROOT, authored_scene
 from pour_reach import possible as _preload_reach
 
-REPO = Path("/data0/ouziyi/workspace/RoboDojo")
+REPO = Path(".")
 
 
 def link_children(source, destination):

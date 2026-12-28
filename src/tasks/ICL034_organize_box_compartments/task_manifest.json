@@ -31,7 +31,7 @@
     ]
   },
   "required_files": [
-    "collection_tools/collect.py",
+    "task.py",
     "configs/collection.json",
     "native/hard/tools/collect_hard.py",
     "native/tools/scene.py",

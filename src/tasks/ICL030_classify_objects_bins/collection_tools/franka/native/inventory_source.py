@@ -2,7 +2,7 @@ import sys,json,time,hashlib,signal
 from pathlib import Path
 sys.path.insert(0,'/root/autodl-tmp/ljx-f')
 from nas_read import NASRead as ReadOnlySFTP
-B=Path(__file__).resolve().parents[1];R='/nas/ouziyi/datasets/sim/ICL030_classify_objects_bins';start=time.monotonic();receipts=json.loads((B/'reports/source_read_receipts.json').read_text()) if (B/'reports/source_read_receipts.json').exists() else []
+B=Path(__file__).resolve().parents[1];R='datasets/sim/ICL030_classify_objects_bins';start=time.monotonic();receipts=json.loads((B/'reports/source_read_receipts.json').read_text()) if (B/'reports/source_read_receipts.json').exists() else []
 def save(p,data,remote):
  p.parent.mkdir(parents=True,exist_ok=True)
  if p.exists():assert p.read_bytes()==data
@@ -14,7 +14,7 @@ with ReadOnlySFTP('/') as c:
  for n in ['README.md','HARD_README_ZH.md','DATASET_INDEX.jsonl','HARD_DATASET_INDEX.jsonl','SHA256SUMS.jsonl','HARD_SHA256SUMS.jsonl']:
   p=R+'/'+n;local=B/'source/x5'/n
   if not local.exists():save(local,c.read_bytes(p,2**20),p)
- for p in ['/nas/ouziyi/datasets/sim_franka','/nas/ouziyi/datasets/sim_franka/ICL030_classify_objects_bins']:
+ for p in ['datasets/sim_franka','datasets/sim_franka/ICL030_classify_objects_bins']:
   try:d=c.list(p,1000)
   except OSError as e:d={'path':p,'error':str(e)}
   (B/'reports'/('nas_existing_'+p.split('/')[-1]+'.json')).write_text(json.dumps(d,indent=2))

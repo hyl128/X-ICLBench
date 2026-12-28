@@ -15,9 +15,9 @@ from pyarrow.parquet import ParquetFile
 
 ROOT = Path(__file__).resolve().parents[1]
 REPORT = ROOT / 'reports/nas_upload'
-TARGET = Path('/nas/ouziyi/datasets/sim/ICL025_pour_to_target_level')
+TARGET = Path('datasets/sim/ICL025_pour_to_target_level')
 MOUNT = Path('/nas')
-SHARED_ASSETS = Path('/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors')
+SHARED_ASSETS = Path('assets/distractors')
 HDR = 'brown_photostudio_02_4k.hdr'
 PROFILES = ('clean', 'hard')
 SESSIONS = tuple(f'session_{i:03d}' for i in range(75))
@@ -163,7 +163,7 @@ def delivery_plan():
             add(Path('assets/distractors') / dep.relative_to(SHARED_ASSETS), dep, checksum)
     hdr_dest = Path('assets/Background') / HDR
     add(hdr_dest, ROOT / 'cache/official_native_assets/Background' / HDR)
-    path_map[f'/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Background/{HDR}'] = hdr_dest.as_posix()
+    path_map[f'assets/Background/{HDR}'] = hdr_dest.as_posix()
     for name, checksum in read(ROOT / 'assets/manifest.json').items():
         add(name, ROOT / name, checksum)
         if name.endswith('/object.usd'):

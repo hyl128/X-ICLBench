@@ -2,7 +2,7 @@ from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor, as_completed
 import json, hashlib, os, sys, subprocess, time, signal, fcntl, uuid, threading
 R=Path(__file__).resolve().parent
-sys.path.insert(0,'/autodl-fs/data/kangning')
+sys.path.insert(0,'.')
 import failure_retention as retention
 S=json.loads((R/'settings.json').read_text());M=json.loads((R/'plan/manifest.json').read_text())
 ROWS={(r['split'],r['episode_id']):r for r in M['entries']}

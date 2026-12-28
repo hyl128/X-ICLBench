@@ -10,7 +10,7 @@ cache="$task_root/cache/gpu${gpu}_slot${slot}"
 mkdir -p "$cache/tmp"
 export PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 SETUPTOOLS_SCM_PRETEND_VERSION=0.0.0
 export OMNI_KIT_ACCEPT_EULA=YES PRIVACY_CONSENT=Y
-export ROBODOJO_ASSET_ROOT=/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets
+export ROBODOJO_ASSET_ROOT=.
 export ROBODOJO_KIT_PORTABLE_ROOT="$cache/kit"
 export ROBODOJO_SIM_THREADS=4
 export OMP_NUM_THREADS=2 MKL_NUM_THREADS=2 OPENBLAS_NUM_THREADS=1 NUMEXPR_NUM_THREADS=2
@@ -22,8 +22,8 @@ for key in XDG_CACHE_HOME XDG_CONFIG_HOME XDG_STATE_HOME XDG_DATA_HOME CUDA_CACH
     mkdir -p "$value"
     export "$key=$value"
 done
-code=/data0/ouziyi/workspace/RoboDojo
-shared=/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo
+code=.
+shared=.
 export PYTHONPATH="$shared:$code:$task_root/tools:$task_root/cache/python"
 wait_for_capacity() {
     local min_gpu_mib="${ICL024_MIN_GPU_MIB:-12288}"
@@ -72,7 +72,7 @@ wait_for_capacity() {
 if [[ "${1:-}" == tools/run_episode.py ]]; then wait_for_capacity; fi
 sandbox=(bwrap --die-with-parent --ro-bind / / --bind "$task_root" "$task_root"
     --bind "$TMPDIR" /tmp --bind "$TMPDIR" /var/tmp --dev-bind /dev /dev --proc /proc --chdir "$task_root"
-    /data0/ouziyi/miniconda3/envs/RoboDojo/bin/python -B -u)
+    . -B -u)
 if [[ "${1:-}" != tools/run_episode.py ]]; then
     exec "${sandbox[@]}" "$@"
 fi

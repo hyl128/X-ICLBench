@@ -8,7 +8,7 @@ from shapely.ops import triangulate
 from pxr import Usd,UsdGeom,UsdPhysics,UsdShade,Sdf,Gf
 
 ROOT=Path(__file__).resolve().parents[1]
-SOURCE=Path('/data0/ouziyi/assets_external/robotwin_od/2.0-2025-10-13/raw/objects')
+SOURCE=Path('.')
 
 def srgb_linear(v):
     v=np.asarray(v);return np.where(v<=.04045,v/12.92,((v+.055)/1.055)**2.4)

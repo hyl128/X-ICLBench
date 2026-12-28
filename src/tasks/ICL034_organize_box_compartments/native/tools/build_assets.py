@@ -13,7 +13,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from spec import HINGE, LID, OPEN_DEG, ROOT, SHELL, TARGETS, save
 
 ROOT_DIR = ROOT / "assets/Object/RoboDojo"
-ROBOTWIN = Path("/data0/ouziyi/assets_external/robotwin_od/2.0-2025-10-13/raw/objects")
+ROBOTWIN = Path(".")
 
 
 def stage_for(kind, name):

@@ -1,7 +1,7 @@
 from pathlib import Path
 import tarfile,json,hashlib,subprocess,shlex,time,sys
 from nas_read import NASRead
-B=Path(__file__).resolve().parents[1];R='/nas/ouziyi/datasets/sim/ICL030_classify_objects_bins';start=time.monotonic();expected={x['path']:x for n in ['SHA256SUMS.jsonl','HARD_SHA256SUMS.jsonl'] for x in map(json.loads,(B/'source/x5'/n).read_text().splitlines())};partial=B/'runtime/source_metadata.tar.gz';count=0;last=None
+B=Path(__file__).resolve().parents[1];R='datasets/sim/ICL030_classify_objects_bins';start=time.monotonic();expected={x['path']:x for n in ['SHA256SUMS.jsonl','HARD_SHA256SUMS.jsonl'] for x in map(json.loads,(B/'source/x5'/n).read_text().splitlines())};partial=B/'runtime/source_metadata.tar.gz';count=0;last=None
 try:
  with tarfile.open(partial,'r|gz') as t:
   for m in t:
@@ -30,7 +30,7 @@ for rel,x in expected.items():
   else:assert local.stat().st_size==x['bytes'] and hashlib.sha256(local.read_bytes()).hexdigest()==x['sha256'],rel
 print('remaining metadata files',len(missing),flush=True)
 cmd=['ssh','-F','/dev/null','-T','-p','2222','-i','/root/.ssh/id_ed25519_196_transfer','-o','BatchMode=yes','-o','IdentitiesOnly=yes','-o','StrictHostKeyChecking=yes','-o','ConnectTimeout=8','-o','HostKeyAlias=zyserver-nas','ouziyi@127.0.0.1']
-code="import pathlib,sys,json,tarfile; r=pathlib.Path('/nas/ouziyi/datasets/sim/ICL030_classify_objects_bins'); rows=json.load(sys.stdin); t=tarfile.open(fileobj=sys.stdout.buffer,mode='w|gz'); [(t.add(r/p,arcname=p,recursive=False)) for p in rows]; t.close()"
+code="import pathlib,sys,json,tarfile; r=pathlib.Path('datasets/sim/ICL030_classify_objects_bins'); rows=json.load(sys.stdin); t=tarfile.open(fileobj=sys.stdout.buffer,mode='w|gz'); [(t.add(r/p,arcname=p,recursive=False)) for p in rows]; t.close()"
 archive=B/'runtime/source_metadata_remainder.tar.gz'
 with archive.open('wb') as f:r=subprocess.run(cmd+['python3 -c '+shlex.quote(code)],input=json.dumps(missing).encode(),stdout=f,stderr=subprocess.PIPE,timeout=300)
 assert not r.returncode,r.stderr.decode()

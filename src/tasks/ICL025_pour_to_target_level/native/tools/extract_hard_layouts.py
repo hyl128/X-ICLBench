@@ -62,7 +62,7 @@ GROUPS = [
  ('purple_solid',62,75,[('pumpkin',86,38),('green_long_pepper',144,44),('plum',206,24),('xylophone',275,32),('carrot',45,50),('peach',118,91),('starfruit',211,91),('strawberry',290,91),('button_green',44,123),('button_yellow',270,140)]),
 ]
 
-NAS = Path('/nas/ouziyi/datasets')
+NAS = Path('.')
 cv2.setNumThreads(1)
 
 

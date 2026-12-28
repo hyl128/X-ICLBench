@@ -1,0 +1,27 @@
+{
+  "package_structure_version": 1,
+  "task": "ICL017_clamp_pick_place",
+  "task_id": "ICL017",
+  "task_name": "Clamp pick and place",
+  "purpose": "Use the clamp to pick the requested objects, place them in the target containers, and return the tool to its start state.",
+  "splits": ["clean", "hard"],
+  "runner": {
+    "clean": ["task.py", "--split", "clean"],
+    "hard": ["task.py", "--split", "hard"]
+  },
+  "required_files": [
+    "task.py",
+    "configs/collection.json",
+    "configs/scene.json",
+    "configs/randomization.json",
+    "configs/motion.json",
+    "configs/success.json",
+    "configs/clean.json",
+    "configs/hard.json",
+    "assets/asset_manifest.json",
+    "x5/task.py",
+    "x5/success.py"
+  ],
+  "entry_note": "Clean and Hard use the shared X5 collection pipeline and task-local assets.",
+  "source_origin": "local simulation implementation for ICL017_clamp_pick_place"
+}

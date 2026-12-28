@@ -1,7 +1,7 @@
 {
   "task": "ICL017_clamp_pick_place",
-  "entry": "x5/task.py",
-  "hard_entry": "x5/task.py",
+  "entry": "task.py",
+  "hard_entry": "task.py",
   "splits": [
     "clean",
     "hard"

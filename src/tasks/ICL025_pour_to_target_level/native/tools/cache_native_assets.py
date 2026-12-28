@@ -47,7 +47,7 @@ if __name__ == '__main__':
         print(f'[ICL025] Official asset cache ready: {subtree}', flush=True)
 
     for module in ('env', 'utils'):
-        source = Path('/nas/ouziyi/RoboDojo') / module
+        source = Path('.') / module
         local = CACHE / f'native_{module}_sources'
         ready = CACHE / f'native_{module}_sources.ready'
         if ready.is_file():

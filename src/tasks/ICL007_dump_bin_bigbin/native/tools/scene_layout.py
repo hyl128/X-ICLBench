@@ -10,7 +10,7 @@ from shared_runtime.camera_profile import (
 from math import cos, radians, sin, tan
 
 ROOT = Path(__file__).resolve().parents[1]
-OFFICIAL_ASSETS = Path("/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets")
+OFFICIAL_ASSETS = Path(".")
 IDENTITY = [1., 0., 0., 0.]
 
 

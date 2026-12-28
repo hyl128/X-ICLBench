@@ -24,7 +24,7 @@ def main():
  p.add_argument('--config',type=Path)
  p.add_argument('--plan',type=Path)
  p.add_argument('--case',type=int)
- p.add_argument('--franka-config',type=Path,default=Path('/autodl-fs/data/kangning/franka_config/franka.yml'))
+ p.add_argument('--franka-config',type=Path,default=Path('.'))
  p.add_argument('--table-style',default='clean',choices=['clean','red_white_diamond','sage_white_woven','yellow_white_woven','beige','purple','blue'])
  p.add_argument('--franka-usd',type=Path)
  p.add_argument('--asset-root',type=Path)

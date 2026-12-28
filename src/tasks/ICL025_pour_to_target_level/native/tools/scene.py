@@ -6,8 +6,8 @@ from itertools import product
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-REPO = Path('/data0/ouziyi/workspace/RoboDojo')
-OFFICIAL = Path('/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets')
+REPO = Path('.')
+OFFICIAL = Path('.')
 ASSETS = ROOT / 'assets'
 OBJECTS = ASSETS / 'Object/RoboDojo'
 BOTTLE_HEIGHT = .105

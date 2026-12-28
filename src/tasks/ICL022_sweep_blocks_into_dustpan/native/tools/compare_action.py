@@ -74,7 +74,7 @@ def main():
     catalog = json.loads((ROOT/'inputs/preview_catalog_icl022.json').read_text())
     session = next(row for row in catalog['sessions'] if row['id']==source['source_id'])
     head = next(stream for stream in session['streams'] if stream['camera']=='head')
-    human_videos = [Path('/nas/ouziyi/datasets')/name for name in head['files']]
+    human_videos = [Path('.')/name for name in head['files']]
     rows = (
         (human_videos,human_positions,'Human'),
         ([args.capture/'video.mp4'],sim_positions,'Simulation'),

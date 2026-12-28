@@ -11,21 +11,43 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class TaskConfigTests(unittest.TestCase):
+    OWNED_TASKS = [
+        'ICL007_dump_bin_bigbin', 'ICL016_unscrew_bottle_cap',
+        'ICL017_clamp_pick_place', 'ICL018_open_close_laptop',
+        'ICL022_sweep_blocks_into_dustpan', 'ICL024_wipe_marked_region',
+        'ICL025_pour_to_target_level', 'ICL028_pack_objects_into_box',
+        'ICL030_classify_objects_bins', 'ICL034_organize_box_compartments',
+        'ICL037_make_toast', 'ICL041_cover_blocks_memory',
+    ]
+
     def test_owned_task_packages_have_seven_configs(self):
         task_root = ROOT / 'src' / 'tasks'
-        names = [
-            'ICL007_dump_bin_bigbin', 'ICL016_unscrew_bottle_cap',
-            'ICL017_clamp_pick_place', 'ICL018_open_close_laptop',
-            'ICL022_sweep_blocks_into_dustpan', 'ICL024_wipe_marked_region',
-            'ICL025_pour_to_target_level', 'ICL028_pack_objects_into_box',
-            'ICL030_classify_objects_bins', 'ICL034_organize_box_compartments',
-            'ICL037_make_toast', 'ICL041_cover_blocks_memory',
-        ]
-        for name in names:
+        for name in self.OWNED_TASKS:
             with self.subTest(task=name):
                 loaded = TaskConfig.load(task_root / name)
                 self.assertEqual(set(loaded.files), {Path(item).stem for item in CONFIG_NAMES})
                 self.assertEqual(len(loaded.common['recording']['camera_names']), 5)
+
+    def test_owned_task_packages_use_the_ppt_public_entry_contract(self):
+        task_root = ROOT / 'src' / 'tasks'
+        forbidden = ('/nas/', '/data0/', '/data1/', '/autodl-fs/', '/root/autodl-fs/')
+        for name in self.OWNED_TASKS:
+            task = task_root / name
+            with self.subTest(task=name):
+                self.assertTrue((task / 'task.py').is_file())
+                collection = json.loads((task / 'configs/collection.json').read_text())
+                self.assertEqual(collection['entry'], 'task.py')
+                self.assertEqual(collection['hard_entry'], 'task.py')
+                manifest = task / 'task_manifest.json'
+                if manifest.is_file():
+                    required = json.loads(manifest.read_text()).get('required_files', [])
+                    self.assertIn('task.py', required)
+                # Public metadata and launch entry must be checkout-portable.
+                public = [task / 'task.py', task / 'README.md']
+                public.extend((task / 'configs').glob('*.json'))
+                for path in public:
+                    text = path.read_text(encoding='utf-8')
+                    self.assertFalse(any(token in text for token in forbidden), path)
 
     def test_config_loader_rejects_missing_schema(self):
         self.assertEqual(len(CONFIG_NAMES), 7)

@@ -2,7 +2,7 @@
   "task": "ICL028_pack_objects_into_box",
   "native_task": "stack_blocks",
   "franka_config_sha256": "91635d724d699be298b3a5e6b6d03a1e95848881a82b84a898206c9ca3374cbc",
-  "source": "/nas/ouziyi/datasets/sim_franka/ICL028_pack_objects_into_box/hard/episode011/source_correspondence.json",
+  "source": "datasets/sim_franka/ICL028_pack_objects_into_box/hard/episode011/source_correspondence.json",
   "source_sha256": "97ca31699ccd3d202c8c2d0755bd871c4c29753515c29878ef2dfee6ca87a664",
   "rows": [
     {
@@ -10,10 +10,10 @@
       "task": "ICL028_pack_objects_into_box",
       "split": "hard",
       "source_name": "episode011",
-      "source_episode": "/nas/ouziyi/datasets/sim/ICL028_pack_objects_into_box/hard/episode011",
+      "source_episode": "datasets/sim/ICL028_pack_objects_into_box/hard/episode011",
       "source_relative": "hard/episode011",
       "delivery_episode": "episode011",
-      "delivery_nas": "/nas/ouziyi/datasets/sim_franka/ICL028_pack_objects_into_box/hard/episode011",
+      "delivery_nas": "datasets/sim_franka/ICL028_pack_objects_into_box/hard/episode011",
       "seed": 6811034,
       "source_version": "06e7ab2aa540dde53411315f507a4fa40c999e12896dd70efda6dc2e1d2ca645",
       "source_files_sha256": {
@@ -27,7 +27,7 @@
         "asset_physics_profile.json": "fea8f2456a3c4d744ec208a60224600f687ab9dec0b377cb5244c398b5a1a91a",
         "seed.json": "1c174f85859019d5929d00116ad523862c8133ecded52d0a1aa702fc34d27b92"
       },
-      "source_head_video": "/nas/ouziyi/datasets/sim/ICL028_pack_objects_into_box/hard/episode011/video.mp4",
+      "source_head_video": "datasets/sim/ICL028_pack_objects_into_box/hard/episode011/video.mp4",
       "source_duration_s": 74.733333,
       "duration_limit_s": 78.733333,
       "source_profile": "/root/autodl-tmp/ljx-f/fs_mirror/official/ICL028_pack_objects_into_box/source/x5/hard/episode011/scene_profile.json",
@@ -481,7 +481,7 @@
           "clutter_pool_sha256": "2a5e1391c86afdcbc0d8bf8b1033c45f13f3d81dd60809353b54aa71333e1ee1",
           "clearance_m": 0.04,
           "max_placement_attempts": 3000,
-          "catalog_path": "/data0/huangyulin/workspace/ICL028_pack_objects_into_box/revisions/hard_v3_between/reports/attempts/hard_slot011_seed6811034_1793872553323600369/executed_sources/runtime/shared_runtime/assets/distractors/icl028_catalog.json"
+          "catalog_path": "assets/distractors/icl028_catalog.json"
         },
         "table": {
           "policy": "distinct_table_styles_v1",
@@ -655,7 +655,7 @@
                 "onion"
               ],
               "provenance": {
-                "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/purple_onion_like/object.usda",
+                "source": "assets/distractors/complete_t02/purple_onion_like/object.usda",
                 "source_sha256": "071916f0738a1122fc180bf9055ffbf61d40bd2931846acf6eb61d05c14528d0",
                 "import_method": "visual_mesh_default_pose",
                 "color_override": null,
@@ -716,7 +716,7 @@
                 "pear"
               ],
               "provenance": {
-                "source": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Rigid/ego2sim_fruit_pear/00000/object.usd",
+                "source": "assets/Object/RoboDojo/Rigid/ego2sim_fruit_pear/00000/object.usd",
                 "source_sha256": "2fedd73e195c6e0e2aaf2018403138b3b3481f4f9d7de3514b252f3b057fa156",
                 "import_method": "visual_mesh_default_pose",
                 "color_override": null,
@@ -777,7 +777,7 @@
                 "tape_roll"
               ],
               "provenance": {
-                "source": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Rigid/tape_roll/00000/object.usdz",
+                "source": "assets/Object/RoboDojo/Rigid/tape_roll/00000/object.usdz",
                 "source_sha256": "a2c23459e19f53a9503d9e761c24a6b677be482928bbac3d0d9b0584997b7b83",
                 "import_method": "visual_mesh_default_pose",
                 "color_override": null,
@@ -838,7 +838,7 @@
                 "remote_control"
               ],
               "provenance": {
-                "source": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Rigid/remote/00000/object.usdz",
+                "source": "assets/Object/RoboDojo/Rigid/remote/00000/object.usdz",
                 "source_sha256": "9a9d29d189ce8c249767dd23a57990ab09b72a7998963039ccc8299470c4464b",
                 "import_method": "visual_mesh_default_pose",
                 "color_override": null,
@@ -899,7 +899,7 @@
                 "mango"
               ],
               "provenance": {
-                "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/mango_red_yellow/object.usda",
+                "source": "assets/distractors/complete_t02/mango_red_yellow/object.usda",
                 "source_sha256": "4eedc2210e12ce05377ed2cdda651fb200f4fbd074f487bb742856689e89679b",
                 "import_method": "visual_mesh_default_pose",
                 "color_override": null,
@@ -960,7 +960,7 @@
                 "potato"
               ],
               "provenance": {
-                "source": "/data0/ouziyi/assets_external/robotwin_od/2.0-2025-10-13/raw/objects/069_vagetable/visual/base0.glb",
+                "source": ".",
                 "source_sha256": "9c89039d7b5e060a76a6a029797c4b97a4f2518ecd3324d3a6c838218e07ab35",
                 "import_method": "visual_mesh_default_pose",
                 "color_override": null,
@@ -1019,7 +1019,7 @@
                 "mandarin"
               ],
               "provenance": {
-                "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/mandarin/object.usda",
+                "source": "assets/distractors/complete_t02/mandarin/object.usda",
                 "source_sha256": "57fb98cfb67f1735d73e55d23d37077e40cd1d0cfa5c6e6c62471323a509e1c4",
                 "import_method": "visual_mesh_default_pose",
                 "color_override": null,
@@ -1080,7 +1080,7 @@
                 "peach"
               ],
               "provenance": {
-                "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/peach/object.usda",
+                "source": "assets/distractors/complete_t02/peach/object.usda",
                 "source_sha256": "be0dfe58e090c856e9218d939683837e7b6ca4c30b216fe957b8fb0bfbe25505",
                 "import_method": "visual_mesh_default_pose",
                 "color_override": null,
@@ -1139,7 +1139,7 @@
                 "padlock"
               ],
               "provenance": {
-                "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/T13_insert_key/assets/padlock.usda",
+                "source": "assets/padlock.usda",
                 "source_sha256": "a940f1fe33aa609b1bd93b0eb0f9c6d9defe64680ef1d75fadfa362c9001c924",
                 "import_method": "visual_mesh_default_pose",
                 "color_override": null,
@@ -1178,7 +1178,7 @@
           }
         ],
         "catalog": {
-          "path": "/data0/huangyulin/workspace/ICL028_pack_objects_into_box/revisions/hard_v3_between/cache/hard_distractors/icl028_catalog.json",
+          "path": ".",
           "sha256": "913afb22df191ce6508eafb57cffc7ff5854058d451f70afe5c2480353f7b337",
           "schema_version": 1,
           "snapshot_file": "distractor_catalog.json"
@@ -1562,7 +1562,7 @@
             ],
             "source": {
               "method": "dimensioned thin-wall reconstruction from human shallow cardboard tray; inspected RoboTwin wooden_box used as geometric reference, not copied mesh",
-              "reference": "/data0/ouziyi/assets_external/robotwin_od/2.0-2025-10-13/raw/objects/042_wooden_box/visual/base0.glb",
+              "reference": ".",
               "reference_sha256": "8467f1844fd9443ef97f4e1d49667dab65ec1aa38bfcf64a21f4cf12c4081777"
             },
             "sha256": "298f706d2a4493bd9651077a9762a48bbb3b2caba46c54966bb739c58c3bc8ae",
@@ -10784,7 +10784,7 @@
             ],
             "source": {
               "method": "RoboTwin wooden cube GLB converted to Z-up USD, resized and painted to human reference",
-              "source": "/data0/ouziyi/assets_external/robotwin_od/2.0-2025-10-13/raw/objects/086_woodenblock/visual/base0.glb",
+              "source": ".",
               "source_sha256": "32df275334333911566565bb0d24074c640b71260f7df7ef23a5a77261009c09",
               "license": "inherited RoboTwin-OD source distribution; see assets/source_notes.json; not published externally"
             },
@@ -18499,7 +18499,7 @@
             ],
             "source": {
               "method": "RoboTwin wooden cube GLB converted to Z-up USD, resized and painted to human reference",
-              "source": "/data0/ouziyi/assets_external/robotwin_od/2.0-2025-10-13/raw/objects/086_woodenblock/visual/base0.glb",
+              "source": ".",
               "source_sha256": "32df275334333911566565bb0d24074c640b71260f7df7ef23a5a77261009c09",
               "license": "inherited RoboTwin-OD source distribution; see assets/source_notes.json; not published externally"
             },
@@ -26214,7 +26214,7 @@
             ],
             "source": {
               "method": "RoboTwin wooden cube GLB converted to Z-up USD, resized and painted to human reference",
-              "source": "/data0/ouziyi/assets_external/robotwin_od/2.0-2025-10-13/raw/objects/086_woodenblock/visual/base0.glb",
+              "source": ".",
               "source_sha256": "32df275334333911566565bb0d24074c640b71260f7df7ef23a5a77261009c09",
               "license": "inherited RoboTwin-OD source distribution; see assets/source_notes.json; not published externally"
             },
@@ -33929,7 +33929,7 @@
             ],
             "source": {
               "method": "RoboTwin wooden cube GLB converted to Z-up USD, resized and painted to human reference",
-              "source": "/data0/ouziyi/assets_external/robotwin_od/2.0-2025-10-13/raw/objects/086_woodenblock/visual/base0.glb",
+              "source": ".",
               "source_sha256": "32df275334333911566565bb0d24074c640b71260f7df7ef23a5a77261009c09",
               "license": "inherited RoboTwin-OD source distribution; see assets/source_notes.json; not published externally"
             },
@@ -34020,15 +34020,15 @@
                   "onion"
                 ],
                 "provenance": {
-                  "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/purple_onion_like/object.usda",
+                  "source": "assets/distractors/complete_t02/purple_onion_like/object.usda",
                   "source_sha256": "071916f0738a1122fc180bf9055ffbf61d40bd2931846acf6eb61d05c14528d0",
                   "import_method": "visual_mesh_default_pose",
                   "color_override": null,
                   "source_note": "Existing repository procedural semantic mesh",
                   "recipe_sha256": "e60a523a42bab45d0a1f03094db4e7f51140170d29159a1cff2f72db508a6bfe"
                 },
-                "resolved_path": "/data0/huangyulin/workspace/ICL028_pack_objects_into_box/revisions/hard_v3_between/cache/hard_distractors/models/onion/object.usdc",
-                "catalog_directory": "/data0/huangyulin/workspace/ICL028_pack_objects_into_box/revisions/hard_v3_between/cache/hard_distractors"
+                "resolved_path": ".",
+                "catalog_directory": "."
               },
               "scale": 0.921078057299254,
               "size_m": [
@@ -34081,15 +34081,15 @@
                   "pear"
                 ],
                 "provenance": {
-                  "source": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Rigid/ego2sim_fruit_pear/00000/object.usd",
+                  "source": "assets/Object/RoboDojo/Rigid/ego2sim_fruit_pear/00000/object.usd",
                   "source_sha256": "2fedd73e195c6e0e2aaf2018403138b3b3481f4f9d7de3514b252f3b057fa156",
                   "import_method": "visual_mesh_default_pose",
                   "color_override": null,
                   "source_note": "existing repository asset",
                   "recipe_sha256": "70209a30d075e15c2dbc495bdea18e83ce5e4d31b0503d01638aef12344ac20b"
                 },
-                "resolved_path": "/data0/huangyulin/workspace/ICL028_pack_objects_into_box/revisions/hard_v3_between/cache/hard_distractors/models/pear/object.usdc",
-                "catalog_directory": "/data0/huangyulin/workspace/ICL028_pack_objects_into_box/revisions/hard_v3_between/cache/hard_distractors"
+                "resolved_path": ".",
+                "catalog_directory": "."
               },
               "scale": 1.0163630582570131,
               "size_m": [
@@ -34142,15 +34142,15 @@
                   "tape_roll"
                 ],
                 "provenance": {
-                  "source": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Rigid/tape_roll/00000/object.usdz",
+                  "source": "assets/Object/RoboDojo/Rigid/tape_roll/00000/object.usdz",
                   "source_sha256": "a2c23459e19f53a9503d9e761c24a6b677be482928bbac3d0d9b0584997b7b83",
                   "import_method": "visual_mesh_default_pose",
                   "color_override": null,
                   "source_note": "existing repository asset",
                   "recipe_sha256": "bbf952002e1705f9d700f81fe7d71c9f4b2246da7fa97c14722d07193dcc00f8"
                 },
-                "resolved_path": "/data0/huangyulin/workspace/ICL028_pack_objects_into_box/revisions/hard_v3_between/cache/hard_distractors/models/tape_roll/object.usdc",
-                "catalog_directory": "/data0/huangyulin/workspace/ICL028_pack_objects_into_box/revisions/hard_v3_between/cache/hard_distractors"
+                "resolved_path": ".",
+                "catalog_directory": "."
               },
               "scale": 0.9157404829605161,
               "size_m": [
@@ -34203,15 +34203,15 @@
                   "remote_control"
                 ],
                 "provenance": {
-                  "source": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Rigid/remote/00000/object.usdz",
+                  "source": "assets/Object/RoboDojo/Rigid/remote/00000/object.usdz",
                   "source_sha256": "9a9d29d189ce8c249767dd23a57990ab09b72a7998963039ccc8299470c4464b",
                   "import_method": "visual_mesh_default_pose",
                   "color_override": null,
                   "source_note": "existing repository asset; glTF MDL baseColor texture preserved",
                   "recipe_sha256": "5bd3b0efc5f787abeb61fc71ad7558eca527c2f5d17198c4d2ed89125ecb0cf1"
                 },
-                "resolved_path": "/data0/huangyulin/workspace/ICL028_pack_objects_into_box/revisions/hard_v3_between/cache/hard_distractors/models/remote_control/object.usdc",
-                "catalog_directory": "/data0/huangyulin/workspace/ICL028_pack_objects_into_box/revisions/hard_v3_between/cache/hard_distractors"
+                "resolved_path": ".",
+                "catalog_directory": "."
               },
               "scale": 0.9777651791805623,
               "size_m": [
@@ -34264,15 +34264,15 @@
                   "mango"
                 ],
                 "provenance": {
-                  "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/mango_red_yellow/object.usda",
+                  "source": "assets/distractors/complete_t02/mango_red_yellow/object.usda",
                   "source_sha256": "4eedc2210e12ce05377ed2cdda651fb200f4fbd074f487bb742856689e89679b",
                   "import_method": "visual_mesh_default_pose",
                   "color_override": null,
                   "source_note": "Existing repository procedural semantic mesh",
                   "recipe_sha256": "d151f9dec831ed32addc56b9ba00c13653fcdb571920d3ab37add44759c9f0a0"
                 },
-                "resolved_path": "/data0/huangyulin/workspace/ICL028_pack_objects_into_box/revisions/hard_v3_between/cache/hard_distractors/models/mango/object.usdc",
-                "catalog_directory": "/data0/huangyulin/workspace/ICL028_pack_objects_into_box/revisions/hard_v3_between/cache/hard_distractors"
+                "resolved_path": ".",
+                "catalog_directory": "."
               },
               "scale": 1.1968138777447954,
               "size_m": [
@@ -34325,15 +34325,15 @@
                   "potato"
                 ],
                 "provenance": {
-                  "source": "/data0/ouziyi/assets_external/robotwin_od/2.0-2025-10-13/raw/objects/069_vagetable/visual/base0.glb",
+                  "source": ".",
                   "source_sha256": "9c89039d7b5e060a76a6a029797c4b97a4f2518ecd3324d3a6c838218e07ab35",
                   "import_method": "visual_mesh_default_pose",
                   "color_override": null,
                   "source_note": "existing repository asset",
                   "recipe_sha256": "4e3151e862ea62a1310d0d0fc634952dfbc49139ce7d9cdd616afb245330e3fb"
                 },
-                "resolved_path": "/data0/huangyulin/workspace/ICL028_pack_objects_into_box/revisions/hard_v3_between/cache/hard_distractors/models/potato/object.usdc",
-                "catalog_directory": "/data0/huangyulin/workspace/ICL028_pack_objects_into_box/revisions/hard_v3_between/cache/hard_distractors"
+                "resolved_path": ".",
+                "catalog_directory": "."
               },
               "scale": 0.8790700748588313,
               "size_m": [
@@ -34384,15 +34384,15 @@
                   "mandarin"
                 ],
                 "provenance": {
-                  "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/mandarin/object.usda",
+                  "source": "assets/distractors/complete_t02/mandarin/object.usda",
                   "source_sha256": "57fb98cfb67f1735d73e55d23d37077e40cd1d0cfa5c6e6c62471323a509e1c4",
                   "import_method": "visual_mesh_default_pose",
                   "color_override": null,
                   "source_note": "Existing repository procedural semantic mesh",
                   "recipe_sha256": "6a02c641a216e5bece674d8fb8060032a4fe4fe98fa663dba400d60203f52f54"
                 },
-                "resolved_path": "/data0/huangyulin/workspace/ICL028_pack_objects_into_box/revisions/hard_v3_between/cache/hard_distractors/models/mandarin/object.usdc",
-                "catalog_directory": "/data0/huangyulin/workspace/ICL028_pack_objects_into_box/revisions/hard_v3_between/cache/hard_distractors"
+                "resolved_path": ".",
+                "catalog_directory": "."
               },
               "scale": 1.1468111109064107,
               "size_m": [
@@ -34445,15 +34445,15 @@
                   "peach"
                 ],
                 "provenance": {
-                  "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/shared_runtime/assets/distractors/complete_t02/peach/object.usda",
+                  "source": "assets/distractors/complete_t02/peach/object.usda",
                   "source_sha256": "be0dfe58e090c856e9218d939683837e7b6ca4c30b216fe957b8fb0bfbe25505",
                   "import_method": "visual_mesh_default_pose",
                   "color_override": null,
                   "source_note": "Existing repository procedural semantic mesh",
                   "recipe_sha256": "29b742a0524e45c8fb1157115a6b7cbf9f05436610dddfe2907c7a9286f191d1"
                 },
-                "resolved_path": "/data0/huangyulin/workspace/ICL028_pack_objects_into_box/revisions/hard_v3_between/cache/hard_distractors/models/peach/object.usdc",
-                "catalog_directory": "/data0/huangyulin/workspace/ICL028_pack_objects_into_box/revisions/hard_v3_between/cache/hard_distractors"
+                "resolved_path": ".",
+                "catalog_directory": "."
               },
               "scale": 1.0576372890097232,
               "size_m": [
@@ -34504,15 +34504,15 @@
                   "padlock"
                 ],
                 "provenance": {
-                  "source": "/data0/ouziyi/workspace/Ego2SimSkill/baselines/WLA/robodojo/task_packages/T13_insert_key/assets/padlock.usda",
+                  "source": "assets/padlock.usda",
                   "source_sha256": "a940f1fe33aa609b1bd93b0eb0f9c6d9defe64680ef1d75fadfa362c9001c924",
                   "import_method": "visual_mesh_default_pose",
                   "color_override": null,
                   "source_note": "existing repository asset",
                   "recipe_sha256": "f1d40fe9e23dcf6f732de7c13ab4e286c573293182c5e5c8aac18e391b6257be"
                 },
-                "resolved_path": "/data0/huangyulin/workspace/ICL028_pack_objects_into_box/revisions/hard_v3_between/cache/hard_distractors/models/padlock/object.usdc",
-                "catalog_directory": "/data0/huangyulin/workspace/ICL028_pack_objects_into_box/revisions/hard_v3_between/cache/hard_distractors"
+                "resolved_path": ".",
+                "catalog_directory": "."
               },
               "scale": 1.1489315064150378,
               "size_m": [
@@ -34772,7 +34772,7 @@
       "action_replay": {
         "path": "${XICLBENCH_TASK_ROOT}/collection_tools/franka/configs/hard_011_actions.json.gz",
         "sha256": "6ecd630a3c963dee5607e0b08d6662a3742403fb6c5a6773b7963cf6d16e3978",
-        "source": "/nas/ouziyi/datasets/sim_franka/ICL028_pack_objects_into_box/hard/episode011/action.parquet",
+        "source": "datasets/sim_franka/ICL028_pack_objects_into_box/hard/episode011/action.parquet",
         "source_sha256": "9e4fd6ff9ff37aeb47d10427cb5aca93d98d4747065e5e7b4190ed65ddd8f8cb"
       }
     }

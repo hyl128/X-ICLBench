@@ -17,7 +17,7 @@ from pxr import Gf, Sdf, Usd, UsdGeom, UsdPhysics, UsdShade
 
 HERE = Path(__file__).resolve().parent
 DEFAULT_SOURCE = Path(
-    "/autodl-fs/data/ouziyi/workspace/robodojo/"
+    "."
     "shared_runtime/assets/distractors/complete_t02/red_tongs/object.usda"
 )
 DEFAULT_OUTPUT = HERE / "assets" / "red_food_tongs_articulated.usda"
