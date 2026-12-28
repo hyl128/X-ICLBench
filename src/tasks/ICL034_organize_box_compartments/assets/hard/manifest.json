@@ -31,7 +31,7 @@
       "bytes": 3979695
     },
     "distractors/notebook/models/notebook/variants/pose_00/object.usdc": {
-      "sha256": "646e41544d41df93794afadb1bcf24541585cf069df1158eeaa3b87540caddf4",
+      "sha256": "ce4269f6211c5c5aea8f6875f836151a78a1ad9e530dd553feb6a479184b54a1",
       "bytes": 990254
     },
     "distractors/toy_car/models/toy_car/object.usda": {
@@ -43,7 +43,7 @@
       "bytes": 5372096
     },
     "distractors/toy_car/models/toy_car/variants/pose_00/object.usdc": {
-      "sha256": "9b9776c4d176f963c2dc5213b47b854f7a2f01f54bbc0cefeeaa63390abd1737",
+      "sha256": "d5099ffb9c97190a4d1fd3cbb1e17bcf459531b36a36f08184a542447802d5d1",
       "bytes": 11603510
     },
     "distractors/key/models/key/object.usda": {
@@ -55,7 +55,7 @@
       "bytes": 18732
     },
     "distractors/key/models/key/variants/pose_00/object.usdc": {
-      "sha256": "94d3bcb5a553064df69bfb655f77e01d9ba606e92bceede5ef08adb0bf76b7f8",
+      "sha256": "f6ad982112a74061deb3922a77021aca0d99ed51be160f79b50741e93000466e",
       "bytes": 112646
     },
     "distractors/key/resources/materials_b1f712655c6e2ad36aea7cc680841aa96d7762b63d38a9d4fd4ffc6cbe0c87ea.usdz": {
@@ -79,7 +79,7 @@
       "bytes": 1549651
     },
     "distractors/alarm_clock/models/alarm_clock/variants/pose_00/object.usdc": {
-      "sha256": "99185e0f5156022a9cb7133d5bb36c4077391a75ba0367158243af2869567093",
+      "sha256": "303769eb8634edd9dad1cc50075a90e26731205a84c2699e1351e7e984ec60d6",
       "bytes": 804978
     },
     "distractors/wood_block/models/wood_block/object.usda": {
@@ -87,27 +87,27 @@
       "bytes": 165
     },
     "distractors/wood_block/models/wood_block/variants/pose_00/object.usdc": {
-      "sha256": "a48b2de2f4f403a49fafaf38bbc1405f121199535c7921f04f0d36037808fc2d",
+      "sha256": "612b77d4f164331b925a466d7e51f5ed9106d3be32a3cb20d699ee568711fa68",
       "bytes": 2155
     },
     "distractors/wood_block/models/wood_block/variants/pose_01/object.usdc": {
-      "sha256": "3fde3e9227f7e9d79bc67368fb842eda90311291ca556dc900443edd229158a2",
+      "sha256": "179a9933ab2bb86cc7bc19cc5166166925d9bc251ffd249de488a8c9b1c3a3d2",
       "bytes": 2140
     },
     "distractors/wood_block/models/wood_block/variants/pose_02/object.usdc": {
-      "sha256": "0548387dcb9454d7ed747ef9b11b2c7069589da0a8f811bfd15f4f35d602ec1b",
+      "sha256": "d8f2a12a8e495802794c8576b294be37b6a9ac1fc330c2af21afba16e2a2a6de",
       "bytes": 2155
     },
     "distractors/wood_block/models/wood_block/variants/pose_03/object.usdc": {
-      "sha256": "f0a21211608417855cd455788a92b38c6fd6a2e00e1069326a0783c9937c7c7b",
+      "sha256": "ea661c25265d1b02ba8241378ede80ec1c72e2eb1009bc4772d03267216f39ab",
       "bytes": 2155
     },
     "distractors/wood_block/models/wood_block/variants/pose_04/object.usdc": {
-      "sha256": "12687c982bc47defbc6c20be3e10575fcdc615c3c14ef4ad6ae8609a976d9be0",
+      "sha256": "4eb542871eca083273bfc7f61a49c6f20e708e55c9a68a605d31ed6add4e04ce",
       "bytes": 2155
     },
     "distractors/wood_block/models/wood_block/variants/pose_05/object.usdc": {
-      "sha256": "54efdd7208c5e193821f08de9d55f7fb8b3cf10e7a83bf606bbcdc5dad78953d",
+      "sha256": "cba200ba4e71a0ec8c1cf4617cf28131d1650037039c47cc0fb654c876a6017d",
       "bytes": 2441
     },
     "distractors/coaster/models/coaster/object.usda": {
@@ -127,7 +127,7 @@
       "bytes": 783807
     },
     "distractors/coaster/models/coaster/variants/pose_00/object.usdc": {
-      "sha256": "252026812c1baebd274c9f239305284e4dc58b49276d41b54ee0fc73fb68c0c4",
+      "sha256": "f3ab0dd32a335db6dac29f20f7d85c3b5f21a5d01a3f099b608ee2ec28edf034",
       "bytes": 423177
     },
     "distractors/mandarin/models/mandarin/object.usda": {
@@ -135,11 +135,11 @@
       "bytes": 165
     },
     "distractors/mandarin/models/mandarin/variants/pose_00/object.usdc": {
-      "sha256": "f8caae15480e239419b9ef1cd01640d3fcb5acf65fbfe75a69744ec7626e7979",
+      "sha256": "d30f2f08d8c48c7be7d164ff6627446f9f519b99ad83e9a2ed9828869d385dc6",
       "bytes": 259232
     },
     "distractors/mandarin/models/mandarin/variants/pose_01/object.usdc": {
-      "sha256": "56b5447b3fc244adaca2c44d43d7c58b9b1890667137d1a3878eef0895bf09b2",
+      "sha256": "ced57f6694ec6a6c5fc7007fe1c6c46d0b4ca0a74a22bc44b3a7f14154240d96",
       "bytes": 332775
     },
     "distractors/calculator/models/calculator/object.usda": {
@@ -159,7 +159,7 @@
       "bytes": 2845700
     },
     "distractors/calculator/models/calculator/variants/pose_00/object.usdc": {
-      "sha256": "15580df990a0329cca5e1806193a2af1f7308cd20a2a16328f3c6203611ed70e",
+      "sha256": "b0619772b2431710dd5f4e7f46ab9955468c038a35e7c034fd643d3242121e88",
       "bytes": 862144
     },
     "distractors/rubiks_cube/models/rubiks_cube/object.usda": {
@@ -179,7 +179,7 @@
       "bytes": 986616
     },
     "distractors/rubiks_cube/models/rubiks_cube/variants/pose_00/object.usdc": {
-      "sha256": "4285903c10c7874ea5636fa786ca0d2656fc9d8b0877abd2a5c3da2988f73de1",
+      "sha256": "e9e577fb864d406b829042205591cd37523657a9f91a52ef85ba8b8173f2acf3",
       "bytes": 773203
     },
     "distractors/socket/models/socket/object.usda": {
@@ -191,7 +191,7 @@
       "bytes": 190708
     },
     "distractors/socket/models/socket/variants/pose_00/object.usdc": {
-      "sha256": "7911acd78d4cf61d5f407aa1d222435129e161430e5fbdd0c2c933c0181d577a",
+      "sha256": "03531fa00a766815478ad305ed3e2ae7c0ae3bf7e77890494f5a208080f6c4ec",
       "bytes": 145603
     },
     "lighting/brown_photostudio_02_4k.hdr": {

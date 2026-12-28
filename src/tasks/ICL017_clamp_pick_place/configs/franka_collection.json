@@ -1,5 +1,5 @@
 {
-  "source": "AutoDL archive icl017_clean_public_wood_tong_yaw_v95_20261117/code_revision/native_tasks/icl017",
+  "source": "bundled task package",
   "entry": "native/run_icl017_reference_yaw_v82.py",
   "verified_splits": [],
   "source_selection": "local_fallback",
@@ -37,11 +37,11 @@
   "sample_cases": {
     "clean": {
       "id": 0,
-      "plan": "configs/clean_sample.json"
+      "plan": "collection_tools/franka/configs/clean_sample.json"
     },
     "hard": {
       "id": 0,
-      "plan": "configs/hard_sample.json"
+      "plan": "collection_tools/franka/configs/hard_sample.json"
     }
   }
 }
