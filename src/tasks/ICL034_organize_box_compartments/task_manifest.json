@@ -35,8 +35,11 @@
     "configs/collection.json",
     "native/hard/tools/collect_hard.py",
     "native/tools/scene.py",
-    "task_manifest.json"
+    "task_manifest.json",
+    "assets/hard/manifest.json",
+    "assets/hard/distractor_catalog.json",
+    "configs/hard_sample.json"
   ],
-  "entry_note": "The package includes the final tool appearance and hard scene source under stable task paths.",
+  "entry_note": "The package includes the Hard sample assets and a frozen reference layout with collection validation metadata.",
   "source_origin": "local simulation implementation for ICL034_organize_box_compartments"
 }

@@ -1,5 +1,7 @@
 """Contract checks for the shared task configuration layout."""
 import unittest
+import hashlib
+import json
 from pathlib import Path
 
 from core.common.task_config import CONFIG_NAMES, TaskConfig
@@ -40,3 +42,27 @@ class TaskConfigTests(unittest.TestCase):
         randomization = json.loads((task / 'configs' / 'randomization.json').read_text())
         self.assertTrue(hard['parameters']['enabled'])
         self.assertTrue(randomization['parameters']['hard_collection_enabled'])
+
+    def test_icl034_hard_sample_has_assets_and_reference_record(self):
+        task = ROOT / 'src' / 'tasks' / 'ICL034_organize_box_compartments'
+        sample = json.loads((task / 'configs' / 'hard_sample.json').read_text())
+        manifest = json.loads((task / sample['asset_manifest']).read_text())
+        self.assertTrue(sample['reference_collection']['accepted'])
+        self.assertTrue(sample['reference_collection']['hard_quality_passed'])
+        self.assertTrue(sample['reference_collection']['modalities_passed'])
+        self.assertGreater(sample['reference_collection']['frames'], 0)
+        self.assertEqual(set(manifest['asset_ids']),
+                         {row['asset']['id'] for row in sample['hard_scene']['distractors']})
+        serialized = json.dumps(sample, ensure_ascii=False)
+        self.assertNotIn('/data0/', serialized)
+        self.assertNotIn('/nas/', serialized)
+        self.assertNotIn('/autodl-fs/', serialized)
+        for relative, record in manifest['files'].items():
+            path = task / 'assets' / 'hard' / relative
+            self.assertTrue(path.is_file(), relative)
+            self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(), record['sha256'], relative)
+        for row in sample['hard_scene']['distractors']:
+            self.assertTrue((task / row['asset']['path']).is_file(), row['asset']['id'])
+        self.assertTrue((task / sample['hard_scene']['overrides_file']).is_file())
+        for row in sample['source_layout']['Hard']['distractors']:
+            self.assertTrue((task / row['episode_asset_path']).is_file(), row['asset_id'])
