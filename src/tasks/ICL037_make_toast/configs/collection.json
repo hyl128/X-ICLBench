@@ -1,0 +1,25 @@
+{
+  "task": "ICL037_make_toast",
+  "entry": "task.py",
+  "hard_entry": "task.py",
+  "splits": [
+    "clean",
+    "hard"
+  ],
+  "legacy_name": "ICL037_make_toast",
+  "schema_version": 1,
+  "parameters": {
+    "task_id": "ICL037",
+    "splits": [
+      "clean",
+      "hard"
+    ],
+    "runner": {},
+    "native_parameters": {
+      "modules.json": {
+        "modules": {},
+        "task": "ICL037_make_toast"
+      }
+    }
+  }
+}

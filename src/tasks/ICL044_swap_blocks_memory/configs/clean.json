@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "parameters": {
+    "split": "clean",
+    "entry": "collection_tools/collect.py",
+    "runner": [
+      "native/tools/collect_icl044.py",
+      "--run-isaac",
+      "--render-gpu",
+      "{gpu}",
+      "--seed",
+      "{seed}",
+      "--layout-file",
+      "assets/layouts/episode_{episode_03d}.json",
+      "--output-dir",
+      "{output}"
+    ],
+    "layout_sources": [
+      "assets/layouts"
+    ]
+  }
+}

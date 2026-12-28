@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "parameters": {
+    "seed_argument": "--seed",
+    "hard_batch_seed_argument": "--hard-batch-seed",
+    "episode_index_argument": "--hard-episode-index",
+    "layout_and_randomization_sources": [
+      "assets/layouts",
+      "assets/hard_clutter_pool.json"
+    ]
+  }
+}

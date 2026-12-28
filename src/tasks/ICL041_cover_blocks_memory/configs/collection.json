@@ -1,0 +1,25 @@
+{
+  "task": "ICL041_cover_blocks_memory",
+  "entry": "task.py",
+  "hard_entry": "task.py",
+  "splits": [
+    "clean",
+    "hard"
+  ],
+  "legacy_name": "ICL041_cover_blocks_memory",
+  "schema_version": 1,
+  "parameters": {
+    "task_id": "ICL041",
+    "splits": [
+      "clean",
+      "hard"
+    ],
+    "runner": {},
+    "native_parameters": {
+      "modules.json": {
+        "modules": {},
+        "task": "ICL041_cover_blocks_memory"
+      }
+    }
+  }
+}

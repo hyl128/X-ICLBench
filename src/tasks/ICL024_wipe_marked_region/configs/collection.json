@@ -1,0 +1,25 @@
+{
+  "task": "ICL024_wipe_marked_region",
+  "entry": "task.py",
+  "hard_entry": "task.py",
+  "splits": [
+    "clean",
+    "hard"
+  ],
+  "legacy_name": "ICL024_wipe_marked_region",
+  "schema_version": 1,
+  "parameters": {
+    "task_id": "ICL024",
+    "splits": [
+      "clean",
+      "hard"
+    ],
+    "runner": {},
+    "native_parameters": {
+      "modules.json": {
+        "modules": {},
+        "task": "ICL024_wipe_marked_region"
+      }
+    }
+  }
+}

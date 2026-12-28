@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "parameters": {
+    "split": "clean",
+    "capture_offset_steps": 0,
+    "collection_target": 75
+  }
+}

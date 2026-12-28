@@ -1,0 +1,26 @@
+{
+  "task": "ICL044_swap_blocks_memory",
+  "asset_root": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo",
+  "assets": [
+    {
+      "role": "block_a_red",
+      "asset_id": "robodojo://Rigid/cube/00003",
+      "extents_m": [
+        0.035,
+        0.035,
+        0.035
+      ],
+      "color_name": "red"
+    },
+    {
+      "role": "block_b_green",
+      "asset_id": "robodojo://Rigid/cube/00002",
+      "extents_m": [
+        0.035,
+        0.035,
+        0.035
+      ],
+      "color_name": "green"
+    }
+  ]
+}

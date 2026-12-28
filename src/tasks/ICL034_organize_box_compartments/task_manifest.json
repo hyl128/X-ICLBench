@@ -1,0 +1,45 @@
+{
+  "package_structure_version": 1,
+  "task": "ICL034_organize_box_compartments",
+  "task_id": "ICL034",
+  "task_name": "Organize box compartments",
+  "purpose": "Place the requested tools into their box compartments and return the articulated lid to its start state.",
+  "splits": [
+    "clean",
+    "hard"
+  ],
+  "runner": {
+    "clean": [
+      "native/tools/scene.py",
+      "--gpu",
+      "{gpu}",
+      "--seed",
+      "{seed}",
+      "--mode",
+      "expert",
+      "--output",
+      "{output}"
+    ],
+    "hard": [
+      "native/hard/tools/collect_hard.py",
+      "--gpu",
+      "{gpu}",
+      "--seed",
+      "{seed}",
+      "--output",
+      "{output}"
+    ]
+  },
+  "required_files": [
+    "task.py",
+    "configs/collection.json",
+    "native/hard/tools/collect_hard.py",
+    "native/tools/scene.py",
+    "task_manifest.json",
+    "assets/hard/manifest.json",
+    "assets/hard/distractor_catalog.json",
+    "configs/hard_sample.json"
+  ],
+  "entry_note": "The package includes the Hard sample assets and a frozen reference layout with collection validation metadata.",
+  "source_origin": "local simulation implementation for ICL034_organize_box_compartments"
+}

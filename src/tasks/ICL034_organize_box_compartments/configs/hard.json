@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "parameters": {
+    "split": "hard",
+    "entry": "collection_tools/collect.py",
+    "runner": [],
+    "layout_sources": [
+      "configs/hard_sample.json"
+    ],
+    "asset_manifest": "assets/hard/manifest.json",
+    "sample_id": 0
+  }
+}

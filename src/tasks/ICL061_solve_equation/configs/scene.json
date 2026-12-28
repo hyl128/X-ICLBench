@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "parameters": {
+    "task": "solve_equation",
+    "pad_half_height_m": 0.0025
+  }
+}

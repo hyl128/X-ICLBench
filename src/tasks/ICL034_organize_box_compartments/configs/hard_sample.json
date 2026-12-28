@@ -1,0 +1,2764 @@
+{
+  "task": "ICL034_organize_box_compartments",
+  "split": "hard",
+  "case_id": 0,
+  "source_slot": 59,
+  "seed": 3994008,
+  "asset_manifest": "assets/hard/manifest.json",
+  "source_layout": {
+    "Geometry": {
+      "camera_stand": [
+        {
+          "category": "camera_stand",
+          "category_idx": 0,
+          "label": "camera_stand",
+          "default_pos": [
+            0.0,
+            -0.47,
+            0.765
+          ],
+          "default_ori": [
+            0.707,
+            -0.707,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "physics": {
+            "type": "geometry"
+          },
+          "relative_plane": "Ground"
+        }
+      ]
+    },
+    "ProhibitedArea": [],
+    "Rigid": {
+      "hammer": [
+        {
+          "category": "hammer",
+          "category_idx": 0,
+          "label": "hammer",
+          "default_pos": [
+            0.24316906819051215,
+            -0.2042507898391713,
+            0.77662
+          ],
+          "default_ori": [
+            0.5225724217166309,
+            0.0,
+            0.0,
+            0.8525949003255976
+          ],
+          "qpos": [
+            0.5225724217166309,
+            0.0,
+            0.0,
+            0.8525949003255976
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "xlim": [
+            0.24316906819051215,
+            0.24316906819051215
+          ],
+          "ylim": [
+            -0.2042507898391713,
+            -0.2042507898391713
+          ],
+          "zlim": [
+            0.77662,
+            0.77662
+          ],
+          "relative_plane": "Ground",
+          "rotate_rand": false,
+          "need_check_stable": true,
+          "physics": {
+            "type": "rigid",
+            "mass": 0.035,
+            "static_friction": 0.82,
+            "dynamic_friction": 0.72,
+            "restitution": 0.0
+          }
+        }
+      ],
+      "screwdriver": [
+        {
+          "category": "screwdriver",
+          "category_idx": 0,
+          "label": "screwdriver",
+          "default_pos": [
+            -0.23560037147939175,
+            -0.16604149760660789,
+            0.77662
+          ],
+          "default_ori": [
+            0.6981826354064659,
+            0.0,
+            0.0,
+            -0.7159196935529026
+          ],
+          "qpos": [
+            0.6981826354064659,
+            0.0,
+            0.0,
+            -0.7159196935529026
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "xlim": [
+            -0.23560037147939175,
+            -0.23560037147939175
+          ],
+          "ylim": [
+            -0.16604149760660789,
+            -0.16604149760660789
+          ],
+          "zlim": [
+            0.77662,
+            0.77662
+          ],
+          "relative_plane": "Ground",
+          "rotate_rand": false,
+          "need_check_stable": true,
+          "physics": {
+            "type": "rigid",
+            "mass": 0.035,
+            "static_friction": 0.82,
+            "dynamic_friction": 0.72,
+            "restitution": 0.0
+          }
+        }
+      ],
+      "tape_roll": [
+        {
+          "category": "tape_roll",
+          "category_idx": 0,
+          "label": "tape_roll",
+          "default_pos": [
+            -0.1298915765747274,
+            -0.2919936051422104,
+            0.777
+          ],
+          "default_ori": [
+            0.9826639524096823,
+            0.0,
+            0.0,
+            -0.1853956758788662
+          ],
+          "qpos": [
+            0.9826639524096823,
+            0.0,
+            0.0,
+            -0.1853956758788662
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "xlim": [
+            -0.1298915765747274,
+            -0.1298915765747274
+          ],
+          "ylim": [
+            -0.2919936051422104,
+            -0.2919936051422104
+          ],
+          "zlim": [
+            0.777,
+            0.777
+          ],
+          "relative_plane": "Ground",
+          "rotate_rand": false,
+          "need_check_stable": true,
+          "physics": {
+            "type": "rigid",
+            "mass": 0.035,
+            "static_friction": 0.82,
+            "dynamic_friction": 0.72,
+            "restitution": 0.0
+          }
+        }
+      ],
+      "battery": [
+        {
+          "category": "battery",
+          "category_idx": 0,
+          "label": "battery",
+          "default_pos": [
+            0.07925910186150034,
+            -0.25992676692307065,
+            0.77645
+          ],
+          "default_ori": [
+            0.9921013842847901,
+            0.0,
+            0.0,
+            0.12543860370796217
+          ],
+          "qpos": [
+            0.9921013842847901,
+            0.0,
+            0.0,
+            0.12543860370796217
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "xlim": [
+            0.07925910186150034,
+            0.07925910186150034
+          ],
+          "ylim": [
+            -0.25992676692307065,
+            -0.25992676692307065
+          ],
+          "zlim": [
+            0.77645,
+            0.77645
+          ],
+          "relative_plane": "Ground",
+          "rotate_rand": false,
+          "need_check_stable": true,
+          "physics": {
+            "type": "rigid",
+            "mass": 0.035,
+            "static_friction": 0.82,
+            "dynamic_friction": 0.72,
+            "restitution": 0.0
+          }
+        }
+      ]
+    },
+    "Articulation": {
+      "toolbox": [
+        {
+          "category": "toolbox",
+          "category_idx": 0,
+          "label": "toolbox",
+          "default_pos": [
+            0.01737418560193628,
+            -0.1415489476255826,
+            0.7655
+          ],
+          "default_ori": [
+            0.9926455080382723,
+            0.0,
+            0.0,
+            0.12105740527303661
+          ],
+          "qpos": [
+            0.9926455080382723,
+            0.0,
+            0.0,
+            0.12105740527303661
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "xlim": [
+            0.01737418560193628,
+            0.01737418560193628
+          ],
+          "ylim": [
+            -0.1415489476255826,
+            -0.1415489476255826
+          ],
+          "zlim": [
+            0.7655,
+            0.7655
+          ],
+          "relative_plane": "Ground",
+          "rotate_rand": false,
+          "need_check_stable": false,
+          "physics": {
+            "type": "articulation",
+            "fixed_base": true,
+            "friction": 0.7,
+            "collision": true
+          }
+        }
+      ]
+    },
+    "Room": {
+      "default": "Simple_Room_nolight",
+      "default_pos": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "default_ori": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "Table": {
+      "default": "material_0122",
+      "scale": [
+        1.4,
+        1.1,
+        0.05
+      ],
+      "default_pos": [
+        0.0,
+        -0.05,
+        0.74
+      ],
+      "default_ori": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "Ground": {
+      "geometry": "cube",
+      "thickness": 0.1,
+      "axis": "Z",
+      "default_pos": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "materials": {
+        "type": "mdl",
+        "default": "material_0564"
+      },
+      "physics_material": {
+        "static_friction": 1.0,
+        "dynamic_friction": 1.0,
+        "restitution": 0.0,
+        "friction_combine_mode": "multiply",
+        "restitution_combine_mode": "multiply",
+        "compliant_contact_stiffness": 0.0,
+        "compliant_contact_damping": 0.0
+      }
+    },
+    "Background": {
+      "intensity": 1000,
+      "default": "brown_photostudio_02_4k.hdr",
+      "category_name": "brown_photostudio_02_4k.hdr"
+    },
+    "Hard": {
+      "slot": 59,
+      "seed": 3994008,
+      "batch_seed": 340412,
+      "plan_sha256": "5ef41dcec89a6c30d702b4ab2903eacdf49019a8c88382971386315156916456",
+      "table": {
+        "policy": "distinct_table_styles_v1",
+        "seed": 3994008,
+        "style": "yellow_white_woven",
+        "kind": "pattern",
+        "base_color_rgb": [
+          0.87,
+          0.69,
+          0.2
+        ],
+        "texture_seed": 942274734,
+        "grain_direction": 0,
+        "roughness": 0.82,
+        "texture_file": "table_texture.png",
+        "physics_modified": false,
+        "pattern_scale_version": "dense_28x22_v2"
+      },
+      "lighting": {
+        "episode_index": 59,
+        "enabled": false,
+        "color_name": "native",
+        "color_rgb": null,
+        "batch_seed": 340412,
+        "policy_version": "hard75_rgb_half_v1",
+        "schedule_sha256": "4a1c2739b8db58aa6822110fc5a355a888765e863cd3efdf17c6a1366d96f950"
+      },
+      "distractors": [
+        {
+          "scale": 0.8323861319778857,
+          "size_m": [
+            0.15397035041659424,
+            0.13038451151838615,
+            0.015078552961344917
+          ],
+          "position_xyz_m": [
+            0.38111595224499695,
+            0.0680303270854645,
+            0.765
+          ],
+          "yaw_deg": 93.56145187330122,
+          "footprint_radius_m": 0.10087986624111002,
+          "episode_asset_path": "assets/hard/distractors/notebook/models/notebook/object.usda",
+          "prim_path": "/World/SharedHardDistractors/item_000",
+          "actual_bounds_world_m": [
+            [
+              0.3112673498941346,
+              -0.012855854180953027,
+              0.765
+            ],
+            [
+              0.45096455459585927,
+              0.14891650835188203,
+              0.7800785530352011
+            ]
+          ],
+          "asset_id": "notebook",
+          "asset_sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96"
+        },
+        {
+          "scale": 0.8800866952230281,
+          "size_m": [
+            0.07792703561195408,
+            0.11538672195048265,
+            0.04847385090102654
+          ],
+          "position_xyz_m": [
+            0.2131039642700678,
+            0.40380101964612447,
+            0.765
+          ],
+          "yaw_deg": -33.48814201360668,
+          "footprint_radius_m": 0.06961809836842851,
+          "episode_asset_path": "assets/hard/distractors/toy_car/models/toy_car/object.usda",
+          "prim_path": "/World/SharedHardDistractors/item_001",
+          "actual_bounds_world_m": [
+            [
+              0.14877524418965832,
+              0.3341860709721964,
+              0.7649999999999991
+            ],
+            [
+              0.27743268435047674,
+              0.4734159683200521,
+              0.8134738522651409
+            ]
+          ],
+          "asset_id": "toy_car",
+          "asset_sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96"
+        },
+        {
+          "scale": 1.0033918369802746,
+          "size_m": [
+            0.06900117718687886,
+            0.0399187457918292,
+            0.012161390430142001
+          ],
+          "position_xyz_m": [
+            -0.38462000888306735,
+            -0.03185116708933509,
+            0.765
+          ],
+          "yaw_deg": -126.10312567845642,
+          "footprint_radius_m": 0.03985808800848246,
+          "episode_asset_path": "assets/hard/distractors/key/models/key/object.usda",
+          "prim_path": "/World/SharedHardDistractors/item_002",
+          "actual_bounds_world_m": [
+            [
+              -0.4210754816774983,
+              -0.07148705517090036,
+              0.765
+            ],
+            [
+              -0.348164536088636,
+              0.0077847209922300474,
+              0.777161390732365
+            ]
+          ],
+          "asset_id": "key",
+          "asset_sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96"
+        },
+        {
+          "scale": 1.1156600760439572,
+          "size_m": [
+            0.13120474361707804,
+            0.05450306185270103,
+            0.08621847650585077
+          ],
+          "position_xyz_m": [
+            -0.33781682360896254,
+            0.37933761631530577,
+            0.765
+          ],
+          "yaw_deg": -80.10998420936303,
+          "footprint_radius_m": 0.07103743467169711,
+          "episode_asset_path": "assets/hard/distractors/alarm_clock/models/alarm_clock/object.usda",
+          "prim_path": "/World/SharedHardDistractors/item_003",
+          "actual_bounds_world_m": [
+            [
+              -0.37593107068931775,
+              0.3100294911140525,
+              0.7649999999999998
+            ],
+            [
+              -0.2997025765286073,
+              0.44864574151655906,
+              0.8512184761448768
+            ]
+          ],
+          "asset_id": "alarm_clock",
+          "asset_sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96"
+        },
+        {
+          "scale": 0.86748625788034,
+          "size_m": [
+            0.026600127365172213,
+            0.02660017907138246,
+            0.021687397527213784
+          ],
+          "position_xyz_m": [
+            -0.026633505188042316,
+            -0.3077438113377077,
+            0.765
+          ],
+          "yaw_deg": -78.36370191796681,
+          "footprint_radius_m": 0.018809148721253954,
+          "episode_asset_path": "assets/hard/distractors/wood_block/models/wood_block/object.usda",
+          "prim_path": "/World/SharedHardDistractors/item_004",
+          "actual_bounds_world_m": [
+            [
+              -0.04234284907210942,
+              -0.3234531351145438,
+              0.7649999999999996
+            ],
+            [
+              -0.01092416130397523,
+              -0.2920344875608715,
+              0.7866873970421898
+            ]
+          ],
+          "asset_id": "wood_block",
+          "asset_sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96"
+        },
+        {
+          "scale": 0.9684567668521763,
+          "size_m": [
+            0.09192892706364289,
+            0.09195343112304874,
+            0.005846521737483668
+          ],
+          "position_xyz_m": [
+            -0.41145879555335385,
+            0.18515314369571056,
+            0.765
+          ],
+          "yaw_deg": -38.25024646231077,
+          "footprint_radius_m": 0.06501223178443777,
+          "episode_asset_path": "assets/hard/distractors/coaster/models/coaster/object.usda",
+          "prim_path": "/World/SharedHardDistractors/item_005",
+          "actual_bounds_world_m": [
+            [
+              -0.47601940505582424,
+              0.12059049769884331,
+              0.7649999999999998
+            ],
+            [
+              -0.34689818605088324,
+              0.2497157896925777,
+              0.7708465216064547
+            ]
+          ],
+          "asset_id": "coaster",
+          "asset_sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96"
+        },
+        {
+          "scale": 1.0999990009425673,
+          "size_m": [
+            0.06997299619172878,
+            0.07110771411570156,
+            0.062484377496527396
+          ],
+          "position_xyz_m": [
+            0.3797942410974717,
+            -0.10487717160720054,
+            0.765
+          ],
+          "yaw_deg": 50.450486689198954,
+          "footprint_radius_m": 0.049881176817533165,
+          "episode_asset_path": "assets/hard/distractors/mandarin/models/mandarin/object.usda",
+          "prim_path": "/World/SharedHardDistractors/item_006",
+          "actual_bounds_world_m": [
+            [
+              0.3301020959336175,
+              -0.15449310356893411,
+              0.7650000000000018
+            ],
+            [
+              0.42948638626132674,
+              -0.05526123964546717,
+              0.8274843746572186
+            ]
+          ],
+          "asset_id": "mandarin",
+          "asset_sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96"
+        },
+        {
+          "scale": 0.8666532532270721,
+          "size_m": [
+            0.09073306111877952,
+            0.15888658817174509,
+            0.029762901659425037
+          ],
+          "position_xyz_m": [
+            -0.2444208441800006,
+            0.06647342525930544,
+            0.765
+          ],
+          "yaw_deg": 133.40867826365388,
+          "footprint_radius_m": 0.0914842012055113,
+          "episode_asset_path": "assets/hard/distractors/calculator/models/calculator/object.usda",
+          "prim_path": "/World/SharedHardDistractors/item_007",
+          "actual_bounds_world_m": [
+            [
+              -0.33330983182787244,
+              -0.021077262482724374,
+              0.7649999999999996
+            ],
+            [
+              -0.15553185653212875,
+              0.15402411300133523,
+              0.7947629020145864
+            ]
+          ],
+          "asset_id": "calculator",
+          "asset_sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96"
+        },
+        {
+          "scale": 0.9468418883998151,
+          "size_m": [
+            0.06105529187495724,
+            0.06695287915600653,
+            0.04998653905912193
+          ],
+          "position_xyz_m": [
+            -0.32461925464274743,
+            -0.27285817799918083,
+            0.765
+          ],
+          "yaw_deg": -122.23880194321967,
+          "footprint_radius_m": 0.04530573002726872,
+          "episode_asset_path": "assets/hard/distractors/rubiks_cube/models/rubiks_cube/object.usda",
+          "prim_path": "/World/SharedHardDistractors/item_008",
+          "actual_bounds_world_m": [
+            [
+              -0.36921965053371225,
+              -0.3165374210911358,
+              0.7649999999999996
+            ],
+            [
+              -0.2800188587517824,
+              -0.22917893490722552,
+              0.8149865394381998
+            ]
+          ],
+          "asset_id": "rubiks_cube",
+          "asset_sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96"
+        },
+        {
+          "scale": 0.9122120375407998,
+          "size_m": [
+            0.07756796263004724,
+            0.035192043137451286,
+            0.010252631989705087
+          ],
+          "position_xyz_m": [
+            0.3437750201474581,
+            -0.2965116561583392,
+            0.765
+          ],
+          "yaw_deg": 77.30929981921179,
+          "footprint_radius_m": 0.04258893261976824,
+          "episode_asset_path": "assets/hard/distractors/socket/models/socket/object.usda",
+          "prim_path": "/World/SharedHardDistractors/item_009",
+          "actual_bounds_world_m": [
+            [
+              0.31808849845714204,
+              -0.3382137838773078,
+              0.765
+            ],
+            [
+              0.36946154183777385,
+              -0.25480952843937055,
+              0.7752526317273516
+            ]
+          ],
+          "asset_id": "socket",
+          "asset_sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96"
+        }
+      ]
+    }
+  },
+  "hard_scene": {
+    "policy_version": "shared_hard_scene_v5_icl053_room_lighting",
+    "seed": 3994008,
+    "split": "hard",
+    "status": "applied",
+    "config": {
+      "table_styles": [
+        "red_white_diamond",
+        "sage_white_woven",
+        "yellow_white_woven",
+        "beige",
+        "purple",
+        "blue"
+      ],
+      "light_intensity_scale": [
+        1.0,
+        1.0
+      ],
+      "light_exposure_ev": [
+        0.0,
+        0.0
+      ],
+      "light_rotation_jitter_deg": 0.0,
+      "distractor_count": [
+        9,
+        11
+      ],
+      "distractor_scale": [
+        0.8,
+        1.2
+      ],
+      "distractor_tags": [],
+      "distractor_asset_ids": [
+        "alarm_clock",
+        "calculator",
+        "coaster",
+        "earbud_case",
+        "gamepad",
+        "key",
+        "mandarin",
+        "mouse",
+        "notebook",
+        "rubiks_cube",
+        "scissors",
+        "socket",
+        "stapler",
+        "toy_car",
+        "wood_block"
+      ],
+      "clutter_split": "eval",
+      "clutter_pool_sha256": "b97bcc99bd7cbd55d682cf5c814ee750c732cb98b8151519f3261616b25f8183",
+      "clearance_m": 0.01,
+      "max_placement_attempts": 3000,
+      "catalog_path": "assets/hard/distractor_catalog.json"
+    },
+    "table": {
+      "policy": "distinct_table_styles_v1",
+      "seed": 3994008,
+      "style": "yellow_white_woven",
+      "kind": "pattern",
+      "base_color_rgb": [
+        0.87,
+        0.69,
+        0.2
+      ],
+      "texture_seed": 942274734,
+      "grain_direction": 0,
+      "roughness": 0.82,
+      "texture_file": "assets/hard/table_texture.png",
+      "physics_modified": false,
+      "pattern_scale_version": "dense_28x22_v2"
+    },
+    "lighting": [
+      {
+        "prim_path": "/World/SharedHardICL053Light",
+        "type": "dome",
+        "policy_version": "icl053_dome1000_preserve_room_v3",
+        "color_name": "native",
+        "color_rgb": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "actual_intensity": 1000.0,
+        "actual_exposure_ev": 0.0,
+        "actual_color_rgb": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "actual_enable_color_temperature": false,
+        "texture": "assets/hard/lighting/brown_photostudio_02_4k.hdr",
+        "texture_sha256": "368251c254a47dc7aaf532a515c0bd9ad3708ce5a3c5bb520b1628bcb9a37bc0",
+        "disabled_native_lights": [
+          {
+            "prim_path": "/World/background",
+            "base_intensity": 1000.0,
+            "base_active": true
+          }
+        ],
+        "preserved_native_lights": [
+          {
+            "prim_path": "/World/envs/env_0/Rooms/Simple_Room_nolight/Simple_Room_nolight_0_7/simple_room/RectLight",
+            "type": "RectLight",
+            "intensity": 15000.0,
+            "exposure_ev": 1.0,
+            "color_rgb": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      }
+    ],
+    "lighting_profile": "icl053_dome1000_preserve_room_v3",
+    "lighting_generalization": {
+      "episode_index": 59,
+      "enabled": false,
+      "color_name": "native",
+      "color_rgb": null,
+      "batch_seed": 340412,
+      "policy_version": "hard75_rgb_half_v1",
+      "schedule_sha256": "4a1c2739b8db58aa6822110fc5a355a888765e863cd3efdf17c6a1366d96f950"
+    },
+    "distractors": [
+      {
+        "asset": {
+          "id": "notebook",
+          "label_zh": "notebook",
+          "kind": "usd",
+          "path": "assets/hard/distractors/notebook/models/notebook/object.usda",
+          "size_m": [
+            0.18497467041015625,
+            0.1566394567489624,
+            0.018114853650331497
+          ],
+          "pivot": "bottom_center",
+          "up_axis": "Z",
+          "meters_per_unit": 1,
+          "sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+          "dependencies": {
+            "assets/hard/distractors/notebook/resources/c22b21971d11dbd4c261d8e36794863c042d2fdc6ab7bb4ba0934a7ef961c369_texture_000.png": "c22b21971d11dbd4c261d8e36794863c042d2fdc6ab7bb4ba0934a7ef961c369",
+            "assets/hard/distractors/notebook/resources/c1db6fdb8a72e3f82f6a4c39277ef245a9e4d0fc4cbecd5b50814d611f5e0136_metallicRoughnessTexture_000.png": "c1db6fdb8a72e3f82f6a4c39277ef245a9e4d0fc4cbecd5b50814d611f5e0136",
+            "assets/hard/distractors/notebook/resources/0e3acea43fb0342b271883141088fc3a3df55b64d8bc419990775be9589ce957_normalTexture_000.png": "0e3acea43fb0342b271883141088fc3a3df55b64d8bc419990775be9589ce957",
+            "assets/hard/distractors/notebook/models/notebook/variants/pose_00/object.usdc": "646e41544d41df93794afadb1bcf24541585cf069df1158eeaa3b87540caddf4"
+          },
+          "tags": [
+            "curated",
+            "notebook",
+            "train"
+          ],
+          "provenance": {
+            "import_method": "released_verified_source_material_and_rest_pose_v1",
+            "release_id": "hard_clutter_20261116_material_color_rest_v1",
+            "source_origin": "external source path omitted",
+            "source_ids": [
+              "notebook"
+            ]
+          },
+          "quality_certificate": {
+            "sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+            "source_shader_graphs_preserved": true,
+            "static_support_passed": true,
+            "real_render_approved": true,
+            "render_evidence": "validation/render_acceptance.json",
+            "physical_evidence": "validation/static_support.json",
+            "approval_scope": "static_visual_hard_clutter",
+            "dynamic_contact_qualified": false
+          },
+          "variants": [
+            {
+              "id": "pose_00",
+              "asset_id": "notebook",
+              "path": "models/notebook/variants/pose_00/object.usdc",
+              "sha256": "646e41544d41df93794afadb1bcf24541585cf069df1158eeaa3b87540caddf4",
+              "size_m": [
+                0.18497467041015625,
+                0.1566394567489624,
+                0.018114853650331497
+              ],
+              "dependencies": {
+                "resources/c22b21971d11dbd4c261d8e36794863c042d2fdc6ab7bb4ba0934a7ef961c369_texture_000.png": "c22b21971d11dbd4c261d8e36794863c042d2fdc6ab7bb4ba0934a7ef961c369",
+                "resources/c1db6fdb8a72e3f82f6a4c39277ef245a9e4d0fc4cbecd5b50814d611f5e0136_metallicRoughnessTexture_000.png": "c1db6fdb8a72e3f82f6a4c39277ef245a9e4d0fc4cbecd5b50814d611f5e0136",
+                "resources/0e3acea43fb0342b271883141088fc3a3df55b64d8bc419990775be9589ce957_normalTexture_000.png": "0e3acea43fb0342b271883141088fc3a3df55b64d8bc419990775be9589ce957"
+              },
+              "source_id": "notebook",
+              "source_group": "shared84",
+              "source_candidate": "external source path omitted",
+              "source_candidate_sha256": "eb972ae614d636de16b92ff8cb00690572647bf6cc1e9fefbd71587a385bc25b",
+              "source_material": "external source path omitted",
+              "source_material_sha256": "751ab3f4c2c050b33a0642f2c41eabd265570938b139b667d7f2b226c97daec7",
+              "material_signature_sha256": "ac3f39da24e415e3243b8d704fdc5e14354bf2a3e3d7baec0f3b7a2a86919258",
+              "geometry_transfer_error_m": 0.0,
+              "source_material_graphs_preserved": true,
+              "static_support_passed": true,
+              "real_render_approved": true,
+              "canonical_COM_m": [
+                -7.465152882544375e-05,
+                2.475027790865143e-05,
+                0.009076668198360787
+              ],
+              "support_margin_m": 0.059798205722621324,
+              "quality_certificate": {
+                "sha256": "646e41544d41df93794afadb1bcf24541585cf069df1158eeaa3b87540caddf4",
+                "source_shader_graphs_preserved": true,
+                "static_support_passed": true,
+                "real_render_approved": true,
+                "approval_scope": "static_visual_hard_clutter",
+                "dynamic_contact_qualified": false,
+                "render_evidence": "validation/render_acceptance.json",
+                "physical_evidence": "validation/static_support.json"
+              },
+              "physical_certificate": {
+                "id": "notebook",
+                "group": "shared84",
+                "path": "external source path omitted",
+                "sha256": "eb972ae614d636de16b92ff8cb00690572647bf6cc1e9fefbd71587a385bc25b",
+                "passed": true,
+                "issues": [],
+                "geometry_rigid_transform_error_m": 3.724970776275427e-09,
+                "minimum_mesh_z_m": 0.0,
+                "COM_support_margin_m": 0.059798205722621324,
+                "canonical_COM_m": [
+                  -7.465152882544375e-05,
+                  2.475027790865143e-05,
+                  0.009076668198360787
+                ],
+                "source_gravity_passed": true,
+                "analytical_rest_pose": false,
+                "dynamic_contact_qualified": false
+              }
+            }
+          ],
+          "family": "notebook",
+          "resolved_path": "external source path omitted",
+          "catalog_directory": "external source path omitted"
+        },
+        "scale": 0.8323861319778857,
+        "size_m": [
+          0.15397035041659424,
+          0.13038451151838615,
+          0.015078552961344917
+        ],
+        "position_xyz_m": [
+          0.38111595224499695,
+          0.0680303270854645,
+          0.765
+        ],
+        "yaw_deg": 93.56145187330122,
+        "footprint_radius_m": 0.10087986624111002,
+        "episode_asset_path": "scene_assets/distractors/notebook/models/notebook/object.usda",
+        "prim_path": "/World/SharedHardDistractors/item_000",
+        "actual_bounds_world_m": [
+          [
+            0.3112673498941346,
+            -0.012855854180953027,
+            0.765
+          ],
+          [
+            0.45096455459585927,
+            0.14891650835188203,
+            0.7800785530352011
+          ]
+        ]
+      },
+      {
+        "asset": {
+          "id": "toy_car",
+          "label_zh": "toy_car",
+          "kind": "usd",
+          "path": "assets/hard/distractors/toy_car/models/toy_car/object.usda",
+          "size_m": [
+            0.08854472637176514,
+            0.131108358502388,
+            0.05507849529385567
+          ],
+          "pivot": "bottom_center",
+          "up_axis": "Z",
+          "meters_per_unit": 1,
+          "sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+          "dependencies": {
+            "assets/hard/distractors/toy_car/resources/231ae57e3012e640fc140eeec3e00064d41089ab919ea8fa6cc5a2beb2b8a891_base_color_000.png": "231ae57e3012e640fc140eeec3e00064d41089ab919ea8fa6cc5a2beb2b8a891",
+            "assets/hard/distractors/toy_car/models/toy_car/variants/pose_00/object.usdc": "9b9776c4d176f963c2dc5213b47b854f7a2f01f54bbc0cefeeaa63390abd1737"
+          },
+          "tags": [
+            "curated",
+            "eval",
+            "toy_car"
+          ],
+          "provenance": {
+            "import_method": "released_verified_source_material_and_rest_pose_v1",
+            "release_id": "hard_clutter_20261116_material_color_rest_v1",
+            "source_origin": "external source path omitted",
+            "source_ids": [
+              "toy_car"
+            ]
+          },
+          "quality_certificate": {
+            "sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+            "source_shader_graphs_preserved": true,
+            "static_support_passed": true,
+            "real_render_approved": true,
+            "render_evidence": "validation/render_acceptance.json",
+            "physical_evidence": "validation/static_support.json",
+            "approval_scope": "static_visual_hard_clutter",
+            "dynamic_contact_qualified": false
+          },
+          "variants": [
+            {
+              "id": "pose_00",
+              "asset_id": "toy_car",
+              "path": "models/toy_car/variants/pose_00/object.usdc",
+              "sha256": "9b9776c4d176f963c2dc5213b47b854f7a2f01f54bbc0cefeeaa63390abd1737",
+              "size_m": [
+                0.08854472637176514,
+                0.131108358502388,
+                0.05507849529385567
+              ],
+              "dependencies": {
+                "resources/231ae57e3012e640fc140eeec3e00064d41089ab919ea8fa6cc5a2beb2b8a891_base_color_000.png": "231ae57e3012e640fc140eeec3e00064d41089ab919ea8fa6cc5a2beb2b8a891"
+              },
+              "source_id": "toy_car",
+              "source_group": "shared84",
+              "source_candidate": "external source path omitted",
+              "source_candidate_sha256": "89a0934de00176a7349eaebc67b38c66eede5304440e749b174a413b56a0c217",
+              "source_material": "external source path omitted",
+              "source_material_sha256": "6d34aafee2f2c3e9b2a26dcdb37cdaf72d066b407fe6e05748842e0a14ac3bd3",
+              "material_signature_sha256": "5ba0d1cad8748be6eecb5637ed6310d7b702edff390db1437a375b09aaa62fda",
+              "geometry_transfer_error_m": 0.0,
+              "source_material_graphs_preserved": true,
+              "static_support_passed": true,
+              "real_render_approved": true,
+              "canonical_COM_m": [
+                -0.0009979141545560584,
+                -0.0068392464454689,
+                0.024007069939721626
+              ],
+              "support_margin_m": 0.03678482724716408,
+              "quality_certificate": {
+                "sha256": "9b9776c4d176f963c2dc5213b47b854f7a2f01f54bbc0cefeeaa63390abd1737",
+                "source_shader_graphs_preserved": true,
+                "static_support_passed": true,
+                "real_render_approved": true,
+                "approval_scope": "static_visual_hard_clutter",
+                "dynamic_contact_qualified": false,
+                "render_evidence": "validation/render_acceptance.json",
+                "physical_evidence": "validation/static_support.json"
+              },
+              "physical_certificate": {
+                "id": "toy_car",
+                "group": "shared84",
+                "path": "external source path omitted",
+                "sha256": "89a0934de00176a7349eaebc67b38c66eede5304440e749b174a413b56a0c217",
+                "passed": true,
+                "issues": [],
+                "geometry_rigid_transform_error_m": 3.7251739332111455e-09,
+                "minimum_mesh_z_m": 0.0,
+                "COM_support_margin_m": 0.03678482724716408,
+                "canonical_COM_m": [
+                  -0.0009979141545560584,
+                  -0.0068392464454689,
+                  0.024007069939721626
+                ],
+                "source_gravity_passed": false,
+                "analytical_rest_pose": true,
+                "dynamic_contact_qualified": false
+              }
+            }
+          ],
+          "family": "toy_car",
+          "resolved_path": "external source path omitted",
+          "catalog_directory": "external source path omitted"
+        },
+        "scale": 0.8800866952230281,
+        "size_m": [
+          0.07792703561195408,
+          0.11538672195048265,
+          0.04847385090102654
+        ],
+        "position_xyz_m": [
+          0.2131039642700678,
+          0.40380101964612447,
+          0.765
+        ],
+        "yaw_deg": -33.48814201360668,
+        "footprint_radius_m": 0.06961809836842851,
+        "episode_asset_path": "scene_assets/distractors/toy_car/models/toy_car/object.usda",
+        "prim_path": "/World/SharedHardDistractors/item_001",
+        "actual_bounds_world_m": [
+          [
+            0.14877524418965832,
+            0.3341860709721964,
+            0.7649999999999991
+          ],
+          [
+            0.27743268435047674,
+            0.4734159683200521,
+            0.8134738522651409
+          ]
+        ]
+      },
+      {
+        "asset": {
+          "id": "key",
+          "label_zh": "key",
+          "kind": "usd",
+          "path": "assets/hard/distractors/key/models/key/object.usda",
+          "size_m": [
+            0.06876792758703232,
+            0.03978380560874939,
+            0.012120280414819717
+          ],
+          "pivot": "bottom_center",
+          "up_axis": "Z",
+          "meters_per_unit": 1,
+          "sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+          "dependencies": {
+            "assets/hard/distractors/key/resources/e588c1396132c74eca214f76eb9114d67ce80e473f2ed1dd8928d4e9ab17c048_Aluminum_Brushed.mdl": "e588c1396132c74eca214f76eb9114d67ce80e473f2ed1dd8928d4e9ab17c048",
+            "assets/hard/distractors/key/models/key/variants/pose_00/object.usdc": "94d3bcb5a553064df69bfb655f77e01d9ba606e92bceede5ef08adb0bf76b7f8",
+            "assets/hard/distractors/key/resources/materials_b1f712655c6e2ad36aea7cc680841aa96d7762b63d38a9d4fd4ffc6cbe0c87ea.usdz": "5f6bbe15eb9205b5780844c01fa9ada6098b2554c267cc3342872d198ceb8363"
+          },
+          "tags": [
+            "curated",
+            "key",
+            "train"
+          ],
+          "provenance": {
+            "import_method": "released_verified_source_material_and_rest_pose_v1",
+            "release_id": "hard_clutter_20261116_material_color_rest_v1",
+            "source_origin": "external source path omitted",
+            "source_ids": [
+              "key"
+            ]
+          },
+          "quality_certificate": {
+            "sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+            "source_shader_graphs_preserved": true,
+            "static_support_passed": true,
+            "real_render_approved": true,
+            "render_evidence": "validation/render_acceptance.json",
+            "physical_evidence": "validation/static_support.json",
+            "approval_scope": "static_visual_hard_clutter",
+            "dynamic_contact_qualified": false
+          },
+          "variants": [
+            {
+              "id": "pose_00",
+              "asset_id": "key",
+              "path": "models/key/variants/pose_00/object.usdc",
+              "sha256": "94d3bcb5a553064df69bfb655f77e01d9ba606e92bceede5ef08adb0bf76b7f8",
+              "size_m": [
+                0.06876792758703232,
+                0.03978380560874939,
+                0.012120280414819717
+              ],
+              "dependencies": {
+                "resources/e588c1396132c74eca214f76eb9114d67ce80e473f2ed1dd8928d4e9ab17c048_Aluminum_Brushed.mdl": "e588c1396132c74eca214f76eb9114d67ce80e473f2ed1dd8928d4e9ab17c048",
+                "resources/materials_b1f712655c6e2ad36aea7cc680841aa96d7762b63d38a9d4fd4ffc6cbe0c87ea.usdz": "5f6bbe15eb9205b5780844c01fa9ada6098b2554c267cc3342872d198ceb8363"
+              },
+              "source_id": "key",
+              "source_group": "shared84",
+              "source_candidate": "external source path omitted",
+              "source_candidate_sha256": "eaeaf359a53d262fc62f3ebb58e158cd1d73951d28bd7f469e721e99207f4432",
+              "source_material": "external source path omitted",
+              "source_material_sha256": "59cf0bb70880558274e9757d6d31214d2a080ded856b830c436b7a7634b62996",
+              "material_signature_sha256": "70b545c293404d83373a32b0e586592659907792e15e23d721a6976ef64a78d1",
+              "geometry_transfer_error_m": 0.0,
+              "source_material_graphs_preserved": true,
+              "static_support_passed": true,
+              "real_render_approved": true,
+              "canonical_COM_m": [
+                0.005146381414396953,
+                0.0015940304026580178,
+                0.0052027252442387656
+              ],
+              "support_margin_m": 0.010306677274594838,
+              "quality_certificate": {
+                "sha256": "94d3bcb5a553064df69bfb655f77e01d9ba606e92bceede5ef08adb0bf76b7f8",
+                "source_shader_graphs_preserved": true,
+                "static_support_passed": true,
+                "real_render_approved": true,
+                "approval_scope": "static_visual_hard_clutter",
+                "dynamic_contact_qualified": false,
+                "render_evidence": "validation/render_acceptance.json",
+                "physical_evidence": "validation/static_support.json"
+              },
+              "physical_certificate": {
+                "id": "key",
+                "group": "shared84",
+                "path": "external source path omitted",
+                "sha256": "eaeaf359a53d262fc62f3ebb58e158cd1d73951d28bd7f469e721e99207f4432",
+                "passed": true,
+                "issues": [],
+                "geometry_rigid_transform_error_m": 1.848060239562077e-09,
+                "minimum_mesh_z_m": 0.0,
+                "COM_support_margin_m": 0.010306677274594838,
+                "canonical_COM_m": [
+                  0.005146381414396953,
+                  0.0015940304026580178,
+                  0.0052027252442387656
+                ],
+                "source_gravity_passed": true,
+                "analytical_rest_pose": false,
+                "dynamic_contact_qualified": false
+              }
+            }
+          ],
+          "family": "key",
+          "resolved_path": "external source path omitted",
+          "catalog_directory": "external source path omitted"
+        },
+        "scale": 1.0033918369802746,
+        "size_m": [
+          0.06900117718687886,
+          0.0399187457918292,
+          0.012161390430142001
+        ],
+        "position_xyz_m": [
+          -0.38462000888306735,
+          -0.03185116708933509,
+          0.765
+        ],
+        "yaw_deg": -126.10312567845642,
+        "footprint_radius_m": 0.03985808800848246,
+        "episode_asset_path": "scene_assets/distractors/key/models/key/object.usda",
+        "prim_path": "/World/SharedHardDistractors/item_002",
+        "actual_bounds_world_m": [
+          [
+            -0.4210754816774983,
+            -0.07148705517090036,
+            0.765
+          ],
+          [
+            -0.348164536088636,
+            0.0077847209922300474,
+            0.777161390732365
+          ]
+        ]
+      },
+      {
+        "asset": {
+          "id": "alarm_clock",
+          "label_zh": "alarm_clock",
+          "kind": "usd",
+          "path": "assets/hard/distractors/alarm_clock/models/alarm_clock/object.usda",
+          "size_m": [
+            0.11760279536247253,
+            0.04885274916887283,
+            0.07728023827075958
+          ],
+          "pivot": "bottom_center",
+          "up_axis": "Z",
+          "meters_per_unit": 1,
+          "sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+          "dependencies": {
+            "assets/hard/distractors/alarm_clock/resources/cdc529f4c35397fbbd3199935e2caabec4e85f364bb095baaf62a90e1684e3c1_texture_000.png": "cdc529f4c35397fbbd3199935e2caabec4e85f364bb095baaf62a90e1684e3c1",
+            "assets/hard/distractors/alarm_clock/resources/d5dc2170793ad8f17a01fa8a38b133b9ea2daa2a63dd08c3c090bd744a21aacd_metallicRoughnessTexture_000.png": "d5dc2170793ad8f17a01fa8a38b133b9ea2daa2a63dd08c3c090bd744a21aacd",
+            "assets/hard/distractors/alarm_clock/resources/20df25ee2fc844868f72dccc32713918b56809228f2063ffe2310fb205b1805d_normalTexture_000.png": "20df25ee2fc844868f72dccc32713918b56809228f2063ffe2310fb205b1805d",
+            "assets/hard/distractors/alarm_clock/models/alarm_clock/variants/pose_00/object.usdc": "99185e0f5156022a9cb7133d5bb36c4077391a75ba0367158243af2869567093"
+          },
+          "tags": [
+            "alarm_clock",
+            "curated",
+            "eval"
+          ],
+          "provenance": {
+            "import_method": "released_verified_source_material_and_rest_pose_v1",
+            "release_id": "hard_clutter_20261116_material_color_rest_v1",
+            "source_origin": "external source path omitted",
+            "source_ids": [
+              "alarm_clock"
+            ]
+          },
+          "quality_certificate": {
+            "sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+            "source_shader_graphs_preserved": true,
+            "static_support_passed": true,
+            "real_render_approved": true,
+            "render_evidence": "validation/render_acceptance.json",
+            "physical_evidence": "validation/static_support.json",
+            "approval_scope": "static_visual_hard_clutter",
+            "dynamic_contact_qualified": false
+          },
+          "variants": [
+            {
+              "id": "pose_00",
+              "asset_id": "alarm_clock",
+              "path": "models/alarm_clock/variants/pose_00/object.usdc",
+              "sha256": "99185e0f5156022a9cb7133d5bb36c4077391a75ba0367158243af2869567093",
+              "size_m": [
+                0.11760279536247253,
+                0.04885274916887283,
+                0.07728023827075958
+              ],
+              "dependencies": {
+                "resources/cdc529f4c35397fbbd3199935e2caabec4e85f364bb095baaf62a90e1684e3c1_texture_000.png": "cdc529f4c35397fbbd3199935e2caabec4e85f364bb095baaf62a90e1684e3c1",
+                "resources/d5dc2170793ad8f17a01fa8a38b133b9ea2daa2a63dd08c3c090bd744a21aacd_metallicRoughnessTexture_000.png": "d5dc2170793ad8f17a01fa8a38b133b9ea2daa2a63dd08c3c090bd744a21aacd",
+                "resources/20df25ee2fc844868f72dccc32713918b56809228f2063ffe2310fb205b1805d_normalTexture_000.png": "20df25ee2fc844868f72dccc32713918b56809228f2063ffe2310fb205b1805d"
+              },
+              "source_id": "alarm_clock",
+              "source_group": "shared84",
+              "source_candidate": "external source path omitted",
+              "source_candidate_sha256": "59e1f7243e81438dfbfaaec15d04a2fb5b6f104333150bf9de5a0bcf06cf557c",
+              "source_material": "external source path omitted",
+              "source_material_sha256": "dfeb104cdf2e74a75641ed97e5c1941089394ec4b9f3fb6af8044488b43aac8e",
+              "material_signature_sha256": "ce235eb7d7d1edf7641e3196c0cd5e833fd3038e2891587e524da077783de19a",
+              "geometry_transfer_error_m": 0.0,
+              "source_material_graphs_preserved": true,
+              "static_support_passed": true,
+              "real_render_approved": true,
+              "canonical_COM_m": [
+                -0.0013274265532243756,
+                8.984302737335623e-05,
+                0.03696607862021223
+              ],
+              "support_margin_m": 0.018090099748686122,
+              "quality_certificate": {
+                "sha256": "99185e0f5156022a9cb7133d5bb36c4077391a75ba0367158243af2869567093",
+                "source_shader_graphs_preserved": true,
+                "static_support_passed": true,
+                "real_render_approved": true,
+                "approval_scope": "static_visual_hard_clutter",
+                "dynamic_contact_qualified": false,
+                "render_evidence": "validation/render_acceptance.json",
+                "physical_evidence": "validation/static_support.json"
+              },
+              "physical_certificate": {
+                "id": "alarm_clock",
+                "group": "shared84",
+                "path": "external source path omitted",
+                "sha256": "59e1f7243e81438dfbfaaec15d04a2fb5b6f104333150bf9de5a0bcf06cf557c",
+                "passed": true,
+                "issues": [],
+                "geometry_rigid_transform_error_m": 3.7252453483072046e-09,
+                "minimum_mesh_z_m": 0.0,
+                "COM_support_margin_m": 0.018090099748686122,
+                "canonical_COM_m": [
+                  -0.0013274265532243756,
+                  8.984302737335623e-05,
+                  0.03696607862021223
+                ],
+                "source_gravity_passed": true,
+                "analytical_rest_pose": false,
+                "dynamic_contact_qualified": false
+              }
+            }
+          ],
+          "family": "alarm_clock",
+          "resolved_path": "external source path omitted",
+          "catalog_directory": "external source path omitted"
+        },
+        "scale": 1.1156600760439572,
+        "size_m": [
+          0.13120474361707804,
+          0.05450306185270103,
+          0.08621847650585077
+        ],
+        "position_xyz_m": [
+          -0.33781682360896254,
+          0.37933761631530577,
+          0.765
+        ],
+        "yaw_deg": -80.10998420936303,
+        "footprint_radius_m": 0.07103743467169711,
+        "episode_asset_path": "scene_assets/distractors/alarm_clock/models/alarm_clock/object.usda",
+        "prim_path": "/World/SharedHardDistractors/item_003",
+        "actual_bounds_world_m": [
+          [
+            -0.37593107068931775,
+            0.3100294911140525,
+            0.7649999999999998
+          ],
+          [
+            -0.2997025765286073,
+            0.44864574151655906,
+            0.8512184761448768
+          ]
+        ]
+      },
+      {
+        "asset": {
+          "id": "wood_block",
+          "label_zh": "木质方块",
+          "kind": "usd",
+          "path": "assets/hard/distractors/wood_block/models/wood_block/object.usda",
+          "size_m": [
+            0.03066345676779747,
+            0.030663516372442245,
+            0.025000277906656265
+          ],
+          "pivot": "bottom_center",
+          "up_axis": "Z",
+          "meters_per_unit": 1,
+          "sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+          "dependencies": {
+            "assets/hard/distractors/wood_block/models/wood_block/variants/pose_00/object.usdc": "a48b2de2f4f403a49fafaf38bbc1405f121199535c7921f04f0d36037808fc2d",
+            "assets/hard/distractors/wood_block/models/wood_block/variants/pose_01/object.usdc": "3fde3e9227f7e9d79bc67368fb842eda90311291ca556dc900443edd229158a2",
+            "assets/hard/distractors/wood_block/models/wood_block/variants/pose_02/object.usdc": "0548387dcb9454d7ed747ef9b11b2c7069589da0a8f811bfd15f4f35d602ec1b",
+            "assets/hard/distractors/wood_block/models/wood_block/variants/pose_03/object.usdc": "f0a21211608417855cd455788a92b38c6fd6a2e00e1069326a0783c9937c7c7b",
+            "assets/hard/distractors/wood_block/models/wood_block/variants/pose_04/object.usdc": "12687c982bc47defbc6c20be3e10575fcdc615c3c14ef4ad6ae8609a976d9be0",
+            "assets/hard/distractors/wood_block/models/wood_block/variants/pose_05/object.usdc": "54efdd7208c5e193821f08de9d55f7fb8b3cf10e7a83bf606bbcdc5dad78953d"
+          },
+          "tags": [
+            "curated",
+            "reference_variant",
+            "square_block_1",
+            "square_block_2",
+            "square_block_3",
+            "square_block_4",
+            "square_block_5",
+            "train"
+          ],
+          "provenance": {
+            "import_method": "released_verified_source_material_and_rest_pose_v1",
+            "release_id": "hard_clutter_20261116_material_color_rest_v1",
+            "source_origin": "complete_t02/cube_wood_small",
+            "source_ids": [
+              "square_block_1",
+              "square_block_2",
+              "square_block_3",
+              "square_block_4",
+              "square_block_5",
+              "t02_cube_wood_small"
+            ]
+          },
+          "quality_certificate": {
+            "sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+            "source_shader_graphs_preserved": true,
+            "static_support_passed": true,
+            "real_render_approved": true,
+            "render_evidence": "validation/render_acceptance.json",
+            "physical_evidence": "validation/static_support.json",
+            "approval_scope": "static_visual_hard_clutter",
+            "dynamic_contact_qualified": false
+          },
+          "variants": [
+            {
+              "id": "pose_00",
+              "asset_id": "wood_block",
+              "path": "models/wood_block/variants/pose_00/object.usdc",
+              "sha256": "a48b2de2f4f403a49fafaf38bbc1405f121199535c7921f04f0d36037808fc2d",
+              "size_m": [
+                0.03066345676779747,
+                0.030663516372442245,
+                0.025000277906656265
+              ],
+              "dependencies": {},
+              "source_id": "square_block_1",
+              "source_group": "shared84",
+              "source_candidate": "external source path omitted",
+              "source_candidate_sha256": "7f7881c64c4a912531a816bea2ec606b88fbfeb2734d2ae89f441024761ebbc9",
+              "source_material": "external source path omitted",
+              "source_material_sha256": "8249ed1a3b993efc254614b3548ea2fb666b0f330f62317fbf6becd72e0a7c6c",
+              "material_signature_sha256": "b63998ece35f73a29eb94f353538c947e7df68adb2078d12f9582fdcb7a0d0eb",
+              "geometry_transfer_error_m": 0.0,
+              "source_material_graphs_preserved": true,
+              "static_support_passed": true,
+              "real_render_approved": true,
+              "canonical_COM_m": [
+                8.690207321107719e-11,
+                -3.210611264695526e-10,
+                0.01250013864104463
+              ],
+              "support_margin_m": 0.012499927760925504,
+              "quality_certificate": {
+                "sha256": "a48b2de2f4f403a49fafaf38bbc1405f121199535c7921f04f0d36037808fc2d",
+                "source_shader_graphs_preserved": true,
+                "static_support_passed": true,
+                "real_render_approved": true,
+                "approval_scope": "static_visual_hard_clutter",
+                "dynamic_contact_qualified": false,
+                "render_evidence": "validation/render_acceptance.json",
+                "physical_evidence": "validation/static_support.json"
+              },
+              "physical_certificate": {
+                "id": "square_block_1",
+                "group": "shared84",
+                "path": "external source path omitted",
+                "sha256": "7f7881c64c4a912531a816bea2ec606b88fbfeb2734d2ae89f441024761ebbc9",
+                "passed": true,
+                "issues": [],
+                "geometry_rigid_transform_error_m": 4.2743396669320255e-10,
+                "minimum_mesh_z_m": 0.0,
+                "COM_support_margin_m": 0.012499927760925504,
+                "canonical_COM_m": [
+                  8.690207321107719e-11,
+                  -3.210611264695526e-10,
+                  0.01250013864104463
+                ],
+                "source_gravity_passed": true,
+                "analytical_rest_pose": false,
+                "dynamic_contact_qualified": false
+              }
+            },
+            {
+              "id": "pose_01",
+              "asset_id": "wood_block",
+              "path": "models/wood_block/variants/pose_01/object.usdc",
+              "sha256": "3fde3e9227f7e9d79bc67368fb842eda90311291ca556dc900443edd229158a2",
+              "size_m": [
+                0.042816657572984695,
+                0.042816657572984695,
+                0.03500000387430191
+              ],
+              "dependencies": {},
+              "source_id": "square_block_2",
+              "source_group": "shared84",
+              "source_candidate": "external source path omitted",
+              "source_candidate_sha256": "b93454fb400da01a79ea110be994d6139e3b60b84e17aa755871453d75ef43a8",
+              "source_material": "external source path omitted",
+              "source_material_sha256": "99b6d214ba0ea4dedff9d9035d341b550f7afc05a83e18af49fa62abb5001603",
+              "material_signature_sha256": "b63998ece35f73a29eb94f353538c947e7df68adb2078d12f9582fdcb7a0d0eb",
+              "geometry_transfer_error_m": 0.0,
+              "source_material_graphs_preserved": true,
+              "static_support_passed": true,
+              "real_render_approved": true,
+              "canonical_COM_m": [
+                1.1962532873999177e-10,
+                -4.5003359025463934e-10,
+                0.01750000123278982
+              ],
+              "support_margin_m": 0.01749999895006186,
+              "quality_certificate": {
+                "sha256": "3fde3e9227f7e9d79bc67368fb842eda90311291ca556dc900443edd229158a2",
+                "source_shader_graphs_preserved": true,
+                "static_support_passed": true,
+                "real_render_approved": true,
+                "approval_scope": "static_visual_hard_clutter",
+                "dynamic_contact_qualified": false,
+                "render_evidence": "validation/render_acceptance.json",
+                "physical_evidence": "validation/static_support.json"
+              },
+              "physical_certificate": {
+                "id": "square_block_2",
+                "group": "shared84",
+                "path": "external source path omitted",
+                "sha256": "b93454fb400da01a79ea110be994d6139e3b60b84e17aa755871453d75ef43a8",
+                "passed": true,
+                "issues": [],
+                "geometry_rigid_transform_error_m": 1.778288426235175e-09,
+                "minimum_mesh_z_m": 0.0,
+                "COM_support_margin_m": 0.01749999895006186,
+                "canonical_COM_m": [
+                  1.1962532873999177e-10,
+                  -4.5003359025463934e-10,
+                  0.01750000123278982
+                ],
+                "source_gravity_passed": true,
+                "analytical_rest_pose": false,
+                "dynamic_contact_qualified": false
+              }
+            },
+            {
+              "id": "pose_02",
+              "asset_id": "wood_block",
+              "path": "models/wood_block/variants/pose_02/object.usdc",
+              "sha256": "0548387dcb9454d7ed747ef9b11b2c7069589da0a8f811bfd15f4f35d602ec1b",
+              "size_m": [
+                0.055156491696834564,
+                0.05519772320985794,
+                0.045163851231336594
+              ],
+              "dependencies": {},
+              "source_id": "square_block_3",
+              "source_group": "shared84",
+              "source_candidate": "external source path omitted",
+              "source_candidate_sha256": "0dceab39b52f6f5e5e38476be4fcd6f6689b9b96dedf14824f45256e581deed2",
+              "source_material": "external source path omitted",
+              "source_material_sha256": "cdf81194d17dacd6f65eb4449febb93572dc0b9fcbfca251b305418a7892e51d",
+              "material_signature_sha256": "b63998ece35f73a29eb94f353538c947e7df68adb2078d12f9582fdcb7a0d0eb",
+              "geometry_transfer_error_m": 0.0,
+              "source_material_graphs_preserved": true,
+              "static_support_passed": true,
+              "real_render_approved": true,
+              "canonical_COM_m": [
+                1.5367440305713185e-10,
+                -5.800857103761587e-10,
+                0.02258192567704756
+              ],
+              "support_margin_m": 0.02245871369500578,
+              "quality_certificate": {
+                "sha256": "0548387dcb9454d7ed747ef9b11b2c7069589da0a8f811bfd15f4f35d602ec1b",
+                "source_shader_graphs_preserved": true,
+                "static_support_passed": true,
+                "real_render_approved": true,
+                "approval_scope": "static_visual_hard_clutter",
+                "dynamic_contact_qualified": false,
+                "render_evidence": "validation/render_acceptance.json",
+                "physical_evidence": "validation/static_support.json"
+              },
+              "physical_certificate": {
+                "id": "square_block_3",
+                "group": "shared84",
+                "path": "external source path omitted",
+                "sha256": "0dceab39b52f6f5e5e38476be4fcd6f6689b9b96dedf14824f45256e581deed2",
+                "passed": true,
+                "issues": [],
+                "geometry_rigid_transform_error_m": 1.7099940144427173e-09,
+                "minimum_mesh_z_m": 0.0,
+                "COM_support_margin_m": 0.02245871369500578,
+                "canonical_COM_m": [
+                  1.5367440305713185e-10,
+                  -5.800857103761587e-10,
+                  0.02258192567704756
+                ],
+                "source_gravity_passed": true,
+                "analytical_rest_pose": false,
+                "dynamic_contact_qualified": false
+              }
+            },
+            {
+              "id": "pose_03",
+              "asset_id": "wood_block",
+              "path": "models/wood_block/variants/pose_03/object.usdc",
+              "sha256": "f0a21211608417855cd455788a92b38c6fd6a2e00e1069326a0783c9937c7c7b",
+              "size_m": [
+                0.06728530675172806,
+                0.06728529930114746,
+                0.055000003427267075
+              ],
+              "dependencies": {},
+              "source_id": "square_block_4",
+              "source_group": "shared84",
+              "source_candidate": "external source path omitted",
+              "source_candidate_sha256": "d07e5ad99e682c81fcbf68ee8497824eaa2ca935043cd10cbc700a9ed599a8ac",
+              "source_material": "external source path omitted",
+              "source_material_sha256": "4fa4cc0b2252f2572a5fe44beaf876b90dd09af78392f87f5bc6660b2a95efc8",
+              "material_signature_sha256": "b63998ece35f73a29eb94f353538c947e7df68adb2078d12f9582fdcb7a0d0eb",
+              "geometry_transfer_error_m": 0.0,
+              "source_material_graphs_preserved": true,
+              "static_support_passed": true,
+              "real_render_approved": true,
+              "canonical_COM_m": [
+                1.8801865966922057e-10,
+                -7.071860007312749e-10,
+                0.027500003356073603
+              ],
+              "support_margin_m": 0.02749999837015662,
+              "quality_certificate": {
+                "sha256": "f0a21211608417855cd455788a92b38c6fd6a2e00e1069326a0783c9937c7c7b",
+                "source_shader_graphs_preserved": true,
+                "static_support_passed": true,
+                "real_render_approved": true,
+                "approval_scope": "static_visual_hard_clutter",
+                "dynamic_contact_qualified": false,
+                "render_evidence": "validation/render_acceptance.json",
+                "physical_evidence": "validation/static_support.json"
+              },
+              "physical_certificate": {
+                "id": "square_block_4",
+                "group": "shared84",
+                "path": "external source path omitted",
+                "sha256": "d07e5ad99e682c81fcbf68ee8497824eaa2ca935043cd10cbc700a9ed599a8ac",
+                "passed": true,
+                "issues": [],
+                "geometry_rigid_transform_error_m": 1.3231361561949484e-09,
+                "minimum_mesh_z_m": 0.0,
+                "COM_support_margin_m": 0.02749999837015662,
+                "canonical_COM_m": [
+                  1.8801865966922057e-10,
+                  -7.071860007312749e-10,
+                  0.027500003356073603
+                ],
+                "source_gravity_passed": true,
+                "analytical_rest_pose": false,
+                "dynamic_contact_qualified": false
+              }
+            },
+            {
+              "id": "pose_04",
+              "asset_id": "wood_block",
+              "path": "models/wood_block/variants/pose_04/object.usdc",
+              "sha256": "12687c982bc47defbc6c20be3e10575fcdc615c3c14ef4ad6ae8609a976d9be0",
+              "size_m": [
+                0.07953441888093948,
+                0.07953441143035889,
+                0.06499999761581421
+              ],
+              "dependencies": {},
+              "source_id": "square_block_5",
+              "source_group": "shared84",
+              "source_candidate": "external source path omitted",
+              "source_candidate_sha256": "5710023708d81bf51763eb098bf4cacdaef0a179b9b8593f603582b5ebf86fe1",
+              "source_material": "external source path omitted",
+              "source_material_sha256": "d444cfbf0f2b9762914bc8802b5ff874aefae0e16d33e6efa5f7b2ca834052be",
+              "material_signature_sha256": "b63998ece35f73a29eb94f353538c947e7df68adb2078d12f9582fdcb7a0d0eb",
+              "geometry_transfer_error_m": 0.0,
+              "source_material_graphs_preserved": true,
+              "static_support_passed": true,
+              "real_render_approved": true,
+              "canonical_COM_m": [
+                2.2248322281703773e-10,
+                -8.356909955709034e-10,
+                0.032499999973596955
+              ],
+              "support_margin_m": 0.03249999777717549,
+              "quality_certificate": {
+                "sha256": "12687c982bc47defbc6c20be3e10575fcdc615c3c14ef4ad6ae8609a976d9be0",
+                "source_shader_graphs_preserved": true,
+                "static_support_passed": true,
+                "real_render_approved": true,
+                "approval_scope": "static_visual_hard_clutter",
+                "dynamic_contact_qualified": false,
+                "render_evidence": "validation/render_acceptance.json",
+                "physical_evidence": "validation/static_support.json"
+              },
+              "physical_certificate": {
+                "id": "square_block_5",
+                "group": "shared84",
+                "path": "external source path omitted",
+                "sha256": "5710023708d81bf51763eb098bf4cacdaef0a179b9b8593f603582b5ebf86fe1",
+                "passed": true,
+                "issues": [],
+                "geometry_rigid_transform_error_m": 3.2041620329215093e-09,
+                "minimum_mesh_z_m": 0.0,
+                "COM_support_margin_m": 0.03249999777717549,
+                "canonical_COM_m": [
+                  2.2248322281703773e-10,
+                  -8.356909955709034e-10,
+                  0.032499999973596955
+                ],
+                "source_gravity_passed": true,
+                "analytical_rest_pose": false,
+                "dynamic_contact_qualified": false
+              }
+            },
+            {
+              "id": "pose_05",
+              "asset_id": "wood_block",
+              "path": "models/wood_block/variants/pose_05/object.usdc",
+              "sha256": "54efdd7208c5e193821f08de9d55f7fb8b3cf10e7a83bf606bbcdc5dad78953d",
+              "size_m": [
+                0.04281720519065857,
+                0.04281720519065857,
+                0.03500000014901161
+              ],
+              "dependencies": {},
+              "source_id": "t02_cube_wood_small",
+              "source_group": "060_reference25",
+              "source_candidate": "external source path omitted",
+              "source_candidate_sha256": "5655391e99f89c7de8ecf453bdd35723d0a926d4d00a0e5795c39a6c5d401a4d",
+              "source_material": "external source path omitted",
+              "source_material_sha256": "d10b1db81841c2419f0910b6e2e0d2b5ea18a71dd95c152ec26185031ab9cdc5",
+              "material_signature_sha256": "b63998ece35f73a29eb94f353538c947e7df68adb2078d12f9582fdcb7a0d0eb",
+              "geometry_transfer_error_m": 0.0,
+              "source_material_graphs_preserved": true,
+              "static_support_passed": true,
+              "real_render_approved": true,
+              "canonical_COM_m": [
+                1.1963512819290797e-10,
+                -4.5003102286389423e-10,
+                0.017500000889544183
+              ],
+              "support_margin_m": 0.017499998916998057,
+              "quality_certificate": {
+                "sha256": "54efdd7208c5e193821f08de9d55f7fb8b3cf10e7a83bf606bbcdc5dad78953d",
+                "source_shader_graphs_preserved": true,
+                "static_support_passed": true,
+                "real_render_approved": true,
+                "approval_scope": "static_visual_hard_clutter",
+                "dynamic_contact_qualified": false,
+                "render_evidence": "validation/render_acceptance.json",
+                "physical_evidence": "validation/static_support.json"
+              },
+              "physical_certificate": {
+                "id": "t02_cube_wood_small",
+                "group": "060_reference25",
+                "path": "external source path omitted",
+                "sha256": "5655391e99f89c7de8ecf453bdd35723d0a926d4d00a0e5795c39a6c5d401a4d",
+                "passed": true,
+                "issues": [],
+                "geometry_rigid_transform_error_m": 1.6300767888277612e-09,
+                "minimum_mesh_z_m": 0.0,
+                "COM_support_margin_m": 0.017499998916998057,
+                "canonical_COM_m": [
+                  1.1963512819290797e-10,
+                  -4.5003102286389423e-10,
+                  0.017500000889544183
+                ],
+                "source_gravity_passed": true,
+                "analytical_rest_pose": false,
+                "dynamic_contact_qualified": false
+              }
+            }
+          ],
+          "family": "block",
+          "resolved_path": "external source path omitted",
+          "catalog_directory": "external source path omitted"
+        },
+        "scale": 0.86748625788034,
+        "size_m": [
+          0.026600127365172213,
+          0.02660017907138246,
+          0.021687397527213784
+        ],
+        "position_xyz_m": [
+          -0.026633505188042316,
+          -0.3077438113377077,
+          0.765
+        ],
+        "yaw_deg": -78.36370191796681,
+        "footprint_radius_m": 0.018809148721253954,
+        "episode_asset_path": "scene_assets/distractors/wood_block/models/wood_block/object.usda",
+        "prim_path": "/World/SharedHardDistractors/item_004",
+        "actual_bounds_world_m": [
+          [
+            -0.04234284907210942,
+            -0.3234531351145438,
+            0.7649999999999996
+          ],
+          [
+            -0.01092416130397523,
+            -0.2920344875608715,
+            0.7866873970421898
+          ]
+        ]
+      },
+      {
+        "asset": {
+          "id": "coaster",
+          "label_zh": "coaster",
+          "kind": "usd",
+          "path": "assets/hard/distractors/coaster/models/coaster/object.usda",
+          "size_m": [
+            0.09492310881614685,
+            0.094948410987854,
+            0.006036946550011635
+          ],
+          "pivot": "bottom_center",
+          "up_axis": "Z",
+          "meters_per_unit": 1,
+          "sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+          "dependencies": {
+            "assets/hard/distractors/coaster/resources/9b1b13803e79d4fc9ab3349b304aaa3a149bd716c3ec21b3d2bad6f70f6b78c3_texture_000.png": "9b1b13803e79d4fc9ab3349b304aaa3a149bd716c3ec21b3d2bad6f70f6b78c3",
+            "assets/hard/distractors/coaster/resources/f898c1d2eb01a18d94069c51ed4009eb52c7a3f0d74cfee083ddcf02beead7a7_metallicRoughnessTexture_000.png": "f898c1d2eb01a18d94069c51ed4009eb52c7a3f0d74cfee083ddcf02beead7a7",
+            "assets/hard/distractors/coaster/resources/3c1a8b27682c8143cd00356647ac79ba0a3b54cf567f23177c06f768447d78e2_normalTexture_000.png": "3c1a8b27682c8143cd00356647ac79ba0a3b54cf567f23177c06f768447d78e2",
+            "assets/hard/distractors/coaster/models/coaster/variants/pose_00/object.usdc": "252026812c1baebd274c9f239305284e4dc58b49276d41b54ee0fc73fb68c0c4"
+          },
+          "tags": [
+            "coaster",
+            "curated",
+            "train"
+          ],
+          "provenance": {
+            "import_method": "released_verified_source_material_and_rest_pose_v1",
+            "release_id": "hard_clutter_20261116_material_color_rest_v1",
+            "source_origin": "external source path omitted",
+            "source_ids": [
+              "coaster"
+            ]
+          },
+          "quality_certificate": {
+            "sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+            "source_shader_graphs_preserved": true,
+            "static_support_passed": true,
+            "real_render_approved": true,
+            "render_evidence": "validation/render_acceptance.json",
+            "physical_evidence": "validation/static_support.json",
+            "approval_scope": "static_visual_hard_clutter",
+            "dynamic_contact_qualified": false
+          },
+          "variants": [
+            {
+              "id": "pose_00",
+              "asset_id": "coaster",
+              "path": "models/coaster/variants/pose_00/object.usdc",
+              "sha256": "252026812c1baebd274c9f239305284e4dc58b49276d41b54ee0fc73fb68c0c4",
+              "size_m": [
+                0.09492310881614685,
+                0.094948410987854,
+                0.006036946550011635
+              ],
+              "dependencies": {
+                "resources/9b1b13803e79d4fc9ab3349b304aaa3a149bd716c3ec21b3d2bad6f70f6b78c3_texture_000.png": "9b1b13803e79d4fc9ab3349b304aaa3a149bd716c3ec21b3d2bad6f70f6b78c3",
+                "resources/f898c1d2eb01a18d94069c51ed4009eb52c7a3f0d74cfee083ddcf02beead7a7_metallicRoughnessTexture_000.png": "f898c1d2eb01a18d94069c51ed4009eb52c7a3f0d74cfee083ddcf02beead7a7",
+                "resources/3c1a8b27682c8143cd00356647ac79ba0a3b54cf567f23177c06f768447d78e2_normalTexture_000.png": "3c1a8b27682c8143cd00356647ac79ba0a3b54cf567f23177c06f768447d78e2"
+              },
+              "source_id": "coaster",
+              "source_group": "shared84",
+              "source_candidate": "external source path omitted",
+              "source_candidate_sha256": "0d9267bf2b105d71baa1e228be2a1b42cce6b4e321d5e1c9e93e7ec886570360",
+              "source_material": "external source path omitted",
+              "source_material_sha256": "f97f777d60f889525562df7c49decd943bc7d968d30907fddfd3516329f6bb5a",
+              "material_signature_sha256": "8de95a476ac4a52daa51c3ca4358b41b51577d27a52e6b1359b50fc4906c9cfd",
+              "geometry_transfer_error_m": 0.0,
+              "source_material_graphs_preserved": true,
+              "static_support_passed": true,
+              "real_render_approved": true,
+              "canonical_COM_m": [
+                0.0003171129834363989,
+                -0.0001587377102025277,
+                0.0029885077226742577
+              ],
+              "support_margin_m": 0.04693398741972251,
+              "quality_certificate": {
+                "sha256": "252026812c1baebd274c9f239305284e4dc58b49276d41b54ee0fc73fb68c0c4",
+                "source_shader_graphs_preserved": true,
+                "static_support_passed": true,
+                "real_render_approved": true,
+                "approval_scope": "static_visual_hard_clutter",
+                "dynamic_contact_qualified": false,
+                "render_evidence": "validation/render_acceptance.json",
+                "physical_evidence": "validation/static_support.json"
+              },
+              "physical_certificate": {
+                "id": "coaster",
+                "group": "shared84",
+                "path": "external source path omitted",
+                "sha256": "0d9267bf2b105d71baa1e228be2a1b42cce6b4e321d5e1c9e93e7ec886570360",
+                "passed": true,
+                "issues": [],
+                "geometry_rigid_transform_error_m": 1.8621254815887056e-09,
+                "minimum_mesh_z_m": 0.0,
+                "COM_support_margin_m": 0.04693398741972251,
+                "canonical_COM_m": [
+                  0.0003171129834363989,
+                  -0.0001587377102025277,
+                  0.0029885077226742577
+                ],
+                "source_gravity_passed": true,
+                "analytical_rest_pose": false,
+                "dynamic_contact_qualified": false
+              }
+            }
+          ],
+          "family": "coaster",
+          "resolved_path": "external source path omitted",
+          "catalog_directory": "external source path omitted"
+        },
+        "scale": 0.9684567668521763,
+        "size_m": [
+          0.09192892706364289,
+          0.09195343112304874,
+          0.005846521737483668
+        ],
+        "position_xyz_m": [
+          -0.41145879555335385,
+          0.18515314369571056,
+          0.765
+        ],
+        "yaw_deg": -38.25024646231077,
+        "footprint_radius_m": 0.06501223178443777,
+        "episode_asset_path": "scene_assets/distractors/coaster/models/coaster/object.usda",
+        "prim_path": "/World/SharedHardDistractors/item_005",
+        "actual_bounds_world_m": [
+          [
+            -0.47601940505582424,
+            0.12059049769884331,
+            0.7649999999999998
+          ],
+          [
+            -0.34689818605088324,
+            0.2497157896925777,
+            0.7708465216064547
+          ]
+        ]
+      },
+      {
+        "asset": {
+          "id": "mandarin",
+          "label_zh": "mandarin",
+          "kind": "usd",
+          "path": "assets/hard/distractors/mandarin/models/mandarin/object.usda",
+          "size_m": [
+            0.06361187249422073,
+            0.06464343518018723,
+            0.05680403113365173
+          ],
+          "pivot": "bottom_center",
+          "up_axis": "Z",
+          "meters_per_unit": 1,
+          "sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+          "dependencies": {
+            "assets/hard/distractors/mandarin/models/mandarin/variants/pose_00/object.usdc": "f8caae15480e239419b9ef1cd01640d3fcb5acf65fbfe75a69744ec7626e7979",
+            "assets/hard/distractors/mandarin/models/mandarin/variants/pose_01/object.usdc": "56b5447b3fc244adaca2c44d43d7c58b9b1890667137d1a3878eef0895bf09b2"
+          },
+          "tags": [
+            "curated",
+            "mandarin",
+            "reference_variant",
+            "train"
+          ],
+          "provenance": {
+            "import_method": "released_verified_source_material_and_rest_pose_v1",
+            "release_id": "hard_clutter_20261116_material_color_rest_v1",
+            "source_origin": "complete_t02/mandarin",
+            "source_ids": [
+              "mandarin",
+              "t02_mandarin"
+            ]
+          },
+          "quality_certificate": {
+            "sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+            "source_shader_graphs_preserved": true,
+            "static_support_passed": true,
+            "real_render_approved": true,
+            "render_evidence": "validation/render_acceptance.json",
+            "physical_evidence": "validation/static_support.json",
+            "approval_scope": "static_visual_hard_clutter",
+            "dynamic_contact_qualified": false
+          },
+          "variants": [
+            {
+              "id": "pose_00",
+              "asset_id": "mandarin",
+              "path": "models/mandarin/variants/pose_00/object.usdc",
+              "sha256": "f8caae15480e239419b9ef1cd01640d3fcb5acf65fbfe75a69744ec7626e7979",
+              "size_m": [
+                0.06361187249422073,
+                0.06464343518018723,
+                0.05680403113365173
+              ],
+              "dependencies": {},
+              "source_id": "mandarin",
+              "source_group": "shared84",
+              "source_candidate": "external source path omitted",
+              "source_candidate_sha256": "75f384c07025db1875d688704130be2933801925d6864cb85f250c392bee1f1f",
+              "source_material": "external source path omitted",
+              "source_material_sha256": "99b6d214ba0ea4dedff9d9035d341b550f7afc05a83e18af49fa62abb5001603",
+              "material_signature_sha256": "60d5263bd70d16bb82a717727bbc9ddda1f9e1910f8ccb11f142c42c008f4df7",
+              "geometry_transfer_error_m": 0.0,
+              "source_material_graphs_preserved": true,
+              "static_support_passed": true,
+              "real_render_approved": true,
+              "canonical_COM_m": [
+                -1.3342096453941577e-05,
+                8.809939168455622e-05,
+                0.02804716367896619
+              ],
+              "support_margin_m": 0.005384517357432655,
+              "quality_certificate": {
+                "sha256": "f8caae15480e239419b9ef1cd01640d3fcb5acf65fbfe75a69744ec7626e7979",
+                "source_shader_graphs_preserved": true,
+                "static_support_passed": true,
+                "real_render_approved": true,
+                "approval_scope": "static_visual_hard_clutter",
+                "dynamic_contact_qualified": false,
+                "render_evidence": "validation/render_acceptance.json",
+                "physical_evidence": "validation/static_support.json"
+              },
+              "physical_certificate": {
+                "id": "mandarin",
+                "group": "shared84",
+                "path": "external source path omitted",
+                "sha256": "75f384c07025db1875d688704130be2933801925d6864cb85f250c392bee1f1f",
+                "passed": true,
+                "issues": [],
+                "geometry_rigid_transform_error_m": 1.8625210401745917e-09,
+                "minimum_mesh_z_m": 0.0,
+                "COM_support_margin_m": 0.005384517357432655,
+                "canonical_COM_m": [
+                  -1.3342096453941577e-05,
+                  8.809939168455622e-05,
+                  0.02804716367896619
+                ],
+                "source_gravity_passed": true,
+                "analytical_rest_pose": false,
+                "dynamic_contact_qualified": false
+              }
+            },
+            {
+              "id": "pose_01",
+              "asset_id": "mandarin",
+              "path": "models/mandarin/variants/pose_01/object.usdc",
+              "sha256": "56b5447b3fc244adaca2c44d43d7c58b9b1890667137d1a3878eef0895bf09b2",
+              "size_m": [
+                0.06360723078250885,
+                0.06464101374149323,
+                0.05680408328771591
+              ],
+              "dependencies": {},
+              "source_id": "t02_mandarin",
+              "source_group": "060_reference25",
+              "source_candidate": "external source path omitted",
+              "source_candidate_sha256": "8079bfed7db33ff37fc9e6967c31d263640b39a5c2cdc7674fe308f9e392d755",
+              "source_material": "external source path omitted",
+              "source_material_sha256": "57fb98cfb67f1735d73e55d23d37077e40cd1d0cfa5c6e6c62471323a509e1c4",
+              "material_signature_sha256": "60d5263bd70d16bb82a717727bbc9ddda1f9e1910f8ccb11f142c42c008f4df7",
+              "geometry_transfer_error_m": 0.0,
+              "source_material_graphs_preserved": true,
+              "static_support_passed": true,
+              "real_render_approved": true,
+              "canonical_COM_m": [
+                -1.2543647662588767e-05,
+                8.823680348913872e-05,
+                0.028047184623969344
+              ],
+              "support_margin_m": 0.005384771881126953,
+              "quality_certificate": {
+                "sha256": "56b5447b3fc244adaca2c44d43d7c58b9b1890667137d1a3878eef0895bf09b2",
+                "source_shader_graphs_preserved": true,
+                "static_support_passed": true,
+                "real_render_approved": true,
+                "approval_scope": "static_visual_hard_clutter",
+                "dynamic_contact_qualified": false,
+                "render_evidence": "validation/render_acceptance.json",
+                "physical_evidence": "validation/static_support.json"
+              },
+              "physical_certificate": {
+                "id": "t02_mandarin",
+                "group": "060_reference25",
+                "path": "external source path omitted",
+                "sha256": "8079bfed7db33ff37fc9e6967c31d263640b39a5c2cdc7674fe308f9e392d755",
+                "passed": true,
+                "issues": [],
+                "geometry_rigid_transform_error_m": 1.8620333261387678e-09,
+                "minimum_mesh_z_m": 0.0,
+                "COM_support_margin_m": 0.005384771881126953,
+                "canonical_COM_m": [
+                  -1.2543647662588767e-05,
+                  8.823680348913872e-05,
+                  0.028047184623969344
+                ],
+                "source_gravity_passed": true,
+                "analytical_rest_pose": false,
+                "dynamic_contact_qualified": false
+              }
+            }
+          ],
+          "family": "mandarin",
+          "resolved_path": "external source path omitted",
+          "catalog_directory": "external source path omitted"
+        },
+        "scale": 1.0999990009425673,
+        "size_m": [
+          0.06997299619172878,
+          0.07110771411570156,
+          0.062484377496527396
+        ],
+        "position_xyz_m": [
+          0.3797942410974717,
+          -0.10487717160720054,
+          0.765
+        ],
+        "yaw_deg": 50.450486689198954,
+        "footprint_radius_m": 0.049881176817533165,
+        "episode_asset_path": "scene_assets/distractors/mandarin/models/mandarin/object.usda",
+        "prim_path": "/World/SharedHardDistractors/item_006",
+        "actual_bounds_world_m": [
+          [
+            0.3301020959336175,
+            -0.15449310356893411,
+            0.7650000000000018
+          ],
+          [
+            0.42948638626132674,
+            -0.05526123964546717,
+            0.8274843746572186
+          ]
+        ]
+      },
+      {
+        "asset": {
+          "id": "calculator",
+          "label_zh": "calculator",
+          "kind": "usd",
+          "path": "assets/hard/distractors/calculator/models/calculator/object.usda",
+          "size_m": [
+            0.10469361394643784,
+            0.18333351612091064,
+            0.034342341125011444
+          ],
+          "pivot": "bottom_center",
+          "up_axis": "Z",
+          "meters_per_unit": 1,
+          "sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+          "dependencies": {
+            "assets/hard/distractors/calculator/resources/fc9f2d7de79ff89f2b310b993bc6e0fc8ace9a20d6023c8a47217a8f1676f715_texture_000.png": "fc9f2d7de79ff89f2b310b993bc6e0fc8ace9a20d6023c8a47217a8f1676f715",
+            "assets/hard/distractors/calculator/resources/7409ee423d8b22416d66290d20bb0b557481c9635f2afbeef58a4735fd0ce7e7_metallicRoughnessTexture_000.png": "7409ee423d8b22416d66290d20bb0b557481c9635f2afbeef58a4735fd0ce7e7",
+            "assets/hard/distractors/calculator/resources/9f56dedc34e63a122d278e5db19c512d4baae7a12638cb807ef7db3536e45b2b_normalTexture_000.png": "9f56dedc34e63a122d278e5db19c512d4baae7a12638cb807ef7db3536e45b2b",
+            "assets/hard/distractors/calculator/models/calculator/variants/pose_00/object.usdc": "15580df990a0329cca5e1806193a2af1f7308cd20a2a16328f3c6203611ed70e"
+          },
+          "tags": [
+            "calculator",
+            "curated",
+            "eval"
+          ],
+          "provenance": {
+            "import_method": "released_verified_source_material_and_rest_pose_v1",
+            "release_id": "hard_clutter_20261116_material_color_rest_v1",
+            "source_origin": "external source path omitted",
+            "source_ids": [
+              "calculator"
+            ]
+          },
+          "quality_certificate": {
+            "sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+            "source_shader_graphs_preserved": true,
+            "static_support_passed": true,
+            "real_render_approved": true,
+            "render_evidence": "validation/render_acceptance.json",
+            "physical_evidence": "validation/static_support.json",
+            "approval_scope": "static_visual_hard_clutter",
+            "dynamic_contact_qualified": false
+          },
+          "variants": [
+            {
+              "id": "pose_00",
+              "asset_id": "calculator",
+              "path": "models/calculator/variants/pose_00/object.usdc",
+              "sha256": "15580df990a0329cca5e1806193a2af1f7308cd20a2a16328f3c6203611ed70e",
+              "size_m": [
+                0.10469361394643784,
+                0.18333351612091064,
+                0.034342341125011444
+              ],
+              "dependencies": {
+                "resources/fc9f2d7de79ff89f2b310b993bc6e0fc8ace9a20d6023c8a47217a8f1676f715_texture_000.png": "fc9f2d7de79ff89f2b310b993bc6e0fc8ace9a20d6023c8a47217a8f1676f715",
+                "resources/7409ee423d8b22416d66290d20bb0b557481c9635f2afbeef58a4735fd0ce7e7_metallicRoughnessTexture_000.png": "7409ee423d8b22416d66290d20bb0b557481c9635f2afbeef58a4735fd0ce7e7",
+                "resources/9f56dedc34e63a122d278e5db19c512d4baae7a12638cb807ef7db3536e45b2b_normalTexture_000.png": "9f56dedc34e63a122d278e5db19c512d4baae7a12638cb807ef7db3536e45b2b"
+              },
+              "source_id": "calculator",
+              "source_group": "shared84",
+              "source_candidate": "external source path omitted",
+              "source_candidate_sha256": "65fd1e8ed9f1e6c9b3845ce93c5245762f19da55b1b85a8205096de956845748",
+              "source_material": "external source path omitted",
+              "source_material_sha256": "8839c66361528ae08822749fcb79a8e0b24475b6d4dc56794c3ea78e592bfac1",
+              "material_signature_sha256": "b31bc0052daf0ad5c31c7778d103d976da645725b3bc325126fd1942bd3c9e1e",
+              "geometry_transfer_error_m": 0.0,
+              "source_material_graphs_preserved": true,
+              "static_support_passed": true,
+              "real_render_approved": true,
+              "canonical_COM_m": [
+                -0.0007269084114846511,
+                0.008665430988040287,
+                0.015327781390282805
+              ],
+              "support_margin_m": 0.018831142127450524,
+              "quality_certificate": {
+                "sha256": "15580df990a0329cca5e1806193a2af1f7308cd20a2a16328f3c6203611ed70e",
+                "source_shader_graphs_preserved": true,
+                "static_support_passed": true,
+                "real_render_approved": true,
+                "approval_scope": "static_visual_hard_clutter",
+                "dynamic_contact_qualified": false,
+                "render_evidence": "validation/render_acceptance.json",
+                "physical_evidence": "validation/static_support.json"
+              },
+              "physical_certificate": {
+                "id": "calculator",
+                "group": "shared84",
+                "path": "external source path omitted",
+                "sha256": "65fd1e8ed9f1e6c9b3845ce93c5245762f19da55b1b85a8205096de956845748",
+                "passed": true,
+                "issues": [],
+                "geometry_rigid_transform_error_m": 3.7252239626361927e-09,
+                "minimum_mesh_z_m": 0.0,
+                "COM_support_margin_m": 0.018831142127450524,
+                "canonical_COM_m": [
+                  -0.0007269084114846511,
+                  0.008665430988040287,
+                  0.015327781390282805
+                ],
+                "source_gravity_passed": true,
+                "analytical_rest_pose": false,
+                "dynamic_contact_qualified": false
+              }
+            }
+          ],
+          "family": "calculator",
+          "resolved_path": "external source path omitted",
+          "catalog_directory": "external source path omitted"
+        },
+        "scale": 0.8666532532270721,
+        "size_m": [
+          0.09073306111877952,
+          0.15888658817174509,
+          0.029762901659425037
+        ],
+        "position_xyz_m": [
+          -0.2444208441800006,
+          0.06647342525930544,
+          0.765
+        ],
+        "yaw_deg": 133.40867826365388,
+        "footprint_radius_m": 0.0914842012055113,
+        "episode_asset_path": "scene_assets/distractors/calculator/models/calculator/object.usda",
+        "prim_path": "/World/SharedHardDistractors/item_007",
+        "actual_bounds_world_m": [
+          [
+            -0.33330983182787244,
+            -0.021077262482724374,
+            0.7649999999999996
+          ],
+          [
+            -0.15553185653212875,
+            0.15402411300133523,
+            0.7947629020145864
+          ]
+        ]
+      },
+      {
+        "asset": {
+          "id": "rubiks_cube",
+          "label_zh": "rubiks_cube",
+          "kind": "usd",
+          "path": "assets/hard/distractors/rubiks_cube/models/rubiks_cube/object.usda",
+          "size_m": [
+            0.06448309123516083,
+            0.07071178406476974,
+            0.05279291048645973
+          ],
+          "pivot": "bottom_center",
+          "up_axis": "Z",
+          "meters_per_unit": 1,
+          "sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+          "dependencies": {
+            "assets/hard/distractors/rubiks_cube/resources/b63c2ef00757fea9573952ff04308f52c0c6a46842a520c02fc2f2ae3fd34851_texture_000.png": "b63c2ef00757fea9573952ff04308f52c0c6a46842a520c02fc2f2ae3fd34851",
+            "assets/hard/distractors/rubiks_cube/resources/80499d26ba07b80c9840f01646de5ea09716144619eddedc65396fb6c6dd3732_metallicRoughnessTexture_000.png": "80499d26ba07b80c9840f01646de5ea09716144619eddedc65396fb6c6dd3732",
+            "assets/hard/distractors/rubiks_cube/resources/d150e2e7c4fe9ded1288ceec9c0d8cdbd75ac9f7f69b1f87a0349fb5fb90a435_normalTexture_000.png": "d150e2e7c4fe9ded1288ceec9c0d8cdbd75ac9f7f69b1f87a0349fb5fb90a435",
+            "assets/hard/distractors/rubiks_cube/models/rubiks_cube/variants/pose_00/object.usdc": "4285903c10c7874ea5636fa786ca0d2656fc9d8b0877abd2a5c3da2988f73de1"
+          },
+          "tags": [
+            "curated",
+            "eval",
+            "rubiks_cube"
+          ],
+          "provenance": {
+            "import_method": "released_verified_source_material_and_rest_pose_v1",
+            "release_id": "hard_clutter_20261116_material_color_rest_v1",
+            "source_origin": "external source path omitted",
+            "source_ids": [
+              "rubiks_cube"
+            ]
+          },
+          "quality_certificate": {
+            "sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+            "source_shader_graphs_preserved": true,
+            "static_support_passed": true,
+            "real_render_approved": true,
+            "render_evidence": "validation/render_acceptance.json",
+            "physical_evidence": "validation/static_support.json",
+            "approval_scope": "static_visual_hard_clutter",
+            "dynamic_contact_qualified": false
+          },
+          "variants": [
+            {
+              "id": "pose_00",
+              "asset_id": "rubiks_cube",
+              "path": "models/rubiks_cube/variants/pose_00/object.usdc",
+              "sha256": "4285903c10c7874ea5636fa786ca0d2656fc9d8b0877abd2a5c3da2988f73de1",
+              "size_m": [
+                0.06448309123516083,
+                0.07071178406476974,
+                0.05279291048645973
+              ],
+              "dependencies": {
+                "resources/b63c2ef00757fea9573952ff04308f52c0c6a46842a520c02fc2f2ae3fd34851_texture_000.png": "b63c2ef00757fea9573952ff04308f52c0c6a46842a520c02fc2f2ae3fd34851",
+                "resources/80499d26ba07b80c9840f01646de5ea09716144619eddedc65396fb6c6dd3732_metallicRoughnessTexture_000.png": "80499d26ba07b80c9840f01646de5ea09716144619eddedc65396fb6c6dd3732",
+                "resources/d150e2e7c4fe9ded1288ceec9c0d8cdbd75ac9f7f69b1f87a0349fb5fb90a435_normalTexture_000.png": "d150e2e7c4fe9ded1288ceec9c0d8cdbd75ac9f7f69b1f87a0349fb5fb90a435"
+              },
+              "source_id": "rubiks_cube",
+              "source_group": "shared84",
+              "source_candidate": "external source path omitted",
+              "source_candidate_sha256": "8b6acbf8e9b93e41bd92ba6450c54a5a9f097e1569c674c092e797976a3817a5",
+              "source_material": "external source path omitted",
+              "source_material_sha256": "fc03a90006682dd161ba392026ad4048784b5a7bb71c65c0373b3547604e4b01",
+              "material_signature_sha256": "7d51a09cd5956bd911e052f9c813139196b22a9e8daff8783c1a016ebe24605b",
+              "geometry_transfer_error_m": 0.0,
+              "source_material_graphs_preserved": true,
+              "static_support_passed": true,
+              "real_render_approved": true,
+              "canonical_COM_m": [
+                0.00010953491402513124,
+                -0.00011073196582105437,
+                0.026306746940800898
+              ],
+              "support_margin_m": 0.023765621512893007,
+              "quality_certificate": {
+                "sha256": "4285903c10c7874ea5636fa786ca0d2656fc9d8b0877abd2a5c3da2988f73de1",
+                "source_shader_graphs_preserved": true,
+                "static_support_passed": true,
+                "real_render_approved": true,
+                "approval_scope": "static_visual_hard_clutter",
+                "dynamic_contact_qualified": false,
+                "render_evidence": "validation/render_acceptance.json",
+                "physical_evidence": "validation/static_support.json"
+              },
+              "physical_certificate": {
+                "id": "rubiks_cube",
+                "group": "shared84",
+                "path": "external source path omitted",
+                "sha256": "8b6acbf8e9b93e41bd92ba6450c54a5a9f097e1569c674c092e797976a3817a5",
+                "passed": true,
+                "issues": [],
+                "geometry_rigid_transform_error_m": 1.8625700010099777e-09,
+                "minimum_mesh_z_m": 0.0,
+                "COM_support_margin_m": 0.023765621512893007,
+                "canonical_COM_m": [
+                  0.00010953491402513124,
+                  -0.00011073196582105437,
+                  0.026306746940800898
+                ],
+                "source_gravity_passed": true,
+                "analytical_rest_pose": false,
+                "dynamic_contact_qualified": false
+              }
+            }
+          ],
+          "family": "rubiks_cube",
+          "resolved_path": "external source path omitted",
+          "catalog_directory": "external source path omitted"
+        },
+        "scale": 0.9468418883998151,
+        "size_m": [
+          0.06105529187495724,
+          0.06695287915600653,
+          0.04998653905912193
+        ],
+        "position_xyz_m": [
+          -0.32461925464274743,
+          -0.27285817799918083,
+          0.765
+        ],
+        "yaw_deg": -122.23880194321967,
+        "footprint_radius_m": 0.04530573002726872,
+        "episode_asset_path": "scene_assets/distractors/rubiks_cube/models/rubiks_cube/object.usda",
+        "prim_path": "/World/SharedHardDistractors/item_008",
+        "actual_bounds_world_m": [
+          [
+            -0.36921965053371225,
+            -0.3165374210911358,
+            0.7649999999999996
+          ],
+          [
+            -0.2800188587517824,
+            -0.22917893490722552,
+            0.8149865394381998
+          ]
+        ]
+      },
+      {
+        "asset": {
+          "id": "socket",
+          "label_zh": "socket",
+          "kind": "usd",
+          "path": "assets/hard/distractors/socket/models/socket/object.usda",
+          "size_m": [
+            0.08503282070159912,
+            0.03857879713177681,
+            0.011239307932555676
+          ],
+          "pivot": "bottom_center",
+          "up_axis": "Z",
+          "meters_per_unit": 1,
+          "sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+          "dependencies": {
+            "assets/hard/distractors/socket/resources/6a9267ae3e5134a815e7de21b274e86b997184dff6016fc80ebb51ed81413271_38dbd03f52f9aca45c9d755f971a19b7.png": "6a9267ae3e5134a815e7de21b274e86b997184dff6016fc80ebb51ed81413271",
+            "assets/hard/distractors/socket/models/socket/variants/pose_00/object.usdc": "7911acd78d4cf61d5f407aa1d222435129e161430e5fbdd0c2c933c0181d577a"
+          },
+          "tags": [
+            "curated",
+            "socket",
+            "train"
+          ],
+          "provenance": {
+            "import_method": "released_verified_source_material_and_rest_pose_v1",
+            "release_id": "hard_clutter_20261116_material_color_rest_v1",
+            "source_origin": "external source path omitted",
+            "source_ids": [
+              "socket"
+            ]
+          },
+          "quality_certificate": {
+            "sha256": "1d188d758c3f53d487fb8aeb37b9fd8ce7b6b5b7fa2f898c683325baa4eece96",
+            "source_shader_graphs_preserved": true,
+            "static_support_passed": true,
+            "real_render_approved": true,
+            "render_evidence": "validation/render_acceptance.json",
+            "physical_evidence": "validation/static_support.json",
+            "approval_scope": "static_visual_hard_clutter",
+            "dynamic_contact_qualified": false
+          },
+          "variants": [
+            {
+              "id": "pose_00",
+              "asset_id": "socket",
+              "path": "models/socket/variants/pose_00/object.usdc",
+              "sha256": "7911acd78d4cf61d5f407aa1d222435129e161430e5fbdd0c2c933c0181d577a",
+              "size_m": [
+                0.08503282070159912,
+                0.03857879713177681,
+                0.011239307932555676
+              ],
+              "dependencies": {
+                "resources/6a9267ae3e5134a815e7de21b274e86b997184dff6016fc80ebb51ed81413271_38dbd03f52f9aca45c9d755f971a19b7.png": "6a9267ae3e5134a815e7de21b274e86b997184dff6016fc80ebb51ed81413271"
+              },
+              "source_id": "socket",
+              "source_group": "shared84",
+              "source_candidate": "external source path omitted",
+              "source_candidate_sha256": "61cc34a5c0881fe9abd6528b57906dcd29d5662c683f3945ca1c1748abea8792",
+              "source_material": "external source path omitted",
+              "source_material_sha256": "d3b4cd2436284fce379b943cd3721a42224a1343f275c8b18ea79ff55f5acff4",
+              "material_signature_sha256": "f228fffdb0cc7159551ca6d8440deb876f2a951e589980a347d0b336599baa71",
+              "geometry_transfer_error_m": 0.0,
+              "source_material_graphs_preserved": true,
+              "static_support_passed": true,
+              "real_render_approved": true,
+              "canonical_COM_m": [
+                -6.112851481222811e-05,
+                -1.4506113097020532e-05,
+                0.004855368193150894
+              ],
+              "support_margin_m": 0.0098031852003335,
+              "quality_certificate": {
+                "sha256": "7911acd78d4cf61d5f407aa1d222435129e161430e5fbdd0c2c933c0181d577a",
+                "source_shader_graphs_preserved": true,
+                "static_support_passed": true,
+                "real_render_approved": true,
+                "approval_scope": "static_visual_hard_clutter",
+                "dynamic_contact_qualified": false,
+                "render_evidence": "validation/render_acceptance.json",
+                "physical_evidence": "validation/static_support.json"
+              },
+              "physical_certificate": {
+                "id": "socket",
+                "group": "shared84",
+                "path": "external source path omitted",
+                "sha256": "61cc34a5c0881fe9abd6528b57906dcd29d5662c683f3945ca1c1748abea8792",
+                "passed": true,
+                "issues": [],
+                "geometry_rigid_transform_error_m": 1.862413001596508e-09,
+                "minimum_mesh_z_m": 0.0,
+                "COM_support_margin_m": 0.0098031852003335,
+                "canonical_COM_m": [
+                  -6.112851481222811e-05,
+                  -1.4506113097020532e-05,
+                  0.004855368193150894
+                ],
+                "source_gravity_passed": true,
+                "analytical_rest_pose": false,
+                "dynamic_contact_qualified": false
+              }
+            }
+          ],
+          "family": "socket",
+          "resolved_path": "external source path omitted",
+          "catalog_directory": "external source path omitted"
+        },
+        "scale": 0.9122120375407998,
+        "size_m": [
+          0.07756796263004724,
+          0.035192043137451286,
+          0.010252631989705087
+        ],
+        "position_xyz_m": [
+          0.3437750201474581,
+          -0.2965116561583392,
+          0.765
+        ],
+        "yaw_deg": 77.30929981921179,
+        "footprint_radius_m": 0.04258893261976824,
+        "episode_asset_path": "scene_assets/distractors/socket/models/socket/object.usda",
+        "prim_path": "/World/SharedHardDistractors/item_009",
+        "actual_bounds_world_m": [
+          [
+            0.31808849845714204,
+            -0.3382137838773078,
+            0.765
+          ],
+          [
+            0.36946154183777385,
+            -0.25480952843937055,
+            0.7752526317273516
+          ]
+        ]
+      }
+    ],
+    "catalog": {
+      "path": "external source path omitted",
+      "sha256": "72d0ca7523fb403c8d31fa99ffe7abb2694a1f786d4b05cf797bf207d2113ad7",
+      "schema_version": 1,
+      "snapshot_file": "distractor_catalog.json"
+    },
+    "placement": {
+      "table_bounds_xy": [
+        -0.687999988079071,
+        -0.588000012665987,
+        0.687999988079071,
+        0.4880000111758709
+      ],
+      "tabletop_z": 0.765,
+      "protected_regions": [
+        [
+          -0.15362581439806372,
+          -0.2435489476255826,
+          0.1883741856019363,
+          -0.01154894762558259
+        ],
+        [
+          0.18487905924241194,
+          -0.26254079878727155,
+          0.30145907713861236,
+          -0.1459607808910711
+        ],
+        [
+          -0.29058058007833265,
+          -0.22102170620554878,
+          -0.18062016288045085,
+          -0.11106128900766699
+        ],
+        [
+          -0.1697820924062407,
+          -0.3318841209737237,
+          -0.09000106074321412,
+          -0.2521030893106971
+        ],
+        [
+          0.04469347557488704,
+          -0.29449239320968396,
+          0.11382472814811365,
+          -0.22536114063645735
+        ],
+        [
+          -0.07,
+          0.14,
+          0.07,
+          0.4
+        ]
+      ],
+      "policy": "icl034_surround_pickups_native_table_v1",
+      "distribution": {
+        "target_centers_world_m": {
+          "hammer": [
+            0.24316906819051215,
+            -0.2042507898391713
+          ],
+          "screwdriver": [
+            -0.23560037147939175,
+            -0.16604149760660789
+          ],
+          "tape_roll": [
+            -0.1298915765747274,
+            -0.2919936051422104
+          ],
+          "battery": [
+            0.07925910186150034,
+            -0.25992676692307065
+          ]
+        },
+        "quadrant_counts": [
+          2,
+          1,
+          4,
+          3
+        ],
+        "near_count": 6,
+        "targets_inside_clutter_hull": 4,
+        "neighbors_per_target": [
+          2,
+          4,
+          2,
+          2
+        ],
+        "local_angular_spread_deg": [
+          78.55251140575268,
+          172.13890643299683,
+          176.9396833409852,
+          147.82333346974661
+        ],
+        "nearest_clutter_per_target_m": [
+          0.13650503662182828,
+          0.13904734722295226,
+          0.10445237336556042,
+          0.11618826947803389
+        ],
+        "passed": true
+      },
+      "geometry_clearance_verified": true,
+      "attempts": 56
+    },
+    "perturbations": [
+      "table_appearance",
+      "visual_distractors"
+    ],
+    "distractor_physics": "visual_only_no_collisions",
+    "capture_contract": "shared five RGB + joint/ee_pose/ee_delta + uint16-mm depth Parquet",
+    "plan_sha256": "5ef41dcec89a6c30d702b4ab2903eacdf49019a8c88382971386315156916456",
+    "applied_table": {
+      "policy": "distinct_table_styles_v1",
+      "seed": 3994008,
+      "style": "yellow_white_woven",
+      "kind": "pattern",
+      "base_color_rgb": [
+        0.87,
+        0.69,
+        0.2
+      ],
+      "texture_seed": 942274734,
+      "grain_direction": 0,
+      "roughness": 0.82,
+      "texture_file": "table_texture.png",
+      "physics_modified": false,
+      "pattern_scale_version": "dense_28x22_v2",
+      "table_path": "/World/envs/env_0/Table/material_0122/material_0122_0_8",
+      "mapped_meshes": 1,
+      "verified_geometry_count": 1,
+      "texture_sha256": "c3b23d1faf4fff07a7a195ef9405092c16807ff02ea4794dc31aa180667b2b1a"
+    },
+    "overrides_file": "assets/hard/hard_scene_overrides.usda",
+    "overrides_sha256": "058b28904402d251ce59290eaa17dcdbda17bb7e12452d5e4345a0fb72d538eb"
+  },
+  "reference_collection": {
+    "accepted": true,
+    "mode": "replay",
+    "process_exit_code": 0,
+    "hard_quality_passed": true,
+    "modalities_passed": true,
+    "frames": 1115,
+    "hard_render_assessment": {
+      "policy": "hard_clutter_source_fidelity_physical_visibility_v1",
+      "passed": true,
+      "issues": [],
+      "limits": {
+        "min_count": 9,
+        "max_count": 11,
+        "min_table_coverage": 0.055,
+        "min_object_pixels": 55,
+        "min_occupied_grid_cells": 5,
+        "contact_tolerance_m": 0.002
+      },
+      "material_and_asset_certificates_required_separately": true,
+      "task_motion_success_claimed": false
+    },
+    "index_record": {
+      "episode": "episode_059",
+      "slot": 59,
+      "split": "eval",
+      "seed": 3994008,
+      "layout_sha256": "e03fce59270fe825e956fb874d3991cd25c2a0c12c86b53180e3cd6139dd2b56",
+      "hard_plan_sha256": "5ef41dcec89a6c30d702b4ab2903eacdf49019a8c88382971386315156916456",
+      "layout_family": 0,
+      "lighting": "native",
+      "table": "yellow_white_woven",
+      "table_appearance_kind": "pattern",
+      "distractors": [
+        "notebook",
+        "toy_car",
+        "key",
+        "alarm_clock",
+        "wood_block",
+        "coaster",
+        "mandarin",
+        "calculator",
+        "rubiks_cube",
+        "socket"
+      ],
+      "frames": 1115,
+      "seconds": 37.152,
+      "visible_coverage": 0.06803047835294632,
+      "minimum_local_angular_spread_deg": 78.55251140575268,
+      "maximum_nearest_clutter_per_target_m": 0.13904734722295226
+    },
+    "sample_assets": "assets/hard/manifest.json"
+  }
+}

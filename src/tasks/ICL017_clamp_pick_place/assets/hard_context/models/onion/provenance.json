@@ -1,0 +1,7 @@
+{
+  "source": "external source path omitted",
+  "source_sha256": "071916f0738a1122fc180bf9055ffbf61d40bd2931846acf6eb61d05c14528d0",
+  "import_method": "visual_mesh_default_pose",
+  "color_override": null,
+  "source_note": "Existing repository procedural semantic mesh"
+}

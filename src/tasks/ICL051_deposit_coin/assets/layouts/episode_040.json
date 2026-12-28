@@ -1,0 +1,127 @@
+{
+  "schema_version": "icl051_deposit_coin_human_v1",
+  "task": "ICL051_deposit_coin",
+  "seed": 51040,
+  "episode_index": 40,
+  "source_session": "session_041",
+  "source_video": "human_ego/ICL051_deposit_coin/clean/session_041/head/chunk_000.mp4",
+  "preferred_arm": 0,
+  "human_alignment": {
+    "mode": "rigid_tabletop_plus_min_reach_clamp",
+    "rigid_shift_xy_m": [
+      -0.01,
+      -0.125
+    ],
+    "piggy_bank": {
+      "raw_human_xy_m": [
+        -0.24289,
+        -0.0198
+      ],
+      "rigid_mapped_xy_m": [
+        -0.2529,
+        -0.1448
+      ],
+      "sim_xy_m": [
+        -0.2252,
+        -0.1209
+      ],
+      "clamped_offset_m": 0.03659
+    },
+    "coin_stand": {
+      "raw_human_xy_m": [
+        -0.15357,
+        -0.11563
+      ],
+      "rigid_mapped_xy_m": [
+        -0.1636,
+        -0.2406
+      ],
+      "sim_xy_m": [
+        -0.0913,
+        -0.2646
+      ],
+      "clamped_offset_m": 0.07618
+    }
+  },
+  "tabletop_z": 0.765,
+  "piggy_bank": {
+    "name": "piggy_bank",
+    "asset_usd": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Geometry/piggy_bank/00000/object.usdz",
+    "initial_xy": [
+      -0.2252,
+      -0.1209
+    ],
+    "initial_z": 0.765,
+    "initial_yaw_deg": -147.07,
+    "initial_quat_wxyz": [
+      0.28342958,
+      0.0,
+      0.0,
+      -0.95899305
+    ],
+    "slot_world_xyz": [
+      -0.22737,
+      -0.11754,
+      0.8762
+    ],
+    "slot_local_xyz": [
+      0.0,
+      -0.004,
+      0.1112
+    ],
+    "center_local_xyz": [
+      0.0,
+      -0.0094,
+      0.0575
+    ],
+    "bottom_local_xyz": [
+      0.0,
+      -0.009,
+      0.008
+    ]
+  },
+  "coin_stand": {
+    "name": "vertical_coin_stand",
+    "asset_usd": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Geometry/vertical_coin_stand/00000/object.usdz",
+    "initial_xy": [
+      -0.0913,
+      -0.2646
+    ],
+    "initial_z": 0.7736,
+    "initial_yaw_deg": 36.68,
+    "initial_quat_wxyz": [
+      0.94920604,
+      0.0,
+      0.0,
+      0.3146552
+    ]
+  },
+  "coin": {
+    "name": "coin0",
+    "asset_usd": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/coin/00000/object.usdz",
+    "initial_xyz": [
+      -0.0913,
+      -0.2646,
+      0.79465
+    ],
+    "initial_quat_wxyz": [
+      0.67119003,
+      0.67119003,
+      0.22249483,
+      0.22249483
+    ],
+    "stand_yaw_deg": 36.68
+  },
+  "reachability_envelope": {
+    "x": [
+      -0.28,
+      0.28
+    ],
+    "y": [
+      -0.3,
+      -0.04
+    ]
+  },
+  "instruction": "Take the coin from the holder, orient it correctly, and insert it into the narrow slot of the piggy bank.",
+  "layout_sha256": "e9e0c7772091b7cfd4818d6a66a866b8c39a90b30f560f312dc6c21c748cecc2"
+}

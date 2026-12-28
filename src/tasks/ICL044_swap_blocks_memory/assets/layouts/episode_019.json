@@ -1,0 +1,134 @@
+{
+  "schema_version": "icl044_swap_blocks_human_v1",
+  "task": "ICL044_swap_blocks_memory",
+  "seed": 44019,
+  "episode_index": 19,
+  "source_session": "session_019",
+  "source_video": "human_ego/ICL044_swap_blocks_memory/clean/session_019/head/chunk_000.mp4",
+  "human_alignment": {
+    "mode": "rigid_tabletop_plus_min_reach_clamp",
+    "rigid_shift_xy_m": [
+      0.07,
+      -0.145
+    ],
+    "red": {
+      "raw_human_xy_m": [
+        0.0522,
+        0.09227
+      ],
+      "rigid_mapped_xy_m": [
+        0.1222,
+        -0.0527
+      ],
+      "sim_xy_m": [
+        0.1222,
+        -0.07
+      ],
+      "yaw_deg": -6.95,
+      "clamped_offset_m": 0.0173
+    },
+    "green": {
+      "raw_human_xy_m": [
+        -0.07355,
+        -0.0298
+      ],
+      "rigid_mapped_xy_m": [
+        -0.0035,
+        -0.1748
+      ],
+      "sim_xy_m": [
+        -0.0035,
+        -0.1748
+      ],
+      "yaw_deg": 1.75,
+      "clamped_offset_m": 0.0
+    }
+  },
+  "tabletop_z": 0.765,
+  "blocks": [
+    {
+      "name": "block_a",
+      "color_name": "red",
+      "category": "cube",
+      "category_idx": 3,
+      "asset_usd": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/cube/00003/object.usdz",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "extents_m": [
+        0.035,
+        0.035,
+        0.035
+      ],
+      "initial_xy": [
+        0.1222,
+        -0.07
+      ],
+      "initial_z": 0.7825,
+      "initial_yaw_deg": -6.95,
+      "initial_quat_wxyz": [
+        0.99816134,
+        0.0,
+        0.0,
+        -0.06061302
+      ],
+      "target_xy": [
+        -0.0035,
+        -0.1748
+      ],
+      "target_yaw_deg": -6.95
+    },
+    {
+      "name": "block_b",
+      "color_name": "green",
+      "category": "cube",
+      "category_idx": 2,
+      "asset_usd": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo/Rigid/cube/00002/object.usdz",
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "extents_m": [
+        0.035,
+        0.035,
+        0.035
+      ],
+      "initial_xy": [
+        -0.0035,
+        -0.1748
+      ],
+      "initial_z": 0.7825,
+      "initial_yaw_deg": 1.75,
+      "initial_quat_wxyz": [
+        0.99988339,
+        0.0,
+        0.0,
+        0.01527104
+      ],
+      "target_xy": [
+        0.1222,
+        -0.07
+      ],
+      "target_yaw_deg": 1.75
+    }
+  ],
+  "temp_spot_xy": [
+    0.14,
+    -0.26
+  ],
+  "reachability_envelope": {
+    "x": [
+      -0.28,
+      0.28
+    ],
+    "y": [
+      -0.3,
+      -0.04
+    ]
+  },
+  "instruction": "Observe both blocks, exchange their locations, and preserve their original orientations.",
+  "layout_sha256": "f9694c45316157a282c5ebbdd658dd101d6fc5211369b2e442ac0eef21eecae0"
+}

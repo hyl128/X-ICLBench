@@ -1,0 +1,57 @@
+{
+  "task": "ICL051_deposit_coin",
+  "entry": "collection_tools/collect.py",
+  "hard_entry": "collection_tools/collect.py",
+  "splits": [
+    "clean",
+    "hard"
+  ],
+  "legacy_name": "ICL051_deposit_coin",
+  "schema_version": 1,
+  "parameters": {
+    "task_id": "ICL051",
+    "splits": [
+      "clean",
+      "hard"
+    ],
+    "runner": {
+      "clean": [
+        "native/tools/collect_icl051.py",
+        "--run-isaac",
+        "--render-gpu",
+        "{gpu}",
+        "--seed",
+        "{seed}",
+        "--layout-file",
+        "assets/layouts/episode_{episode_03d}.json",
+        "--output-dir",
+        "{output}"
+      ],
+      "hard": [
+        "native/tools/collect_icl051.py",
+        "--run-isaac",
+        "--render-gpu",
+        "{gpu}",
+        "--hard",
+        "--hard-episode-index",
+        "{episode}",
+        "--hard-batch-seed",
+        "{batch_seed}",
+        "--seed",
+        "{seed}",
+        "--clutter-pool",
+        "assets/hard_clutter_pool.json",
+        "--layout-file",
+        "assets/layouts/episode_{episode_03d}.json",
+        "--output-dir",
+        "{output}"
+      ]
+    },
+    "native_parameters": {
+      "modules.json": {
+        "modules": {},
+        "task": "ICL051_deposit_coin"
+      }
+    }
+  }
+}

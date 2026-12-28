@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "parameters": {
+    "task": "align_blocks",
+    "models": "assets/shared/objects",
+    "base_layout": "assets/x5_layout.json",
+    "table_z_m": 0.765,
+    "tool_length_m": 0.25,
+    "roughness": 0.65
+  }
+}

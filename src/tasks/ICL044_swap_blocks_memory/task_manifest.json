@@ -1,0 +1,55 @@
+{
+  "package_structure_version": 1,
+  "task": "ICL044_swap_blocks_memory",
+  "task_id": "ICL044",
+  "task_name": "Swap blocks from memory",
+  "purpose": "Observe both colored blocks, exchange their locations via a temporary staging spot, and preserve their original orientations.",
+  "default_seed": 44000,
+  "splits": [
+    "clean",
+    "hard"
+  ],
+  "runner": {
+    "clean": [
+      "native/tools/collect_icl044.py",
+      "--run-isaac",
+      "--render-gpu",
+      "{gpu}",
+      "--seed",
+      "{seed}",
+      "--layout-file",
+      "assets/layouts/episode_{episode_03d}.json",
+      "--output-dir",
+      "{output}"
+    ],
+    "hard": [
+      "native/tools/collect_icl044.py",
+      "--run-isaac",
+      "--render-gpu",
+      "{gpu}",
+      "--hard",
+      "--hard-episode-index",
+      "{episode}",
+      "--hard-batch-seed",
+      "{batch_seed}",
+      "--seed",
+      "{seed}",
+      "--clutter-pool",
+      "assets/hard_clutter_pool.json",
+      "--layout-file",
+      "assets/layouts/episode_{episode_03d}.json",
+      "--output-dir",
+      "{output}"
+    ]
+  },
+  "required_files": [
+    "collection_tools/collect.py",
+    "configs/collection.json",
+    "native/tools/collect_icl044.py",
+    "assets/hard_clutter_pool.json",
+    "assets/layouts/episode_000.json",
+    "task_manifest.json"
+  ],
+  "entry_note": "Both Clean and Hard splits use the human-first-frame aligned task layouts and cuRobo motion-planned expert.",
+  "source_origin": "local X5 simulation implementation for ICL044_swap_blocks_memory"
+}

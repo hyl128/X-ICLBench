@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "parameters": {
+    "verify_samples": 4,
+    "verify_interval_s": 0.5,
+    "min_lift_m": 0.035,
+    "max_slip_m": 0.012,
+    "max_release_error_m": 0.02,
+    "max_xy_error_m": 0.018,
+    "min_axis_cos": 0.85,
+    "height_m": [
+      0.77,
+      0.8
+    ],
+    "max_speed_m_s": 0.005,
+    "max_home_error_rad": 0.05,
+    "min_open_m": 0.039,
+    "max_tracking_m": 0.012,
+    "max_tracking_deg": 8,
+    "min_y_span_m": 0.063,
+    "min_separation_m": 0.093,
+    "min_peak_yaw_deg": 19
+  }
+}

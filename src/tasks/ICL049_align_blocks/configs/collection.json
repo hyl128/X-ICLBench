@@ -1,0 +1,16 @@
+{
+  "task": "ICL049_align_blocks",
+  "entry": "x5/task.py",
+  "hard_entry": "x5/task.py",
+  "splits": [
+    "clean",
+    "hard"
+  ],
+  "schema_version": 1,
+  "parameters": {
+    "robot": "x5",
+    "task_class": "x5.task.AlignBlocks",
+    "collection_enabled": true,
+    "fps": 30
+  }
+}

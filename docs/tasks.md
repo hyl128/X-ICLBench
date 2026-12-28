@@ -1,6 +1,6 @@
 # Task collection interfaces
 
-The 17 registered tasks each expose `--split clean` and `--split hard` through the common launcher and their own `collect.py`. Use the `ICLxxx` ID or the full package name with the common launcher. Legacy `T` IDs are still accepted on the command line. The default commands generate fresh attempts from a seed.
+The registered tasks each expose `--split clean` and `--split hard` through the common launcher and their own `collect.py`. Use the `ICLxxx` ID or the full package name with the common launcher. Legacy `T` IDs are still accepted on the command line. The default commands generate fresh attempts from a seed.
 
 | Task | Variants | Native episode entry |
 | --- | --- | --- |
@@ -21,6 +21,17 @@ The 17 registered tasks each expose `--split clean` and `--split hard` through t
 | ICL059_push_T | clean, hard | `collection_tools/run_push_t_expert.py` |
 | ICL060_put_bottles_into_dustbin | clean, hard | `collection_tools/run_expert.py` |
 | ICL062_stack_bowls | clean, hard | `collection_tools/run_expert.py` |
+| ICL007_dump_bin_bigbin | clean, hard | `collection_tools/collect.py` |
+| ICL016_unscrew_bottle_cap | clean, hard | `collection_tools/collect.py` |
+| ICL018_open_close_laptop | clean, hard | `collection_tools/collect.py` |
+| ICL022_sweep_blocks_into_dustpan | clean, hard | `collection_tools/collect.py` |
+| ICL024_wipe_marked_region | clean, hard | `collection_tools/collect.py` |
+| ICL025_pour_to_target_level | clean, hard | `collection_tools/collect.py` |
+| ICL028_pack_objects_into_box | clean, hard | `collection_tools/collect.py` |
+| ICL030_classify_objects_bins | clean, hard | `collection_tools/collect.py` |
+| ICL034_organize_box_compartments | clean, hard | `collection_tools/collect.py` |
+| ICL037_make_toast | clean, hard | `collection_tools/collect.py` |
+| ICL041_cover_blocks_memory | clean, hard | `collection_tools/collect.py` |
 
 Default collection generates a fresh initial scene from `--seed`. Hard
 also uses the slot and `--batch-seed` to schedule lighting and select the
@@ -42,6 +53,8 @@ The source definitions found for ICL004_put_object_cabinet, ICL019_open_microwav
 Each native result retains its physical success, camera/depth and trajectory checks. Changing a layout or asset can change feasibility; a seed or successful dry-run does not guarantee success on a different runtime or resource revision.
 
 ICL057 samples train and eval clutter from its collection catalog under `assets/collection_clutter/`. ICL001's attempted physical regression with the available native environment failed the original scene-stability gate. Full physical reproduction has not yet been established for this candidate.
+
+ICL017 keeps its existing Franka embodiment and adds the X5 RoboDojo task class in `src/tasks/ICL017_clamp_pick_place/x5/`. The current X5 source does not provide a portable repository collection entry, so it is not listed as an X5 collection target yet. Its source policy disables Hard collection and its asset manifest reports pending physics review. This code update does not claim an X5 physical regression or start a collection run.
 
 ## Selected implementations
 

@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "policy": "task15_episode9to11_train50_eval25_shared_v2",
+  "task_id": "ICL055_play_stacking_toy",
+  "seed": 55000,
+  "pool_size": 15,
+  "catalog_sha256": "72d0ca7523fb403c8d31fa99ffe7abb2694a1f786d4b05cf797bf207d2113ad7",
+  "pools": {
+    "train": [
+      "ballpoint_pen",
+      "banana",
+      "bowl_blue",
+      "ceramic_cup",
+      "comb",
+      "earbud_case",
+      "green_pepper",
+      "notebook",
+      "phone",
+      "plate_blue",
+      "plate_pale_green",
+      "red_food_tongs",
+      "remote_control",
+      "spoon_white_blue",
+      "tissue_box"
+    ],
+    "eval": [
+      "alarm_clock",
+      "calculator",
+      "cereal_box",
+      "gamepad",
+      "milk_carton",
+      "mini_fan",
+      "mouse",
+      "notebook",
+      "pencil_case",
+      "plate_pale_green",
+      "scissors",
+      "small_speaker",
+      "stapler",
+      "table_tennis_paddle",
+      "toy_car"
+    ]
+  },
+  "excluded_asset_ids": [
+    "building_block_blue",
+    "button_blue",
+    "button_green",
+    "button_yellow",
+    "coaster",
+    "cube_coral",
+    "cube_magenta_small",
+    "cube_pink",
+    "eraser",
+    "headphones",
+    "rubiks_cube",
+    "tape_roll",
+    "wood_block",
+    "xylophone"
+  ],
+  "episode_ranges": {
+    "train": [
+      0,
+      49
+    ],
+    "eval": [
+      50,
+      74
+    ]
+  },
+  "pool_sha256": "358d9658ff0812ad684afdcd2cabc49e9bf4ff3d2dca8b9b49a0899c42880451"
+}

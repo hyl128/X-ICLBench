@@ -1,0 +1,33 @@
+{
+  "task": "ICL051_deposit_coin",
+  "asset_root": "${ROBODOJO_ASSET_ROOT}/Object/RoboDojo",
+  "assets": [
+    {
+      "role": "piggy_bank",
+      "asset_id": "robodojo://Geometry/piggy_bank/00000",
+      "extents_m": [
+        0.1484,
+        0.2095,
+        0.115
+      ]
+    },
+    {
+      "role": "coin_stand",
+      "asset_id": "robodojo://Geometry/vertical_coin_stand/00000",
+      "extents_m": [
+        0.0321,
+        0.0111,
+        0.0171
+      ]
+    },
+    {
+      "role": "coin",
+      "asset_id": "robodojo://Rigid/coin/00000",
+      "extents_m": [
+        0.0285,
+        0.0285,
+        0.0019
+      ]
+    }
+  ]
+}

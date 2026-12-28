@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "parameters": {
+    "split": "hard",
+    "entry": "collection_tools/collect.py",
+    "runner": [
+      "native/tools/collect_icl055.py",
+      "--run-isaac",
+      "--render-gpu",
+      "{gpu}",
+      "--hard",
+      "--hard-episode-index",
+      "{episode}",
+      "--hard-batch-seed",
+      "{batch_seed}",
+      "--seed",
+      "{seed}",
+      "--clutter-pool",
+      "assets/hard_clutter_pool.json",
+      "--layout-file",
+      "assets/layouts/episode_{episode_03d}.json",
+      "--output-dir",
+      "{output}"
+    ],
+    "clutter_pool": "assets/hard_clutter_pool.json",
+    "layout_sources": [
+      "assets/layouts"
+    ]
+  }
+}

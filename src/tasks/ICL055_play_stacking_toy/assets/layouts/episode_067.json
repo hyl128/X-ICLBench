@@ -1,0 +1,452 @@
+{
+  "schema_version": "icl055_montessori_5col_human_v1",
+  "task": "ICL055_play_stacking_toy",
+  "seed": 55067,
+  "episode_index": 67,
+  "source_session": "session_067",
+  "source_video": "human_ego/ICL055_play_stacking_toy/clean/session_067/head/chunk_000.mp4",
+  "human_alignment": {
+    "mode": "rigid_tabletop_plus_min_reach_clamp",
+    "rigid_shift_xy_m": [
+      -0.017,
+      -0.155
+    ],
+    "base": {
+      "raw_human_xy_m": [
+        -0.00045,
+        -0.00621
+      ],
+      "rigid_mapped_xy_m": [
+        -0.0175,
+        -0.1612
+      ],
+      "sim_xy_m": [
+        -0.0175,
+        -0.1612
+      ],
+      "clamped_offset_m": 0.0
+    }
+  },
+  "tabletop_z": 0.765,
+  "base": {
+    "name": "montessori_base",
+    "asset_usd": "${XICLBENCH_TASK_ROOT}/assets/usd/montessori_base.usda",
+    "extents_m": [
+      0.296,
+      0.064,
+      0.07
+    ],
+    "slab_height_m": 0.014,
+    "peg_top_z_world": 0.835,
+    "initial_xy": [
+      -0.0175,
+      -0.1612
+    ],
+    "initial_z": 0.765,
+    "initial_yaw_deg": 179.61,
+    "initial_quat_wxyz": [
+      0.00340339,
+      0.0,
+      0.0,
+      0.99999421
+    ]
+  },
+  "pieces": [
+    {
+      "name": "piece_00_circle_blue",
+      "shape": "circle",
+      "color": "blue",
+      "col_idx": 0,
+      "stack_level": 0,
+      "num_holes": 1,
+      "symmetry_deg": 360.0,
+      "asset_usd": "${XICLBENCH_TASK_ROOT}/assets/usd/piece_circle_blue.usda",
+      "extents_m": [
+        0.05,
+        0.05,
+        0.013
+      ],
+      "initial_xy": [
+        0.2405,
+        -0.244
+      ],
+      "initial_z": 0.7715,
+      "initial_yaw_deg": 37.37,
+      "initial_quat_wxyz": [
+        0.94729418,
+        0.0,
+        0.0,
+        0.320365
+      ],
+      "target_xy": [
+        0.0985,
+        -0.16199
+      ],
+      "target_z": 0.7855,
+      "target_yaw_deg": 179.61,
+      "human_alignment": {
+        "raw_human_xy_m": [
+          0.25747,
+          -0.089
+        ],
+        "rigid_mapped_xy_m": [
+          0.2405,
+          -0.244
+        ],
+        "sim_xy_m": [
+          0.2405,
+          -0.244
+        ],
+        "clamped_offset_m": 0.0
+      }
+    },
+    {
+      "name": "piece_01_rect_red",
+      "shape": "rect",
+      "color": "red",
+      "col_idx": 1,
+      "stack_level": 0,
+      "num_holes": 2,
+      "symmetry_deg": 180.0,
+      "asset_usd": "${XICLBENCH_TASK_ROOT}/assets/usd/piece_rect_red.usda",
+      "extents_m": [
+        0.026,
+        0.048,
+        0.013
+      ],
+      "initial_xy": [
+        0.0684,
+        -0.2805
+      ],
+      "initial_z": 0.7715,
+      "initial_yaw_deg": -27.62,
+      "initial_quat_wxyz": [
+        0.97109263,
+        0.0,
+        0.0,
+        -0.23870295
+      ],
+      "target_xy": [
+        0.0405,
+        -0.16159
+      ],
+      "target_z": 0.7855,
+      "target_yaw_deg": 179.61,
+      "human_alignment": {
+        "raw_human_xy_m": [
+          0.08543,
+          -0.12553
+        ],
+        "rigid_mapped_xy_m": [
+          0.0684,
+          -0.2805
+        ],
+        "sim_xy_m": [
+          0.0684,
+          -0.2805
+        ],
+        "clamped_offset_m": 0.0
+      }
+    },
+    {
+      "name": "piece_02_rect_blue",
+      "shape": "rect",
+      "color": "blue",
+      "col_idx": 1,
+      "stack_level": 1,
+      "num_holes": 2,
+      "symmetry_deg": 180.0,
+      "asset_usd": "${XICLBENCH_TASK_ROOT}/assets/usd/piece_rect_blue.usda",
+      "extents_m": [
+        0.026,
+        0.048,
+        0.013
+      ],
+      "initial_xy": [
+        0.1782,
+        -0.1295
+      ],
+      "initial_z": 0.7715,
+      "initial_yaw_deg": 43.94,
+      "initial_quat_wxyz": [
+        0.92737987,
+        0.0,
+        0.0,
+        0.37412107
+      ],
+      "target_xy": [
+        0.0405,
+        -0.16159
+      ],
+      "target_z": 0.7985,
+      "target_yaw_deg": 179.61,
+      "human_alignment": {
+        "raw_human_xy_m": [
+          0.17124,
+          0.02552
+        ],
+        "rigid_mapped_xy_m": [
+          0.1542,
+          -0.1295
+        ],
+        "sim_xy_m": [
+          0.1782,
+          -0.1295
+        ],
+        "clamped_offset_m": 0.024
+      }
+    },
+    {
+      "name": "piece_03_triangle_green",
+      "shape": "triangle",
+      "color": "green",
+      "col_idx": 2,
+      "stack_level": 0,
+      "num_holes": 3,
+      "symmetry_deg": 120.0,
+      "asset_usd": "${XICLBENCH_TASK_ROOT}/assets/usd/piece_triangle_green.usda",
+      "extents_m": [
+        0.05283,
+        0.04575,
+        0.013
+      ],
+      "initial_xy": [
+        -0.0204,
+        -0.2423
+      ],
+      "initial_z": 0.7715,
+      "initial_yaw_deg": 52.88,
+      "initial_quat_wxyz": [
+        0.89540113,
+        0.0,
+        0.0,
+        0.4452604
+      ],
+      "target_xy": [
+        -0.0175,
+        -0.1612
+      ],
+      "target_z": 0.7855,
+      "target_yaw_deg": 179.61,
+      "human_alignment": {
+        "raw_human_xy_m": [
+          0.00058,
+          -0.08039
+        ],
+        "rigid_mapped_xy_m": [
+          -0.0164,
+          -0.2354
+        ],
+        "sim_xy_m": [
+          -0.0204,
+          -0.2423
+        ],
+        "clamped_offset_m": 0.00798
+      }
+    },
+    {
+      "name": "piece_04_square_red",
+      "shape": "square",
+      "color": "red",
+      "col_idx": 3,
+      "stack_level": 0,
+      "num_holes": 4,
+      "symmetry_deg": 90.0,
+      "asset_usd": "${XICLBENCH_TASK_ROOT}/assets/usd/piece_square_red.usda",
+      "extents_m": [
+        0.047,
+        0.047,
+        0.013
+      ],
+      "initial_xy": [
+        -0.1588,
+        -0.079
+      ],
+      "initial_z": 0.7715,
+      "initial_yaw_deg": -86.3,
+      "initial_quat_wxyz": [
+        0.72956573,
+        0.0,
+        0.0,
+        -0.6839107
+      ],
+      "target_xy": [
+        -0.0755,
+        -0.16081
+      ],
+      "target_z": 0.7855,
+      "target_yaw_deg": 179.61,
+      "human_alignment": {
+        "raw_human_xy_m": [
+          -0.14185,
+          0.07601
+        ],
+        "rigid_mapped_xy_m": [
+          -0.1588,
+          -0.079
+        ],
+        "sim_xy_m": [
+          -0.1588,
+          -0.079
+        ],
+        "clamped_offset_m": 0.0
+      }
+    },
+    {
+      "name": "piece_05_square_green",
+      "shape": "square",
+      "color": "green",
+      "col_idx": 3,
+      "stack_level": 1,
+      "num_holes": 4,
+      "symmetry_deg": 90.0,
+      "asset_usd": "${XICLBENCH_TASK_ROOT}/assets/usd/piece_square_green.usda",
+      "extents_m": [
+        0.047,
+        0.047,
+        0.013
+      ],
+      "initial_xy": [
+        -0.1323,
+        -0.2818
+      ],
+      "initial_z": 0.7715,
+      "initial_yaw_deg": 56.74,
+      "initial_quat_wxyz": [
+        0.87989749,
+        0.0,
+        0.0,
+        0.47516356
+      ],
+      "target_xy": [
+        -0.0755,
+        -0.16081
+      ],
+      "target_z": 0.7985,
+      "target_yaw_deg": 179.61,
+      "human_alignment": {
+        "raw_human_xy_m": [
+          -0.11525,
+          -0.12683
+        ],
+        "rigid_mapped_xy_m": [
+          -0.1323,
+          -0.2818
+        ],
+        "sim_xy_m": [
+          -0.1323,
+          -0.2818
+        ],
+        "clamped_offset_m": 0.0
+      }
+    },
+    {
+      "name": "piece_06_pentagon_red",
+      "shape": "pentagon",
+      "color": "red",
+      "col_idx": 4,
+      "stack_level": 0,
+      "num_holes": 5,
+      "symmetry_deg": 72.0,
+      "asset_usd": "${XICLBENCH_TASK_ROOT}/assets/usd/piece_pentagon_red.usda",
+      "extents_m": [
+        0.05326,
+        0.05065,
+        0.013
+      ],
+      "initial_xy": [
+        -0.245,
+        -0.2416
+      ],
+      "initial_z": 0.7715,
+      "initial_yaw_deg": -3.33,
+      "initial_quat_wxyz": [
+        0.9995778,
+        0.0,
+        0.0,
+        -0.02905564
+      ],
+      "target_xy": [
+        -0.1335,
+        -0.16041
+      ],
+      "target_z": 0.7855,
+      "target_yaw_deg": 179.61,
+      "human_alignment": {
+        "raw_human_xy_m": [
+          -0.25415,
+          -0.08661
+        ],
+        "rigid_mapped_xy_m": [
+          -0.2712,
+          -0.2416
+        ],
+        "sim_xy_m": [
+          -0.245,
+          -0.2416
+        ],
+        "clamped_offset_m": 0.0262
+      }
+    },
+    {
+      "name": "piece_07_pentagon_yellow",
+      "shape": "pentagon",
+      "color": "yellow",
+      "col_idx": 4,
+      "stack_level": 1,
+      "num_holes": 5,
+      "symmetry_deg": 72.0,
+      "asset_usd": "${XICLBENCH_TASK_ROOT}/assets/usd/piece_pentagon_yellow.usda",
+      "extents_m": [
+        0.05326,
+        0.05065,
+        0.013
+      ],
+      "initial_xy": [
+        -0.245,
+        -0.1675
+      ],
+      "initial_z": 0.7715,
+      "initial_yaw_deg": -24.87,
+      "initial_quat_wxyz": [
+        0.97654092,
+        0.0,
+        0.0,
+        -0.2153319
+      ],
+      "target_xy": [
+        -0.1335,
+        -0.16041
+      ],
+      "target_z": 0.7985,
+      "target_yaw_deg": 179.61,
+      "human_alignment": {
+        "raw_human_xy_m": [
+          -0.23526,
+          -0.01249
+        ],
+        "rigid_mapped_xy_m": [
+          -0.2523,
+          -0.1675
+        ],
+        "sim_xy_m": [
+          -0.245,
+          -0.1675
+        ],
+        "clamped_offset_m": 0.0073
+      }
+    }
+  ],
+  "reachability_envelope": {
+    "x": [
+      -0.28,
+      0.28
+    ],
+    "y": [
+      -0.3,
+      -0.04
+    ]
+  },
+  "instruction": "Place each stacking toy piece onto the matching pillar in the correct order until the toy stack is complete.",
+  "layout_sha256": "d5cdbc7df7f88dadb68a96a4d1613348515651e61d52d98394ff5f8027b93e89"
+}

@@ -1,0 +1,9 @@
+{
+  "task": "ICL030_classify_objects_bins",
+  "source": "bundled task package",
+  "task_reproduction": "../../../../assets",
+  "shared_assets": "../../../../assets/shared",
+  "asset_manifest": "../../../../assets/asset_manifest.json",
+  "source_sha256": "66395626d0b0502fc6d6b05542e53b46ed6afac5031615830349ef63def5fcea",
+  "portable": true
+}

@@ -1,0 +1,211 @@
+{
+  "task": "ICL055_play_stacking_toy",
+  "schema_version": "icl055_montessori_5col_v1",
+  "asset_source": "procedural_5col_multipeg_montessori_usd",
+  "base": {
+    "usd": "${XICLBENCH_TASK_ROOT}/assets/usd/montessori_base.usda",
+    "extents_m": [
+      0.296,
+      0.064,
+      0.05
+    ],
+    "slab_height_m": 0.014,
+    "peg_radius_m": 0.0035,
+    "peg_top_z_m": 0.05,
+    "num_pegs": 15,
+    "columns": {
+      "circle": {
+        "col_idx": 0,
+        "center_x_m": -0.116,
+        "peg_offsets": [
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      },
+      "rect": {
+        "col_idx": 1,
+        "center_x_m": -0.058,
+        "peg_offsets": [
+          [
+            0.0,
+            -0.011
+          ],
+          [
+            0.0,
+            0.011
+          ]
+        ]
+      },
+      "triangle": {
+        "col_idx": 2,
+        "center_x_m": 0.0,
+        "peg_offsets": [
+          [
+            0.0,
+            0.0115
+          ],
+          [
+            -0.009959,
+            -0.00575
+          ],
+          [
+            0.009959,
+            -0.00575
+          ]
+        ]
+      },
+      "square": {
+        "col_idx": 3,
+        "center_x_m": 0.058,
+        "peg_offsets": [
+          [
+            -0.0105,
+            -0.0105
+          ],
+          [
+            0.0105,
+            -0.0105
+          ],
+          [
+            0.0105,
+            0.0105
+          ],
+          [
+            -0.0105,
+            0.0105
+          ]
+        ]
+      },
+      "pentagon": {
+        "col_idx": 4,
+        "center_x_m": 0.116,
+        "peg_offsets": [
+          [
+            0.0,
+            0.0138
+          ],
+          [
+            -0.013125,
+            0.004264
+          ],
+          [
+            -0.008111,
+            -0.011164
+          ],
+          [
+            0.008111,
+            -0.011164
+          ],
+          [
+            0.013125,
+            0.004264
+          ]
+        ]
+      }
+    }
+  },
+  "pieces": {
+    "circle": {
+      "shape": "circle",
+      "usd": "${XICLBENCH_TASK_ROOT}/assets/usd/piece_circle.usda",
+      "extents_m": [
+        0.05,
+        0.05,
+        0.013
+      ],
+      "num_holes": 1,
+      "num_convex_prisms": 42,
+      "hole_radius_m": 0.0056,
+      "radial_clearance_m": 0.0021,
+      "color_rgb": [
+        0.94,
+        0.8,
+        0.14
+      ],
+      "column_idx": 0,
+      "column_x_m": -0.116
+    },
+    "rect": {
+      "shape": "rect",
+      "usd": "${XICLBENCH_TASK_ROOT}/assets/usd/piece_rect.usda",
+      "extents_m": [
+        0.026,
+        0.048,
+        0.013
+      ],
+      "num_holes": 2,
+      "num_convex_prisms": 43,
+      "hole_radius_m": 0.0056,
+      "radial_clearance_m": 0.0021,
+      "color_rgb": [
+        0.86,
+        0.18,
+        0.18
+      ],
+      "column_idx": 1,
+      "column_x_m": -0.058
+    },
+    "triangle": {
+      "shape": "triangle",
+      "usd": "${XICLBENCH_TASK_ROOT}/assets/usd/piece_triangle.usda",
+      "extents_m": [
+        0.05283,
+        0.04575,
+        0.013
+      ],
+      "num_holes": 3,
+      "num_convex_prisms": 53,
+      "hole_radius_m": 0.0056,
+      "radial_clearance_m": 0.0021,
+      "color_rgb": [
+        0.2,
+        0.68,
+        0.3
+      ],
+      "column_idx": 2,
+      "column_x_m": 0.0
+    },
+    "square": {
+      "shape": "square",
+      "usd": "${XICLBENCH_TASK_ROOT}/assets/usd/piece_square.usda",
+      "extents_m": [
+        0.047,
+        0.047,
+        0.013
+      ],
+      "num_holes": 4,
+      "num_convex_prisms": 72,
+      "hole_radius_m": 0.0056,
+      "radial_clearance_m": 0.0021,
+      "color_rgb": [
+        0.16,
+        0.48,
+        0.86
+      ],
+      "column_idx": 3,
+      "column_x_m": 0.058
+    },
+    "pentagon": {
+      "shape": "pentagon",
+      "usd": "${XICLBENCH_TASK_ROOT}/assets/usd/piece_pentagon.usda",
+      "extents_m": [
+        0.05326,
+        0.05065,
+        0.013
+      ],
+      "num_holes": 5,
+      "num_convex_prisms": 83,
+      "hole_radius_m": 0.0056,
+      "radial_clearance_m": 0.0021,
+      "color_rgb": [
+        0.95,
+        0.56,
+        0.12
+      ],
+      "column_idx": 4,
+      "column_x_m": 0.116
+    }
+  }
+}
