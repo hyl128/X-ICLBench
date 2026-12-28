@@ -36,6 +36,7 @@
     "native/hard/tools/collect_hard.py",
     "native/tools/scene.py",
     "task_manifest.json",
+    "assets/manifest.json",
     "assets/hard/manifest.json",
     "assets/hard/distractor_catalog.json",
     "configs/hard_sample.json"

@@ -1,9 +1,11 @@
 {
-  "source": "ICL036 reference silhouette and RoboDojo toolbox compartment concept",
-  "original_geometry": true,
+  "source_sha256": "a6b844cfbe245adbeb95c3a82c8f3a8a4aa0184bdd604bf6b04da0f9189d9407",
+  "visual": "RoboDojo scan shell, custom lid and insert machined from individual tool silhouettes",
+  "physics": "convex sub-parts retain the four physical cavities; passive single-axis hinge",
   "hinge_limits_deg": [
     -105.0,
     0.0
   ],
-  "drive_stiffness": 0.0
+  "drive_stiffness": 0.0,
+  "source_note": "Bundled task asset. Original source path omitted."
 }

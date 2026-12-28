@@ -1,0 +1,10 @@
+{
+  "sha256": "708bd0cda216706da740ccf2ab395e9a187526f282df90e6a338e01f512b24df",
+  "visual": "source scan mesh with original UV texture and calibrated dimensions",
+  "dimensions_m": [
+    0.0455,
+    0.0897,
+    0.02124
+  ],
+  "source_note": "Bundled task asset. Original source path omitted."
+}

@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "task_id": "ICL034",
+  "source": "Bundled task assets",
+  "files": {
+    "Object/RoboDojo/Articulation/toolbox/00000/SubUSDs/textures/extracted_image_0.jpg": {
+      "sha256": "8f7cdb237f1ce5c71ceac0890737c65ef39174e6658011662663fa7019050d32",
+      "bytes": 66165
+    },
+    "Object/RoboDojo/Articulation/toolbox/00000/SubUSDs/textures/extracted_image_1.jpg": {
+      "sha256": "1ee6536ab3757ffe39608a5d698fca72afc6c1fa75c77b0107704a0282922ecd",
+      "bytes": 2602787
+    },
+    "Object/RoboDojo/Articulation/toolbox/00000/SubUSDs/textures/extracted_image_2.jpg": {
+      "sha256": "1332ace777f741d0523d2f39069dff2b6291d4101cda8b11aeb869d515e61270",
+      "bytes": 905319
+    },
+    "Object/RoboDojo/Articulation/toolbox/00000/SubUSDs/textures/extracted_image_3.jpg_metallic.png": {
+      "sha256": "250150800384d8007989d5586800a61a22dfeca541a4ca8c53a5b22c118d52ce",
+      "bytes": 1110021
+    },
+    "Object/RoboDojo/Articulation/toolbox/00000/SubUSDs/textures/extracted_image_3.jpg_roughness.png": {
+      "sha256": "eeee2de851bff6542462fb2498c53a1c1f3426d82bdbdde1a4e4b6520eb22c7a",
+      "bytes": 826585
+    },
+    "Object/RoboDojo/Articulation/toolbox/00000/description.json": {
+      "sha256": "2f0c112be74217948e2e6bde07e7bd648bd497981f5fc78ddc639cb337dfea8b",
+      "bytes": 35
+    },
+    "Object/RoboDojo/Articulation/toolbox/00000/metadata.json": {
+      "sha256": "377a928137ac17cdc7598951a1fbc2215907ed2bb8a2b370b31aeef0c59cdc70",
+      "bytes": 4148
+    },
+    "Object/RoboDojo/Articulation/toolbox/00000/molded_tray.usdc": {
+      "sha256": "c510459a9ccc89424548fd712ada01aa6642f2c011a468cbb2d2305b9733f6e1",
+      "bytes": 15144004
+    },
+    "Object/RoboDojo/Articulation/toolbox/00000/object.usd": {
+      "sha256": "662cc609c450f5017ac25adedfe204026dcd58923765c53d447f37c1b1090811",
+      "bytes": 27414
+    },
+    "Object/RoboDojo/Articulation/toolbox/00000/object.usda": {
+      "sha256": "d9684b1b1e788887bf6048134af5b9aa46bc4062918e9721421f8b39f2c088cf",
+      "bytes": 8550
+    },
+    "Object/RoboDojo/Articulation/toolbox/00000/provenance.json": {
+      "sha256": "4083e111028ad4abfe4030cbeec426a77d8c3ba9426f2af0f729798a0eeb6a3c",
+      "bytes": 429
+    },
+    "Object/RoboDojo/Articulation/toolbox/00000/slot_geometry.json": {
+      "sha256": "25d4f069fb4bbbdb0cdb4661984e2a66e553f4c1afe29163ce2173513eca87ce",
+      "bytes": 17932
+    },
+    "Object/RoboDojo/Geometry/camera_stand/00000/metadata.json": {
+      "sha256": "981392df89e5a45a28c0240ef0cb289b778550ec7ad49e98419a813865bb3d30",
+      "bytes": 2414
+    },
+    "Object/RoboDojo/Geometry/camera_stand/00000/object.usd": {
+      "sha256": "6c4b9ec4cd325f6e47d862b87e7dddbe9adc5e9a5aa0f04224c47d0f16a600a8",
+      "bytes": 8103315
+    },
+    "Object/RoboDojo/Rigid/battery/00000/description.json": {
+      "sha256": "45e0589501535e2f1947273c33d6734827efe77875eecceaaeceda65e118379e",
+      "bytes": 35
+    },
+    "Object/RoboDojo/Rigid/battery/00000/metadata.json": {
+      "sha256": "f4cd5574af7b5b1600ce01f04223b505e5480af1656885dd074f2aedd9204f14",
+      "bytes": 1372
+    },
+    "Object/RoboDojo/Rigid/battery/00000/object.usd": {
+      "sha256": "2726e71181facd7636528b493f547e4118bfd189369e5c7ce0c9f83d9e6bf94f",
+      "bytes": 551475
+    },
+    "Object/RoboDojo/Rigid/battery/00000/provenance.json": {
+      "sha256": "7818de5c42a6c5f78d779ab2727d596b22df9bfa2b491fa6ecba1e12e209c5d8",
+      "bytes": 296
+    },
+    "Object/RoboDojo/Rigid/battery/00000/textures/base_color.png": {
+      "sha256": "aa1f2d34d8b1ea3c11f18310f4c9fe2f8a628a75144193c2323937c8235131d2",
+      "bytes": 2799794
+    },
+    "Object/RoboDojo/Rigid/glue_stick/00000/description.json": {
+      "sha256": "26c82354e89adb55ada91653fcff2bd5b5762449ea8f3e78bd5297a4cc2de673",
+      "bytes": 38
+    },
+    "Object/RoboDojo/Rigid/glue_stick/00000/metadata.json": {
+      "sha256": "0ea33681dbb86382b247128870f1d3cbbe1d2cf44f376a212693a04784729d58",
+      "bytes": 1378
+    },
+    "Object/RoboDojo/Rigid/glue_stick/00000/object.usd": {
+      "sha256": "ee41c97e872eb6394ba03374097de1293a3856dd3ec2246e044b18c7cec85855",
+      "bytes": 290770
+    },
+    "Object/RoboDojo/Rigid/glue_stick/00000/object.usda": {
+      "sha256": "9ef8d6f400b3caee67ca45bdf96c05c953d80872e01b1b3e8680d5e097b58654",
+      "bytes": 1635105
+    },
+    "Object/RoboDojo/Rigid/glue_stick/00000/provenance.json": {
+      "sha256": "1d5aaa3aea7c4818f1b5ad0c6a22b3b954847bd1f6cdde8ac85cbf72b5432199",
+      "bytes": 222
+    },
+    "Object/RoboDojo/Rigid/hammer/00000/description.json": {
+      "sha256": "89863b3d8c25024a0243b6a8049f3634ae5261e7aa332003fb22f3730b549fd2",
+      "bytes": 34
+    },
+    "Object/RoboDojo/Rigid/hammer/00000/metadata.json": {
+      "sha256": "c3515993b9f4b8b7e1b04f401c62ca60f74fde22a7f9a06500db394c2d6967b6",
+      "bytes": 1380
+    },
+    "Object/RoboDojo/Rigid/hammer/00000/object.usd": {
+      "sha256": "a7ab9bd7292b298a916412d4e315b3f66e7d6733fa3cc7838e4807c12990b662",
+      "bytes": 282815
+    },
+    "Object/RoboDojo/Rigid/hammer/00000/provenance.json": {
+      "sha256": "22e8b9717a79b7f25fd93183022e2ecea96f6c07d188e1876e5d0a11b9414b7b",
+      "bytes": 297
+    },
+    "Object/RoboDojo/Rigid/hammer/00000/textures/base_color.png": {
+      "sha256": "f6a3c1d6daafa735b6a988dfb8364d04e66b99bb5e9a9c1bb129cb3dfaf983b2",
+      "bytes": 367044
+    },
+    "Object/RoboDojo/Rigid/screwdriver/00000/description.json": {
+      "sha256": "5b15333cf2e317e4982d68599de1aa3a145d7811096dcc72adf7ded3be0252eb",
+      "bytes": 39
+    },
+    "Object/RoboDojo/Rigid/screwdriver/00000/metadata.json": {
+      "sha256": "ec18262cefec472b80434e7424dcc1b71c55071896dc89ac40f103744df8200b",
+      "bytes": 1380
+    },
+    "Object/RoboDojo/Rigid/screwdriver/00000/object.usd": {
+      "sha256": "ea28cc81266df42658ec0a685fc3e8d11cdb566a6918f4e5c9dfd8b6134c05a9",
+      "bytes": 232704
+    },
+    "Object/RoboDojo/Rigid/screwdriver/00000/provenance.json": {
+      "sha256": "2ff235d78c18998605a88825e7c770d2720f2c19a52ad76e334855802d900f8d",
+      "bytes": 296
+    },
+    "Object/RoboDojo/Rigid/screwdriver/00000/textures/base_color.png": {
+      "sha256": "0d163a690b43dcbbba432988539ff79ed82eb9cc36a79a905aa4f650473ca637",
+      "bytes": 529444
+    },
+    "Object/RoboDojo/Rigid/stamp/00000/description.json": {
+      "sha256": "e62402fd1cefe5397aab53b26018d4d98d7cea2b9de7d0987b3c1d9326c68838",
+      "bytes": 33
+    },
+    "Object/RoboDojo/Rigid/stamp/00000/metadata.json": {
+      "sha256": "146f9444f4a98f4067f74de71e259e6e643e643b738a941f7aad89c9d8177a93",
+      "bytes": 1362
+    },
+    "Object/RoboDojo/Rigid/stamp/00000/object.usd": {
+      "sha256": "72ae6d9f97070eb6b8c612cbd6c4da379eca03b76f332e978c6aaad58906743e",
+      "bytes": 343526
+    },
+    "Object/RoboDojo/Rigid/stamp/00000/object.usda": {
+      "sha256": "23f73f2c2b3a58cf57453b5381da61f8c2bd528d62612624e3243dc2701237e1",
+      "bytes": 1753943
+    },
+    "Object/RoboDojo/Rigid/stamp/00000/provenance.json": {
+      "sha256": "b7470590f251b64bab56a4934943dc7bf18cc3c85300dae92291d7e6979169ba",
+      "bytes": 222
+    },
+    "Object/RoboDojo/Rigid/tape_roll/00000/description.json": {
+      "sha256": "7ca8b129a95ace93c3bf555302550d43a07fc4b4c5544a4c11472a155ef09d44",
+      "bytes": 37
+    },
+    "Object/RoboDojo/Rigid/tape_roll/00000/metadata.json": {
+      "sha256": "79505c7567473052d07299094523acf35a5b0358cbeb15bbc1de28aef5ed76a9",
+      "bytes": 1380
+    },
+    "Object/RoboDojo/Rigid/tape_roll/00000/object.usd": {
+      "sha256": "16e214750d25aea899ffdcab882abbb4181dc48a25935a008aec4ed2ed625f0d",
+      "bytes": 5311
+    },
+    "Object/RoboDojo/Rigid/tape_roll/00000/object.usda": {
+      "sha256": "764ac523ed5315dd4e5b94aa0bf42a59fb604f812ce93ef23f9774405f6ffd78",
+      "bytes": 14304
+    },
+    "Object/RoboDojo/Rigid/tape_roll/00000/provenance.json": {
+      "sha256": "3c155c3ff49ec9518406f8970c670aeb2abdd13ad8bb4ef79de29ebbac9174a8",
+      "bytes": 194
+    }
+  }
+}

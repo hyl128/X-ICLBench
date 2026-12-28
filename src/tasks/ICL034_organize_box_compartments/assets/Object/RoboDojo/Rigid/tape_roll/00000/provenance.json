@@ -1,3 +1,9 @@
 {
-  "source": "tape-roll geometry based on reference"
+  "finish": "matte black vinyl and exposed kraft paper core",
+  "dimensions_m": [
+    0.0451,
+    0.0451,
+    0.022
+  ],
+  "source_note": "Bundled task asset. Original source path omitted."
 }

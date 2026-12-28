@@ -102,3 +102,29 @@ class TaskConfigTests(unittest.TestCase):
         self.assertTrue((task / sample['hard_scene']['overrides_file']).is_file())
         for row in sample['source_layout']['Hard']['distractors']:
             self.assertTrue((task / row['episode_asset_path']).is_file(), row['asset_id'])
+
+    def test_icl034_core_asset_bundle_is_local_and_hash_verified(self):
+        task = ROOT / 'src' / 'tasks' / 'ICL034_organize_box_compartments'
+        manifest = json.loads((task / 'assets' / 'manifest.json').read_text())
+        self.assertEqual(manifest['task_id'], 'ICL034')
+        expected_assets = (
+            'Articulation/toolbox/00000/object.usd',
+            'Articulation/toolbox/00000/slot_geometry.json',
+            'Articulation/toolbox/00000/molded_tray.usdc',
+            'Rigid/hammer/00000/object.usd',
+            'Rigid/screwdriver/00000/object.usd',
+            'Rigid/tape_roll/00000/object.usd',
+            'Rigid/battery/00000/object.usd',
+        )
+        for suffix in expected_assets:
+            self.assertTrue(any(path.endswith(suffix) for path in manifest['files']), suffix)
+        for relative, record in manifest['files'].items():
+            path = task / 'assets' / relative
+            self.assertTrue(path.is_file(), relative)
+            self.assertEqual(path.stat().st_size, record['bytes'], relative)
+            self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(), record['sha256'], relative)
+            content = path.read_bytes()
+            forbidden = tuple(b'/' + token + b'/' for token in
+                              (b'nas', b'data0', b'data1', b'autodl-fs', b'root/autodl-fs'))
+            for path_prefix in forbidden:
+                self.assertNotIn(path_prefix, content, relative)
