@@ -39,7 +39,7 @@
     ]
   },
   "required_files": [
-    "collection_tools/collect.py",
+    "task.py",
     "configs/collection.json",
     "native/tools/launch.py",
     "task_manifest.json"

@@ -1,7 +1,7 @@
 {
   "task": "ICL018_open_close_laptop",
-  "entry": "collection_tools/collect.py",
-  "hard_entry": "collection_tools/collect.py",
+  "entry": "task.py",
+  "hard_entry": "task.py",
   "splits": [
     "clean",
     "hard"
@@ -63,7 +63,6 @@
             "artifact": "L20 Franka_all_tasks_code_backup_20261215T184512+0800/sources/ljx-f/fs_mirror/official/ICL018_open_close_laptop/code",
             "historical_runner_sha256": "117052ecedb65e7380497096be34fd08d39d1251cc78c2ba85b19e1a4ed6b87b",
             "controller_recovery": {
-              "source": "/data1/byj/ljx/Franka_all_tasks_code_backup_20261215T184512+0800/sources/ljx-f/fs_mirror/official/ICL018_open_close_laptop/code",
               "source_sha256": {
                 "laptop_expert.py": "c44086ba9ad1f70c0363c59e108b8dc322abba50a18f6fcdad74c2890b6ef268",
                 "laptop_task.py": "c4a31e86a4d9087a2f3130a365b7a8313c684541b21634c6852e3a50da6c3d6d",
@@ -90,7 +89,6 @@
             "artifact": "L20 Franka_all_tasks_code_backup_20261215T184512+0800/sources/ljx-f/fs_mirror/official/ICL018_open_close_laptop/code",
             "historical_runner_sha256": "117052ecedb65e7380497096be34fd08d39d1251cc78c2ba85b19e1a4ed6b87b",
             "controller_recovery": {
-              "source": "/data1/byj/ljx/Franka_all_tasks_code_backup_20261215T184512+0800/sources/ljx-f/fs_mirror/official/ICL018_open_close_laptop/code",
               "source_sha256": {
                 "laptop_expert.py": "c44086ba9ad1f70c0363c59e108b8dc322abba50a18f6fcdad74c2890b6ef268",
                 "laptop_task.py": "c4a31e86a4d9087a2f3130a365b7a8313c684541b21634c6852e3a50da6c3d6d",

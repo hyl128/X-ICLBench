@@ -23,15 +23,6 @@
     "native/task_strategy.py": "ac8d1296405a1dcf186d98116b8461044358737f5085de2765a0b25005d70947",
     "native/validate_storage_v2.py": "5f445533251fff4aba833309ed99c9272e7b71421098754365137ce708ecfbd4"
   },
-  "nas_hash_evidence": {
-    "files": [
-      "task_strategy.py"
-    ],
-    "manifests": [
-      "sim_franka/ICL018_open_close_laptop/clean/session_000/controller_source_hashes.json",
-      "sim_franka/ICL018_open_close_laptop/hard/session_000/controller_source_hashes.json"
-    ]
-  },
   "note": "Clean case 0 uses the delivered physical strategy and the shared Franka configuration.",
   "source_variants": [
     {
@@ -41,13 +32,11 @@
       "artifact": "L20 Franka_all_tasks_code_backup_20261215T184512+0800/sources/ljx-f/fs_mirror/official/ICL018_open_close_laptop/code",
       "historical_runner_sha256": "117052ecedb65e7380497096be34fd08d39d1251cc78c2ba85b19e1a4ed6b87b",
       "controller_recovery": {
-        "source": "/data1/byj/ljx/Franka_all_tasks_code_backup_20261215T184512+0800/sources/ljx-f/fs_mirror/official/ICL018_open_close_laptop/code",
         "source_sha256": {
           "laptop_expert.py": "c44086ba9ad1f70c0363c59e108b8dc322abba50a18f6fcdad74c2890b6ef268",
           "laptop_task.py": "c4a31e86a4d9087a2f3130a365b7a8313c684541b21634c6852e3a50da6c3d6d",
           "scene_probe_options.py": "205b43ded006d602e6e15c40f2913512748ddb330f56bccfbcd01e2012c7f7b5"
         },
-        "strategy_options_source": "/nas/ouziyi/datasets/sim_franka/ICL018_open_close_laptop/hard/session_005/strategy_override.json",
         "strategy_options_sha256": "bd1cb3416c4d6809f13518b3b3141728645fb6a491f0d6485c882a1c966d3b3c",
         "integrated_sha256": {
           "laptop_expert.py": "c44086ba9ad1f70c0363c59e108b8dc322abba50a18f6fcdad74c2890b6ef268",
@@ -68,13 +57,11 @@
       "artifact": "L20 Franka_all_tasks_code_backup_20261215T184512+0800/sources/ljx-f/fs_mirror/official/ICL018_open_close_laptop/code",
       "historical_runner_sha256": "117052ecedb65e7380497096be34fd08d39d1251cc78c2ba85b19e1a4ed6b87b",
       "controller_recovery": {
-        "source": "/data1/byj/ljx/Franka_all_tasks_code_backup_20261215T184512+0800/sources/ljx-f/fs_mirror/official/ICL018_open_close_laptop/code",
         "source_sha256": {
           "laptop_expert.py": "c44086ba9ad1f70c0363c59e108b8dc322abba50a18f6fcdad74c2890b6ef268",
           "laptop_task.py": "c4a31e86a4d9087a2f3130a365b7a8313c684541b21634c6852e3a50da6c3d6d",
           "scene_probe_options.py": "205b43ded006d602e6e15c40f2913512748ddb330f56bccfbcd01e2012c7f7b5"
         },
-        "strategy_options_source": "/nas/ouziyi/datasets/sim_franka/ICL018_open_close_laptop/hard/session_005/strategy_override.json",
         "strategy_options_sha256": "bd1cb3416c4d6809f13518b3b3141728645fb6a491f0d6485c882a1c966d3b3c",
         "integrated_sha256": {
           "laptop_expert.py": "c44086ba9ad1f70c0363c59e108b8dc322abba50a18f6fcdad74c2890b6ef268",
