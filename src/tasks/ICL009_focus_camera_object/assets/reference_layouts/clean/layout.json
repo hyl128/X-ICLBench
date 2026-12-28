@@ -1,0 +1,207 @@
+{
+  "Articulation": {},
+  "Background": {
+    "category_name": "brown_photostudio_02_4k.hdr",
+    "intensity": 1000
+  },
+  "Geometry": {
+    "camera_stand": [
+      {
+        "category": "camera_stand",
+        "category_idx": 0,
+        "label": "camera_stand",
+        "default_pos": [
+          0.0,
+          -0.47,
+          0.765
+        ],
+        "default_ori": [
+          0.707,
+          -0.707,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "physics": {
+          "type": "geometry"
+        },
+        "relative_plane": "Ground"
+      }
+    ]
+  },
+  "Ground": {
+    "axis": "Z",
+    "default_pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "geometry": "cube",
+    "materials": {
+      "default": "material_0564",
+      "random": false,
+      "type": "mdl"
+    },
+    "physics_material": {
+      "compliant_contact_damping": 0.0,
+      "compliant_contact_stiffness": 0.0,
+      "dynamic_friction": 1.0,
+      "friction_combine_mode": "multiply",
+      "restitution": 0.0,
+      "restitution_combine_mode": "multiply",
+      "static_friction": 1.0
+    },
+    "thickness": 0.1
+  },
+  "Rigid": {
+    "icl009_camera_visual_v50b": [
+      {
+        "category": "icl009_camera_visual_v50b",
+        "category_idx": 0,
+        "check_mode": "none",
+        "default_ori": [
+          -0.13046087324619293,
+          -0.0049110297113657,
+          0.03729212284088135,
+          0.9907397627830505
+        ],
+        "default_pos": [
+          0.01010847812911982,
+          -0.07693161138339044,
+          0.7638095021247864
+        ],
+        "group": null,
+        "label": "toy_camera",
+        "margin": 0.01,
+        "need_check_stable": true,
+        "physics": {
+          "dynamic_friction": 2.0,
+          "friction": 0.45,
+          "mass": 0.03,
+          "restitution": 0.0,
+          "static_friction": 2.0,
+          "type": "rigid"
+        },
+        "place_tag": "up",
+        "qpos": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "relative_plane": "Table",
+        "rotate_deg": 0,
+        "rotate_rand": false,
+        "scale": [
+          2.8,
+          2.8,
+          2.8
+        ],
+        "visual": {},
+        "xlim": [
+          0.01010847812911982,
+          0.01010847812911982
+        ],
+        "ylim": [
+          -0.07693161138339044,
+          -0.07693161138339044
+        ],
+        "zlim": null
+      }
+    ],
+    "icl009_toy": [
+      {
+        "category": "icl009_toy",
+        "category_idx": 14,
+        "check_mode": "none",
+        "default_ori": [
+          0.3556716703017861,
+          0.0,
+          0.0,
+          0.9346109687697537
+        ],
+        "default_pos": [
+          -0.08449685032976749,
+          0.22513848131547196,
+          0.765
+        ],
+        "group": null,
+        "label": "target",
+        "margin": 0.01,
+        "need_check_stable": true,
+        "physics": {
+          "friction": 0.55,
+          "mass": 0.64,
+          "type": "rigid"
+        },
+        "place_tag": "up",
+        "qpos": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "relative_plane": "Table",
+        "rotate_deg": 0,
+        "rotate_rand": false,
+        "scale": [
+          1.2,
+          1.2,
+          1.2
+        ],
+        "visual": {},
+        "xlim": [
+          -0.08449685032976749,
+          -0.08449685032976749
+        ],
+        "ylim": [
+          0.22513848131547196,
+          0.22513848131547196
+        ],
+        "zlim": null
+      }
+    ]
+  },
+  "Room": {
+    "default": "Simple_Room_nolight",
+    "default_pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "default_rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  "Table": {
+    "default": "material_0122",
+    "default_ori": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "default_pos": [
+      0.0,
+      -0.05,
+      0.74
+    ],
+    "scale": [
+      1.4,
+      1.1,
+      0.05
+    ]
+  }
+}
