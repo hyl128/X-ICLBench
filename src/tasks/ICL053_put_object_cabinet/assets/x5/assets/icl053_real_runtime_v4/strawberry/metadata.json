@@ -1,0 +1,179 @@
+{
+  "name": "strawberry",
+  "usd": "/data0/kangning/workspace/franka_validation_kn/native_tasks/assets/icl053_real_runtime_v4/strawberry/object.usd",
+  "source": "/data0/kangning/workspace/franka_validation_kn/native_tasks/assets/icl053_real_runtime_v2/strawberry/object.usd",
+  "source_sha256": "270a2c937306d1c89040a79ab9a78f042faa70773ec40a5db5e5228cec6acfe6",
+  "extents_m": [
+    0.078,
+    0.065,
+    0.065
+  ],
+  "bounds_m": [
+    [
+      -0.039,
+      -0.0325,
+      -0.0325
+    ],
+    [
+      0.039,
+      0.0325,
+      0.0325
+    ]
+  ],
+  "radius_xy_m": 0.039,
+  "scale": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "source_uniform_scale": 1.0,
+  "mass_kg": 0.03,
+  "mass_basis": "engineering initial 30g; not a real prop mass measurement",
+  "geometry_origin": "centered AABB; full closed parametric surfaces",
+  "geometry_source": "original_procedural_closed_mesh",
+  "repair": {
+    "policy": "replace partial RGBD sheet and background photo with original closed geometry and vertex colors",
+    "replaced_usd": "/data0/kangning/workspace/franka_validation_kn/native_tasks/assets/icl053_real_runtime_v1/strawberry/object.usd"
+  },
+  "visual_color_policy": "opaque sRGB UV color atlas baked from original vertex colors, with shader and texture color fallback; no real photo/background",
+  "collision_policy": "single convex support hull; concavities filled",
+  "collision_vertices": 183,
+  "collision_watertight": true,
+  "max_hull_gap_m": 0.0007505343508677556,
+  "minimum_top_grasp_width_m": 0.06499010018516543,
+  "minimum_top_grasp_jaw_yaw_deg": 89.0,
+  "top_grasp_width_with_clearance_m": 0.06899010018516544,
+  "top_grasp_width_feasible": true,
+  "real_size_verified": false,
+  "physics_validated": false,
+  "grasp_validated": false,
+  "model_basis": "approximate toy-produce shape; engineering size; not real scan or exact real match",
+  "material_gpu_validated": false,
+  "material_repair": {
+    "version": "uv_atlas_v1",
+    "source_color": "authored procedural vertex colors",
+    "geometry_changed": false,
+    "textures": [
+      {
+        "mesh": "/Asset/Visual_0",
+        "texture": "/data0/kangning/workspace/franka_validation_kn/native_tasks/assets/icl053_real_runtime_v4/strawberry/textures/Visual_0_basecolor.png",
+        "texture_size": [
+          2048,
+          2048
+        ],
+        "rgb_mean": [
+          0.6912715435028076,
+          0.038270264863967896,
+          0.02882499434053898
+        ],
+        "face_varying_uvs": 75168,
+        "faces": 25056
+      },
+      {
+        "mesh": "/Asset/Visual_1",
+        "texture": "/data0/kangning/workspace/franka_validation_kn/native_tasks/assets/icl053_real_runtime_v4/strawberry/textures/Visual_1_basecolor.png",
+        "texture_size": [
+          512,
+          512
+        ],
+        "rgb_mean": [
+          0.07500045001506805,
+          0.26999980211257935,
+          0.02499985322356224
+        ],
+        "face_varying_uvs": 3648,
+        "faces": 1216
+      },
+      {
+        "mesh": "/Asset/Visual_2",
+        "texture": "/data0/kangning/workspace/franka_validation_kn/native_tasks/assets/icl053_real_runtime_v4/strawberry/textures/Visual_2_basecolor.png",
+        "texture_size": [
+          512,
+          512
+        ],
+        "rgb_mean": [
+          0.07500045001506805,
+          0.26999980211257935,
+          0.02499985322356224
+        ],
+        "face_varying_uvs": 3648,
+        "faces": 1216
+      },
+      {
+        "mesh": "/Asset/Visual_3",
+        "texture": "/data0/kangning/workspace/franka_validation_kn/native_tasks/assets/icl053_real_runtime_v4/strawberry/textures/Visual_3_basecolor.png",
+        "texture_size": [
+          512,
+          512
+        ],
+        "rgb_mean": [
+          0.07500045001506805,
+          0.26999980211257935,
+          0.02499985322356224
+        ],
+        "face_varying_uvs": 3648,
+        "faces": 1216
+      },
+      {
+        "mesh": "/Asset/Visual_4",
+        "texture": "/data0/kangning/workspace/franka_validation_kn/native_tasks/assets/icl053_real_runtime_v4/strawberry/textures/Visual_4_basecolor.png",
+        "texture_size": [
+          512,
+          512
+        ],
+        "rgb_mean": [
+          0.07500045001506805,
+          0.26999980211257935,
+          0.02499985322356224
+        ],
+        "face_varying_uvs": 3648,
+        "faces": 1216
+      },
+      {
+        "mesh": "/Asset/Visual_5",
+        "texture": "/data0/kangning/workspace/franka_validation_kn/native_tasks/assets/icl053_real_runtime_v4/strawberry/textures/Visual_5_basecolor.png",
+        "texture_size": [
+          512,
+          512
+        ],
+        "rgb_mean": [
+          0.07500045001506805,
+          0.26999980211257935,
+          0.02499985322356224
+        ],
+        "face_varying_uvs": 3648,
+        "faces": 1216
+      },
+      {
+        "mesh": "/Asset/Visual_6",
+        "texture": "/data0/kangning/workspace/franka_validation_kn/native_tasks/assets/icl053_real_runtime_v4/strawberry/textures/Visual_6_basecolor.png",
+        "texture_size": [
+          512,
+          512
+        ],
+        "rgb_mean": [
+          0.07500045001506805,
+          0.26999980211257935,
+          0.02499985322356224
+        ],
+        "face_varying_uvs": 3648,
+        "faces": 1216
+      },
+      {
+        "mesh": "/Asset/Visual_7",
+        "texture": "/data0/kangning/workspace/franka_validation_kn/native_tasks/assets/icl053_real_runtime_v4/strawberry/textures/Visual_7_basecolor.png",
+        "texture_size": [
+          512,
+          512
+        ],
+        "rgb_mean": [
+          0.09999941289424896,
+          0.24000006914138794,
+          0.02499985322356224
+        ],
+        "face_varying_uvs": 3648,
+        "faces": 1216
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "parameters": {
+    "instruction": "Open the drawer, place the target object inside, and close the drawer.",
+    "source_task": "T04",
+    "robot": "dual_x5",
+    "assets": "assets/x5",
+    "source_layout_index": "configs/source_layouts.json",
+    "coordinate_frame": "original X5 world frame, metres and wxyz quaternions",
+    "native_task_env": "native/tools/icl053_task_env.py",
+    "cabinet_color": "coffee_white_contrast",
+    "cabinet_color_policy": "uniform_public_preset_for_clean_and_hard"
+  }
+}

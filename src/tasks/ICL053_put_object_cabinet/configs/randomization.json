@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "parameters": {
+    "policy": "reproduce_frozen_cases",
+    "layout_episode_range": [
+      0,
+      74
+    ],
+    "seed_changes_layout": false,
+    "appearance": "retained in each case YAML"
+  }
+}

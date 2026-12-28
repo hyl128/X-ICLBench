@@ -1,0 +1,47 @@
+{
+  "name": "yellow_oval_green_stem",
+  "usd": "/data0/kangning/workspace/franka_validation_kn/native_tasks/assets/icl053_real_runtime_v1/yellow_oval_green_stem/object.usd",
+  "source": "/nas/ouziyi/RoboDojo/.cache/robodojo_assets_repo/Assets/Object/RoboDojo/Rigid/pepper/00002/object.usdz",
+  "source_sha256": "4a6c07b680a7678f16ae7a4a29d3307f7bb074f4b3044d9491955116afa99923",
+  "extents_m": [
+    0.046660689637064934,
+    0.04537872038781643,
+    0.06400800496339798
+  ],
+  "bounds_m": [
+    [
+      -0.023330344818532467,
+      -0.022689360193908215,
+      -0.03200400248169899
+    ],
+    [
+      0.023330344818532467,
+      0.022689360193908215,
+      0.03200400248169899
+    ]
+  ],
+  "radius_xy_m": 0.026605253427173108,
+  "scale": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "source_uniform_scale": 1.0,
+  "mass_kg": 0.03,
+  "mass_basis": "engineering initial 30g; not a real prop mass measurement",
+  "geometry_origin": "AABB center; source root and mesh transforms preserved",
+  "geometry_source": "shared_library",
+  "repair": {},
+  "visual_color_policy": "donor appearance retained",
+  "collision_policy": "single convex support hull; concavities filled",
+  "collision_vertices": 225,
+  "collision_watertight": true,
+  "max_hull_gap_m": 0.0008259954776730499,
+  "minimum_top_grasp_width_m": 0.04533754777880068,
+  "minimum_top_grasp_jaw_yaw_deg": 89.0,
+  "top_grasp_width_with_clearance_m": 0.049337547778800686,
+  "top_grasp_width_feasible": true,
+  "real_size_verified": false,
+  "physics_validated": false,
+  "grasp_validated": false
+}

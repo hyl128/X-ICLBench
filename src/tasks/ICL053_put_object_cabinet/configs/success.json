@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "parameters": {
+    "evaluator": "native/tools/icl053_task_env.py:ICL053CabinetTask.evaluate",
+    "drawer_closed_abs_m": 0.005,
+    "object_speed_max_m_s": 0.02,
+    "open_gripper_min_joint_m": 0.035,
+    "hard_distractor_displacement_max_m": 0.02,
+    "recording_required": [
+      "camera_validation",
+      "data_validation",
+      "writers_closed"
+    ],
+    "scope": "Retained task thresholds; new physical regression is recorded separately"
+  }
+}

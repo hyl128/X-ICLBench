@@ -1,0 +1,55 @@
+{
+  "task": "ICL053_put_object_cabinet",
+  "entry": "collection_tools/collect.py",
+  "hard_entry": "collection_tools/collect.py",
+  "splits": [
+    "clean",
+    "hard"
+  ],
+  "legacy_name": "T53",
+  "schema_version": 1,
+  "parameters": {
+    "task_id": "ICL053",
+    "splits": [
+      "clean",
+      "hard"
+    ],
+    "runner": {
+      "clean": [
+        "native/tools/collect_icl053.py",
+        "--run-isaac",
+        "--render-gpu",
+        "{gpu}",
+        "--seed",
+        "{seed}",
+        "--layout-file",
+        "assets/layouts/clean/episode_{episode_03d}.yml",
+        "--output-dir",
+        "{output}"
+      ],
+      "hard": [
+        "native/tools/collect_icl053.py",
+        "--run-isaac",
+        "--render-gpu",
+        "{gpu}",
+        "--seed",
+        "{seed}",
+        "--layout-file",
+        "assets/layouts/hard/episode_{episode_03d}.yml",
+        "--output-dir",
+        "{output}",
+        "--hard",
+        "--hard-episode-index",
+        "{episode}",
+        "--hard-batch-seed",
+        "{batch_seed}"
+      ]
+    },
+    "native_parameters": {
+      "modules.json": {
+        "modules": {},
+        "task": "ICL053_put_object_cabinet"
+      }
+    }
+  }
+}

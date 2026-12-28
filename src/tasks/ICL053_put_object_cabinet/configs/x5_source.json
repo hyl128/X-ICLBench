@@ -1,0 +1,136 @@
+{
+  "base_commit": "7920b4d024b4e52c979405c1b2ad6c45ed4478c5",
+  "source_collectors": {
+    "t04_cfg_block_yaw.py": "bcc4abb374deb0f5f9e3934cdd9125a3d2665c23c9164fd98817e6375519233c",
+    "t04_cfg_fruit_hard.py": "69f84026bf858cb6406513aeffb2a9008be495d3b73ef8a7d512bc5014bd0007"
+  },
+  "helper_sources": {
+    "scene_config": {
+      "filename": "scene_config.py",
+      "sha256": "e59bd5a22ae50605527c833186d5dab3b5994242719041154b86ed7fe41f7e13",
+      "target": "src/tasks/ICL053_put_object_cabinet/native/common/configuration.py"
+    },
+    "cabinet_pose": {
+      "filename": "cabinet_pose.py",
+      "sha256": "9743a9251af8ce6dc1efc429660cd615ab43045b257898fdb06953fb9154c2e9",
+      "target": "src/tasks/ICL053_put_object_cabinet/native/common/pose.py"
+    },
+    "placement_target": {
+      "filename": "placement_target.py",
+      "sha256": "721e444fba2c222e66897c7d4d692e085588428a0888844c4c44a8b21d03f4c2",
+      "target": "src/tasks/ICL053_put_object_cabinet/native/common/placement.py"
+    },
+    "return_clearance": {
+      "filename": "return_clearance.py",
+      "sha256": "79144160cc4a4519293e0bb527e84162a9d4df109d410479298985d9ae40598c",
+      "target": "src/tasks/ICL053_put_object_cabinet/native/common/retreat.py"
+    },
+    "t04_collision_scene_carry_offset": {
+      "filename": "t04_collision_scene_carry_offset.py",
+      "sha256": "821e92c5089fa076b76c530c216905c1c94947bfa94c6bd927bd15299abe07ff",
+      "target": "src/tasks/ICL053_put_object_cabinet/native/common/collision.py"
+    },
+    "t04_fruit_collision_scene": {
+      "filename": "t04_fruit_collision_scene.py",
+      "sha256": "5a1c3e48ff1a0b818eed11c4071a7ddb260eba31e4831f4eb060830e6b9c3b9a",
+      "target": "src/tasks/ICL053_put_object_cabinet/native/common/fruit_collision.py"
+    },
+    "fruit_hard_geometry": {
+      "filename": "fruit_hard_geometry.py",
+      "sha256": "d9f9f8ccf964a10a7a7362170fef220b2b35e99b3d698d31471c65c30e938954",
+      "target": "src/tasks/ICL053_put_object_cabinet/native/common/fruit_geometry.py"
+    },
+    "fruit_transfer_candidates": {
+      "filename": "fruit_transfer_candidates.py",
+      "sha256": "07da81796fb1618b261a8bfa008d6505ec3ce05db131ce3d250a176768ffcd76",
+      "target": "src/tasks/ICL053_put_object_cabinet/native/common/transfer.py"
+    },
+    "fruit_high_transfer": {
+      "filename": "fruit_high_transfer.py",
+      "sha256": "66a94d638484103020d91c59e2f7657f6153f1cb944f28be1bfd11e4fcc78533",
+      "target": "src/tasks/ICL053_put_object_cabinet/native/common/high_transfer.py"
+    },
+    "cached_motion": {
+      "filename": "cached_motion.py",
+      "sha256": "3876d6dc75a33bfa99d1ad5b8e199b8aecd0e0815a2007f7a5a2e79e45eb6b22",
+      "target": "src/tasks/ICL053_put_object_cabinet/native/common/cache.py"
+    },
+    "head_camera_stand": {
+      "filename": "head_camera_stand.py",
+      "sha256": "9ccae736b91260132a4d22652d7d3c04b148cba5851c335bbca779b8170f1606",
+      "target": "src/tasks/ICL053_put_object_cabinet/native/common/camera_stand.py"
+    },
+    "t04_action_clock": {
+      "filename": "t04_action_clock.py",
+      "sha256": "1ba31f1d47266838e678957186075a585c5885102a411555a5e8e179f1c640cf",
+      "target": "src/tasks/ICL053_put_object_cabinet/native/common/timing.py"
+    },
+    "t04_observation_trace": {
+      "filename": "t04_observation_trace.py",
+      "sha256": "2fcd66700c67c792d8b8f68cc6ce8beb3a8eecc144afb9006bdaa40660143432",
+      "historical_target": "src/tasks/ICL053_put_object_cabinet/native/common/trace.py",
+      "runtime_replacement": "Existing core.common launch/recording/Parquet tools; no legacy trace exporter"
+    },
+    "export_t04_episode": {
+      "filename": "export_t04_episode.py",
+      "sha256": "ffccddf2f016b612e10a900a168db7277a62ed30a07feb7180c1d93d07496e00",
+      "historical_target": "src/tasks/ICL053_put_object_cabinet/native/common/export.py",
+      "runtime_replacement": "Existing core.common launch/recording/Parquet tools; no legacy trace exporter"
+    },
+    "icl053_parquet_delivery": {
+      "filename": "icl053_parquet_delivery.py",
+      "sha256": "4d86755af269c51bb89d788b56ce08c8f48e953928933fc9c37ee12f708169d4",
+      "historical_target": "src/tasks/ICL053_put_object_cabinet/native/common/delivery.py",
+      "runtime_replacement": "Existing core.common launch/recording/Parquet tools; no legacy trace exporter"
+    },
+    "cabinet_appearance": {
+      "filename": "cabinet_appearance.py",
+      "sha256": "722e794972ed6b897a3514f764e3e89aa31170f5f5ef7583cc9d086d8e03506a",
+      "target": "src/tasks/ICL053_put_object_cabinet/native/common/appearance.py"
+    },
+    "real_layout_policy": {
+      "filename": "real_layout_policy.py",
+      "sha256": "a68d465592bcfb891e52b6b2492aeb11e8dcb8ebe18c5270817253fc38ca2d29",
+      "target": "src/tasks/ICL053_put_object_cabinet/native/common/real_layout.py"
+    },
+    "t04_launch": {
+      "filename": "t04_launch.py",
+      "sha256": "6439f574d0dbb07c2ea387c970867f2e1ab8dc300a2978eb04658d5363eca950",
+      "historical_target": "src/tasks/ICL053_put_object_cabinet/native/common/launch.py",
+      "runtime_replacement": "Existing core.common launch/recording/Parquet tools; no legacy trace exporter"
+    },
+    "block_workspace": {
+      "filename": "block_workspace.py",
+      "sha256": "96bb2ba5d1a948f398a3639a7d44688cb2e09e24594d1956e63b0bb69ebef20d",
+      "target": "src/tasks/ICL053_put_object_cabinet/native/common/workspace.py"
+    }
+  },
+  "adaptation": "Instance-owned classes, relocated imports/resources, public CLI, private Kit caches; original controller expressions and task thresholds retained.",
+  "historical_scope": "Hard complete75 record is provenance. This adapter has its own physical validation status.",
+  "runtime_adaptations": [
+    "Portable resources and isolated runtime caches.",
+    "Close all video files, detach all annotators before destroying render products, and separate file-close failures from graph-teardown warnings."
+  ],
+  "hard_selection": "Later Hard033 successful source; supports adaptive_backoff_orientation, bounded backoff_tracking and replanning from measured joints already present in the frozen NAS configs.",
+  "structure": "Current X5 native/tools + native/common + collection_tools adapter; real RoboDojo TaskEnv and shared recording/launch tools",
+  "shared_runtime": [
+    "core.common.official_launch",
+    "core.common.official_scene",
+    "core.common.task_config",
+    "core.common.curobo_planning",
+    "core.common.render_sync",
+    "core.common.tiled_video_capture",
+    "core.common.synchronized_parquet",
+    "core.common.multi_camera_capture"
+  ],
+  "intentional_visual_overrides": {
+    "cabinet_color": "coffee_white_contrast",
+    "scope": [
+      "clean",
+      "hard"
+    ],
+    "authority": "User instruction",
+    "configuration": "configs/scene.json",
+    "frozen_layout_files_modified": false
+  }
+}
