@@ -11,4 +11,4 @@ python scripts/collect.py --task ICL034_organize_box_compartments --split hard -
 
 The package does not include collected demonstrations, reports, caches, machine-specific runtime copies, or historical collection records. The native task implementation is under `native/`.
 
-The package includes the final tool appearance and hard scene source under stable task paths.
+The package includes the task assets, the Hard sample clutter assets under `assets/hard/`, and the frozen Hard reference layout and collection checks in `configs/hard_sample.json`. It does not include full collected episode streams.
